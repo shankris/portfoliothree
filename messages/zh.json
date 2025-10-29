@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "你好！",
-        "content": "欢迎来到我们的网站。"
-    }
+  "HomePage": {
+    "title": "你好！",
+    "content": "欢迎来到我们的网站。"
+  },
+  "AboutPage": {
+    "title": "关于我们",
+    "content": "我们是充满激情的开发者，打造令人惊叹的产品。"
+  },
+  "Navigation": {
+    "home": "首页",
+    "portfolio": "作品集",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "Header": {
+    "ariaLabel": "主页"
+  }
 }

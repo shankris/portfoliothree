@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "שלום!",
-        "content": "ברוכים הבאים לאתר שלנו."
-    }
+  "HomePage": {
+    "title": "שלום!",
+    "content": "ברוכים הבאים לאתר שלנו."
+  },
+  "AboutPage": {
+    "title": "אודותינו",
+    "content": "אנחנו מפתחים נלהבים שבונים דברים מדהימים."
+  },
+  "Navigation": {
+    "home": "בית",
+    "portfolio": "פורטפוליו",
+    "about": "אודות",
+    "contact": "צור קשר"
+  },
+  "Header": {
+    "ariaLabel": "דף הבית"
+  }
 }

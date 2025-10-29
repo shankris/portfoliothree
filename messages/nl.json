@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "Hallo!",
-        "content": "Welkom op onze website."
-    }
+  "HomePage": {
+    "title": "Hallo!",
+    "content": "Welkom op onze website."
+  },
+  "AboutPage": {
+    "title": "Over ons",
+    "content": "We zijn gepassioneerde ontwikkelaars die geweldige dingen bouwen."
+  },
+  "Navigation": {
+    "home": "Home",
+    "portfolio": "Portfolio",
+    "about": "Over",
+    "contact": "Contact"
+  },
+  "Header": {
+    "ariaLabel": "Startpagina"
+  }
 }

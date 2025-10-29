@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "مرحبًا!",
-        "content": "مرحبًا بكم في موقعنا."
-    }
+  "HomePage": {
+    "title": "مرحبًا!",
+    "content": "مرحبًا بكم في موقعنا."
+  },
+  "AboutPage": {
+    "title": "مَن نحن",
+    "content": "نحن مطورون متحمّسون نبني أشياء رائعة."
+  },
+  "Navigation": {
+    "home": "الرئيسية",
+    "portfolio": "أعمال",
+    "about": "مَن نحن",
+    "contact": "اتصال"
+  },
+  "Header": {
+    "ariaLabel": "الصفحة الرئيسية"
+  }
 }

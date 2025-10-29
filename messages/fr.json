@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "Bonjour!",
-        "content": "Bienvenue sur notre site Web."
-    }
+  "HomePage": {
+    "title": "Bonjour!",
+    "content": "Bienvenue sur notre site web."
+  },
+  "AboutPage": {
+    "title": "À propos",
+    "content": "Nous sommes des développeurs passionnés construisant des choses incroyables."
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "portfolio": "Portfolio",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "Header": {
+    "ariaLabel": "Page d'accueil"
+  }
 }

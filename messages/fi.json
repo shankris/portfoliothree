@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "Hei!",
-        "content": "Tervetuloa verkkosivustollemme."
-    }
+  "HomePage": {
+    "title": "Hei!",
+    "content": "Tervetuloa verkkosivuillemme."
+  },
+  "AboutPage": {
+    "title": "Tietoja meistä",
+    "content": "Olemme intohimoisia kehittäjiä, jotka rakentavat upeita asioita."
+  },
+  "Navigation": {
+    "home": "Koti",
+    "portfolio": "Portfolio",
+    "about": "Tietoja",
+    "contact": "Yhteystiedot"
+  },
+  "Header": {
+    "ariaLabel": "Kotisivu"
+  }
 }

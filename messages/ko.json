@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "안녕하세요!",
-        "content": "저희 웹사이트에 오신 것을 환영합니다."
-    }
+  "HomePage": {
+    "title": "안녕하세요!",
+    "content": "저희 웹사이트에 오신 것을 환영합니다."
+  },
+  "AboutPage": {
+    "title": "회사 소개",
+    "content": "우리는 멋진 것들을 만드는 열정적인 개발자들입니다."
+  },
+  "Navigation": {
+    "home": "홈",
+    "portfolio": "포트폴리오",
+    "about": "소개",
+    "contact": "연락처"
+  },
+  "Header": {
+    "ariaLabel": "홈페이지"
+  }
 }

@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "Hej!",
-        "content": "Välkommen till vår webbplats."
-    }
+  "HomePage": {
+    "title": "Hej!",
+    "content": "Välkommen till vår webbplats."
+  },
+  "AboutPage": {
+    "title": "Om oss",
+    "content": "Vi är passionerade utvecklare som bygger fantastiska saker."
+  },
+  "Navigation": {
+    "home": "Hem",
+    "portfolio": "Portfolio",
+    "about": "Om",
+    "contact": "Kontakt"
+  },
+  "Header": {
+    "ariaLabel": "Startsida"
+  }
 }

@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "Cześć!",
-        "content": "Witamy na naszej stronie internetowej."
-    }
+  "HomePage": {
+    "title": "Cześć!",
+    "content": "Witamy na naszej stronie."
+  },
+  "AboutPage": {
+    "title": "O nas",
+    "content": "Jesteśmy pełnymi pasji programistami, którzy tworzą niesamowite rzeczy."
+  },
+  "Navigation": {
+    "home": "Strona główna",
+    "portfolio": "Portfolio",
+    "about": "O nas",
+    "contact": "Kontakt"
+  },
+  "Header": {
+    "ariaLabel": "Strona główna"
+  }
 }

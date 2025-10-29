@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { Code } from "lucide-react";
 
+import LanguageSelector from "../LanguageSelector";
+
 import styles from "./Header.module.css";
 import NavLinks from "./NavLinks";
 import ThemeToggle from "./ThemeToggle";
@@ -36,6 +38,7 @@ const Header = () => {
         {/* Right-side controls */}
         <div className={styles.controls}>
           <ThemeToggle />
+          <LanguageSelector />
           {/* <LanguageSelector /> */}
         </div>
       </div>

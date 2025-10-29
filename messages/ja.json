@@ -1,6 +1,19 @@
 {
-    "HomePage": {
-        "title": "こんにちは!",
-        "content": "私たちのウェブサイトへようこそ。"
-    }
+  "HomePage": {
+    "title": "こんにちは！",
+    "content": "私たちのウェブサイトへようこそ。"
+  },
+  "AboutPage": {
+    "title": "私たちについて",
+    "content": "私たちは素晴らしいものを作る情熱的な開発者です。"
+  },
+  "Navigation": {
+    "home": "ホーム",
+    "portfolio": "ポートフォリオ",
+    "about": "会社概要",
+    "contact": "お問い合わせ"
+  },
+  "Header": {
+    "ariaLabel": "ホームページ"
+  }
 }
