@@ -1,11 +1,20 @@
 {
+  "language": "Language: Chinese",
   "HomePage": {
-    "title": "你好！",
-    "content": "欢迎来到我们的网站。"
+    "title": "您好！",
+    "content": "欢迎访问我们的网站。"
   },
   "AboutPage": {
     "title": "关于我们",
-    "content": "我们是充满激情的开发者，打造令人惊叹的产品。"
+    "content": "我们是充满热情的开发人员，致力于打造优雅、用户友好的数字体验，以激发灵感并吸引用户。"
+  },
+  "PortfolioPage": {
+    "title": "我们的作品集",
+    "content": "探索我们精选的最佳作品——从现代网络应用到交互式设计项目。"
+  },
+  "ContactPage": {
+    "title": "联系我们",
+    "content": "我们很乐意听取您的意见！欢迎联系我们进行合作、咨询或仅仅是打个招呼。"
   },
   "Navigation": {
     "home": "首页",
@@ -14,6 +23,6 @@
     "contact": "联系"
   },
   "Header": {
-    "ariaLabel": "主页"
+    "ariaLabel": "首页"
   }
 }

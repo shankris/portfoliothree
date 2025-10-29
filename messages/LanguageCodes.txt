@@ -22,6 +22,8 @@ te Telugu	te.json
 th Thai		th.json
 zh Chinese (Mandarin)	zh.json
 
+This is my en.json file.
+Can you provide me a zip file containing the actual translations for these languages
 "ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "kn", "nl", "pl", "pt", "ru", "sv", "ta", "te", "th", "zh"
 
 Arabic

@@ -1,19 +1,28 @@
 {
+  "language": "Language: Swedish",
   "HomePage": {
     "title": "Hej!",
     "content": "Välkommen till vår webbplats."
   },
   "AboutPage": {
-    "title": "Om oss",
-    "content": "Vi är passionerade utvecklare som bygger fantastiska saker."
+    "title": "Om Oss",
+    "content": "Vi är passionerade utvecklare dedikerade till att skapa eleganta, användarvänliga digitala upplevelser som inspirerar och engagerar."
+  },
+  "PortfolioPage": {
+    "title": "Vår Portfölj",
+    "content": "Utforska ett kurerat urval av vårt bästa arbete – från moderna webbapplikationer till interaktiva designprojekt."
+  },
+  "ContactPage": {
+    "title": "Kontakta Oss",
+    "content": "Vi vill gärna höra från dig! Hör av dig till oss för samarbeten, förfrågningar eller bara för att säga hej."
   },
   "Navigation": {
     "home": "Hem",
-    "portfolio": "Portfolio",
-    "about": "Om",
+    "portfolio": "Portfölj",
+    "about": "Om oss",
     "contact": "Kontakt"
   },
   "Header": {
-    "ariaLabel": "Startsida"
+    "ariaLabel": "Hemsida"
   }
 }

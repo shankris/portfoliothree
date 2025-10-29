@@ -1,19 +1,28 @@
 {
+  "language": "Language: Dutch",
   "HomePage": {
     "title": "Hallo!",
     "content": "Welkom op onze website."
   },
   "AboutPage": {
-    "title": "Over ons",
-    "content": "We zijn gepassioneerde ontwikkelaars die geweldige dingen bouwen."
+    "title": "Over Ons",
+    "content": "Wij zijn gepassioneerde ontwikkelaars die zich toeleggen op het creëren van elegante, gebruiksvriendelijke digitale ervaringen die inspireren en boeien."
+  },
+  "PortfolioPage": {
+    "title": "Ons Portfolio",
+    "content": "Ontdek een samengestelde selectie van ons beste werk – van moderne webapplicaties tot interactieve ontwerpprojecten."
+  },
+  "ContactPage": {
+    "title": "Neem Contact Op",
+    "content": "We horen graag van je! Neem contact met ons op voor samenwerkingen, vragen of gewoon om gedag te zeggen."
   },
   "Navigation": {
     "home": "Home",
     "portfolio": "Portfolio",
-    "about": "Over",
+    "about": "Over ons",
     "contact": "Contact"
   },
   "Header": {
-    "ariaLabel": "Startpagina"
+    "ariaLabel": "Homepage"
   }
 }

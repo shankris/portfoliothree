@@ -38,7 +38,7 @@ export default function MobileNav() {
                   aria-hidden='true'
                   className={styles.icon}
                 />
-                <span className={styles.label}>{link.label}</span>
+                <span className={styles.label}>{link.labelKey}</span>
               </Link>
             </li>
           );

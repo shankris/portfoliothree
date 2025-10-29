@@ -1,16 +1,25 @@
 {
+  "language": "Language: French",
   "HomePage": {
-    "title": "Bonjour!",
+    "title": "Bonjour !",
     "content": "Bienvenue sur notre site web."
   },
   "AboutPage": {
-    "title": "À propos",
-    "content": "Nous sommes des développeurs passionnés construisant des choses incroyables."
+    "title": "À Propos de Nous",
+    "content": "Nous sommes des développeurs passionnés dédiés à la création d'expériences numériques élégantes et conviviales qui inspirent et engagent."
+  },
+  "PortfolioPage": {
+    "title": "Notre Portfolio",
+    "content": "Explorez une sélection organisée de nos meilleurs travaux – des applications web modernes aux projets de design interactif."
+  },
+  "ContactPage": {
+    "title": "Contactez-nous",
+    "content": "Nous serions ravis de vous entendre ! Contactez-nous pour des collaborations, des demandes de renseignements ou juste pour dire bonjour."
   },
   "Navigation": {
     "home": "Accueil",
     "portfolio": "Portfolio",
-    "about": "À propos",
+    "about": "À Propos",
     "contact": "Contact"
   },
   "Header": {

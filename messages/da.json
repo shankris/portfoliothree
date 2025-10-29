@@ -1,16 +1,25 @@
 {
+  "language": "Language: Danish",
   "HomePage": {
     "title": "Hej!",
     "content": "Velkommen til vores hjemmeside."
   },
   "AboutPage": {
     "title": "Om os",
-    "content": "Vi er passionerede udviklere, der bygger fantastiske ting."
+    "content": "Vi er passionerede udviklere dedikeret til at skabe elegante, brugervenlige digitale oplevelser, der inspirerer og engagerer."
+  },
+  "PortfolioPage": {
+    "title": "Vores portefølje",
+    "content": "Udforsk et kurateret udvalg af vores bedste arbejde – fra moderne webapplikationer til interaktive designprojekter."
+  },
+  "ContactPage": {
+    "title": "Kontakt os",
+    "content": "Vi vil meget gerne høre fra dig! Kontakt os for samarbejde, forespørgsler, eller bare for at sige hej."
   },
   "Navigation": {
     "home": "Hjem",
-    "portfolio": "Portfolio",
-    "about": "Om",
+    "portfolio": "Portefølje",
+    "about": "Om os",
     "contact": "Kontakt"
   },
   "Header": {

@@ -1,17 +1,26 @@
 {
+  "language": "Language: Finnish",
   "HomePage": {
     "title": "Hei!",
     "content": "Tervetuloa verkkosivuillemme."
   },
   "AboutPage": {
-    "title": "Tietoja meistä",
-    "content": "Olemme intohimoisia kehittäjiä, jotka rakentavat upeita asioita."
+    "title": "Meistä",
+    "content": "Olemme intohimoisia kehittäjiä, jotka ovat omistautuneet luomaan tyylikkäitä, käyttäjäystävällisiä digitaalisia kokemuksia, jotka inspiroivat ja sitouttavat."
+  },
+  "PortfolioPage": {
+    "title": "Portfoliomme",
+    "content": "Tutustu kuratoituun valikoimaan parhaita töitämme – moderneista verkkosovelluksista interaktiivisiin suunnitteluprojekteihin."
+  },
+  "ContactPage": {
+    "title": "Ota yhteyttä",
+    "content": "Haluaisimme kuulla sinusta! Ota meihin yhteyttä yhteistyöehdotuksissa, tiedusteluissa tai vain tervehtiäksesi."
   },
   "Navigation": {
     "home": "Koti",
     "portfolio": "Portfolio",
-    "about": "Tietoja",
-    "contact": "Yhteystiedot"
+    "about": "Meistä",
+    "contact": "Ota yhteyttä"
   },
   "Header": {
     "ariaLabel": "Kotisivu"

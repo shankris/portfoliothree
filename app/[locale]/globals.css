@@ -159,10 +159,12 @@ header {
 
 main {
   flex: 1;
-  padding: 4px 10px;
+  /* padding: 4px 10px; */
   /* margin-top: var(--headerHeight); */
   transition: var(--transitionBg, background-color 0.8s ease-in);
-
+  width: var(--containerWidth);
+  max-width: var(--containerMaxWidth);
+  margin: 0 auto;
 }
 
 footer {

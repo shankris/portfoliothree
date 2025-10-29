@@ -7,11 +7,12 @@ import styles from "./LanguageSelector.module.css";
 const languages = [
   { code: "en", name: "English", flag: "/flags/en.gif" },
   { code: "de", name: "Deutsch", flag: "/flags/de.gif" },
-  { code: "fr", name: "Français", flag: "/flags/fr.gif" },
+  { code: "es", name: "español", flag: "/flags/es.gif" },
+  { code: "fr", name: "français", flag: "/flags/fr.gif" },
   { code: "ja", name: "日本語", flag: "/flags/ja.gif" },
-  { code: "it", name: "Italiano", flag: "/flags/it.gif" },
-  { code: "pt", name: "Português", flag: "/flags/pt.gif" },
-  { code: "nl", name: "Nederlands", flag: "/flags/nl.gif" },
+  { code: "it", name: "italiano", flag: "/flags/it.gif" },
+  { code: "pt", name: "português", flag: "/flags/pt.gif" },
+  { code: "nl", name: "nederlands", flag: "/flags/nl.gif" },
   { code: "hi", name: "हिन्दी", flag: "/flags/in.gif" },
 ];
 

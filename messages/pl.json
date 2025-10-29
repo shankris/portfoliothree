@@ -1,16 +1,25 @@
 {
+  "language": "Language: Polish",
   "HomePage": {
-    "title": "Cześć!",
-    "content": "Witamy na naszej stronie."
+    "title": "Witaj!",
+    "content": "Witamy na naszej stronie internetowej."
   },
   "AboutPage": {
-    "title": "O nas",
-    "content": "Jesteśmy pełnymi pasji programistami, którzy tworzą niesamowite rzeczy."
+    "title": "O Nas",
+    "content": "Jesteśmy pasjonatami programowania, oddanymi tworzeniu eleganckich, przyjaznych dla użytkownika doświadczeń cyfrowych, które inspirują i angażują."
+  },
+  "PortfolioPage": {
+    "title": "Nasze Portfolio",
+    "content": "Poznaj wyselekcjonowany wybór naszych najlepszych prac — od nowoczesnych aplikacji internetowych po interaktywne projekty graficzne."
+  },
+  "ContactPage": {
+    "title": "Skontaktuj Się z Nami",
+    "content": "Chętnie Cię usłyszymy! Skontaktuj się z nami w sprawie współpracy, zapytań lub po prostu, aby się przywitać."
   },
   "Navigation": {
-    "home": "Strona główna",
+    "home": "Strona Główna",
     "portfolio": "Portfolio",
-    "about": "O nas",
+    "about": "O Nas",
     "contact": "Kontakt"
   },
   "Header": {

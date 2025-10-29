@@ -1,19 +1,28 @@
 {
+  "language": "Language: Spanish",
   "HomePage": {
     "title": "¡Hola!",
-    "content": "Bienvenido a nuestro sitio web."
+    "content": "Bienvenidos a nuestro sitio web."
   },
   "AboutPage": {
-    "title": "Sobre nosotros",
-    "content": "Somos desarrolladores apasionados que crean cosas increíbles."
+    "title": "Sobre Nosotros",
+    "content": "Somos desarrolladores apasionados dedicados a crear experiencias digitales elegantes y fáciles de usar que inspiran y atraen."
+  },
+  "PortfolioPage": {
+    "title": "Nuestro Portafolio",
+    "content": "Explore una selección curada de nuestro mejor trabajo, desde modernas aplicaciones web hasta proyectos de diseño interactivo."
+  },
+  "ContactPage": {
+    "title": "Contáctenos",
+    "content": "¡Nos encantaría saber de usted! Póngase en contacto con nosotros para colaboraciones, consultas o simplemente para saludar."
   },
   "Navigation": {
     "home": "Inicio",
     "portfolio": "Portafolio",
-    "about": "Acerca de",
+    "about": "Sobre",
     "contact": "Contacto"
   },
   "Header": {
-    "ariaLabel": "Página principal"
+    "ariaLabel": "Página de inicio"
   }
 }

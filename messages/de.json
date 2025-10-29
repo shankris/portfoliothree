@@ -1,11 +1,20 @@
 {
+  "language": "Language: German",
   "HomePage": {
     "title": "Hallo!",
-    "content": "Willkommen auf unserer Website."
+    "content": "Willkommen auf unserer Webseite."
   },
   "AboutPage": {
     "title": "Über uns",
-    "content": "Wir sind leidenschaftliche Entwickler, die großartige Dinge erschaffen."
+    "content": "Wir sind leidenschaftliche Entwickler, die sich der Gestaltung eleganter, benutzerfreundlicher digitaler Erlebnisse widmen, die inspirieren und begeistern."
+  },
+  "PortfolioPage": {
+    "title": "Unser Portfolio",
+    "content": "Entdecken Sie eine kuratierte Auswahl unserer besten Arbeiten – von modernen Webanwendungen bis hin zu interaktiven Designprojekten."
+  },
+  "ContactPage": {
+    "title": "Kontakt",
+    "content": "Wir würden uns freuen, von Ihnen zu hören! Kontaktieren Sie uns für Kooperationen, Anfragen oder einfach nur, um Hallo zu sagen."
   },
   "Navigation": {
     "home": "Startseite",

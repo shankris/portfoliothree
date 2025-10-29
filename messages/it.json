@@ -1,17 +1,26 @@
 {
+  "language": "Language: Italian",
   "HomePage": {
     "title": "Ciao!",
-    "content": "Benvenuto sul nostro sito web."
+    "content": "Benvenuti sul nostro sito web."
   },
   "AboutPage": {
-    "title": "Chi siamo",
-    "content": "Siamo sviluppatori appassionati che creano cose straordinarie."
+    "title": "Chi Siamo",
+    "content": "Siamo sviluppatori appassionati dedicati alla creazione di esperienze digitali eleganti e intuitive che ispirano e coinvolgono."
+  },
+  "PortfolioPage": {
+    "title": "Il Nostro Portfolio",
+    "content": "Esplora una selezione curata dei nostri migliori lavori, dalle moderne applicazioni web ai progetti di design interattivo."
+  },
+  "ContactPage": {
+    "title": "Contattaci",
+    "content": "Ci piacerebbe sentirti! Mettiti in contatto con noi per collaborazioni, richieste o semplicemente per salutarci."
   },
   "Navigation": {
     "home": "Home",
     "portfolio": "Portfolio",
-    "about": "Chi siamo",
-    "contact": "Contatto"
+    "about": "Chi Siamo",
+    "contact": "Contatti"
   },
   "Header": {
     "ariaLabel": "Pagina iniziale"

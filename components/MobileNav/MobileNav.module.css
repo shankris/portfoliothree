@@ -92,6 +92,7 @@
       /* small space from icon */
       line-height: 1;
       text-align: center;
+      text-transform: capitalize;
       /* color: var(--mobileNavTxt); */
       /* center text horizontally */
     }

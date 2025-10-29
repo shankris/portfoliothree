@@ -1,11 +1,20 @@
 {
+  "language": "Language: Portuguese",
   "HomePage": {
     "title": "Olá!",
     "content": "Bem-vindo ao nosso site."
   },
   "AboutPage": {
-    "title": "Sobre nós",
-    "content": "Somos desenvolvedores apaixonados que constroem coisas incríveis."
+    "title": "Sobre Nós",
+    "content": "Somos desenvolvedores apaixonados dedicados a criar experiências digitais elegantes e fáceis de usar que inspiram e envolvem."
+  },
+  "PortfolioPage": {
+    "title": "Nosso Portfólio",
+    "content": "Explore uma seleção com curadoria do nosso melhor trabalho — de aplicações web modernas a projetos de design interativo."
+  },
+  "ContactPage": {
+    "title": "Fale Conosco",
+    "content": "Adoraríamos ouvir você! Entre em contato conosco para colaborações, dúvidas ou apenas para dizer olá."
   },
   "Navigation": {
     "home": "Início",

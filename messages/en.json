@@ -1,11 +1,22 @@
 {
+  "language": "Language: English",
   "HomePage": {
-    "title": "Hello!",
-    "content": "Welcome to our website."
+    "title": "Bring Your Applications to Life!",
+    "content": "Transform your applications into intuitive, engaging experiences",
+    "content2": "Modular - Responsive - Accessible"
   },
+
   "AboutPage": {
     "title": "About Us",
-    "content": "We are passionate developers building amazing things."
+    "content": "We are passionate developers dedicated to crafting elegant, user-friendly digital experiences that inspire and engage."
+  },
+  "PortfolioPage": {
+    "title": "Our Portfolio",
+    "content": "Explore a curated selection of our best work — from modern web applications to interactive design projects."
+  },
+  "ContactPage": {
+    "title": "Contact Us",
+    "content": "We’d love to hear from you! Get in touch with us for collaborations, inquiries, or just to say hello."
   },
   "Navigation": {
     "home": "Home",

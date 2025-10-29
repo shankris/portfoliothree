@@ -4,6 +4,7 @@ import { routing } from "@/i18n/routing";
 
 import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
+import MobileNav from "@/components/MobileNav/MobileNav";
 
 import "./globals.css";
 export default async function LocaleLayout({ children, params }) {
@@ -20,6 +21,7 @@ export default async function LocaleLayout({ children, params }) {
           <Header locale={locale} />
           {children}
           <Footer locale={locale} />
+          <MobileNav locale={locale} />
         </NextIntlClientProvider>
       </body>
     </html>
