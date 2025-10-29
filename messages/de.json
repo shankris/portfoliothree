@@ -13,6 +13,14 @@
     "about": "Über uns",
     "contact": "Kontakt"
   },
+  "PortfolioPage": {
+    "title": "Mein Portfolio",
+    "content": "Hier sind einige meiner Projekte und Designarbeiten."
+  },
+  "ContactPage": {
+    "title": "Kontakt",
+    "content": "Kontaktieren Sie mich über das Formular unten oder über soziale Medien."
+  },
   "Header": {
     "ariaLabel": "Startseite"
   }

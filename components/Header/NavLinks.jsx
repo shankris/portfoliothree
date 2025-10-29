@@ -1,9 +1,13 @@
-import React from "react";
+"use client";
+import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
 import styles from "./Header.module.css";
-import navLinks from "./navLinks.json"; // import JSON
+import navLinks from "./navLinks.json";
 
-const NavLinks = () => {
+export default function NavLinks() {
+  const t = useTranslations("Navigation");
+  const locale = useLocale();
+
   return (
     <nav
       className={styles.nav}
@@ -12,15 +16,13 @@ const NavLinks = () => {
       {navLinks.map((link) => (
         <Link
           key={link.id}
-          href={link.href}
+          href={`/${locale}${link.href}`} // e.g. /de/about
           className={`${styles.navLink} ripple`}
-          aria-label={link.label}
+          aria-label={t(link.labelKey)}
         >
-          {link.label}
+          {t(link.labelKey)}
         </Link>
       ))}
     </nav>
   );
-};
-
-export default NavLinks;
+}

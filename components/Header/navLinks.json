@@ -1,6 +1,6 @@
 [
-  { "id": 1, "label": "Home", "href": "/", "icon": "Home" },
-  { "id": 2, "label": "Portfolio", "href": "/portfolio", "icon": "Palette" },
-  { "id": 3, "label": "About", "href": "/about", "icon": "UserRound" },
-  { "id": 4, "label": "Contact", "href": "/contact", "icon": "Mail" }
+  { "id": 1, "labelKey": "home", "href": "/", "icon": "Home" },
+  { "id": 2, "labelKey": "portfolio", "href": "/portfolio", "icon": "Palette" },
+  { "id": 3, "labelKey": "about", "href": "/about", "icon": "UserRound" },
+  { "id": 4, "labelKey": "contact", "href": "/contact", "icon": "Mail" }
 ]

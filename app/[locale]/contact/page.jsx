@@ -1,7 +1,14 @@
+"use client";
+import { useTranslations } from "next-intl";
 import React from "react";
 
-const contact = () => {
-  return <main>contact</main>;
-};
+export default function ContactPage() {
+  const t = useTranslations("ContactPage");
 
-export default contact;
+  return (
+    <main>
+      <h1>{t("title")}</h1>
+      <p>{t("content")}</p>
+    </main>
+  );
+}
