@@ -1,0 +1,102 @@
+  .mobileNav {
+    display: none;
+  }
+
+  @media (max-width: 768px) {
+    .mobileNav {
+      display: flex;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--mobileNavBg, #fff);
+      color: var(--mobileNavTxt);
+      z-index: 1000;
+      padding: 0;
+      margin: 0;
+      height: var(--footerHeight);
+    }
+
+    .navList {
+      display: flex;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .navItem {
+      flex: 1;
+      /* each li takes 25% for 4 items */
+      display: flex;
+      justify-content: center;
+      /* horizontally center the Link inside li */
+    }
+
+    .navItem:active {
+      background: transparent !important;
+    }
+
+    .navItem:not(:last-child) {
+      border-right: 1px solid var(--mobileNavBorder);
+    }
+
+    a.navLink {
+      display: flex;
+      /* make link a flex container */
+      flex-direction: column;
+      /* stack icon + text vertically */
+      align-items: center;
+      /* center horizontally */
+      justify-content: center;
+      /* center vertically in li */
+      width: 100%;
+      /* occupy full li width for full clickable area */
+      text-decoration: none;
+      padding: 4px 0;
+      /* optional spacing */
+    }
+
+
+    a.navLink {
+      -webkit-tap-highlight-color: transparent;
+      /* removes grey flash on tap (mobile) */
+      background: none;
+      outline: none;
+      border: none;
+      user-select: none;
+      text-decoration: none;
+      /* color: inherit; */
+    }
+
+    a.navLink:focus,
+    a.navLink:active {
+      background: transparent !important;
+      /* prevent background flash */
+      outline: none !important;
+      box-shadow: none !important;
+    }
+
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      margin: 0;
+      line-height: 1;
+      /* color: var(--mobileNavTxt); */
+    }
+
+    .label {
+      font-size: 12px;
+      margin-top: 2px;
+      /* small space from icon */
+      line-height: 1;
+      text-align: center;
+      /* color: var(--mobileNavTxt); */
+      /* center text horizontally */
+    }
+
+    .active {
+      color: var(--accent-color, #0070f3);
+    }
+  }

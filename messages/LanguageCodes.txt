@@ -1,0 +1,51 @@
+ar Arabic	ar.json
+da Danish	da.json
+de German	de.json
+el Greek	el.json
+en English	en.json
+es Spanish	es.json
+fi Finnish	fi.json
+fr French	fr.json
+he Hebrew	he.json
+hi Hindi	hi.json
+it Italian	it.json
+ja Japanese	ja.json
+ko Korean	ko.json
+kn Kannada	kn.json
+nl Dutch	nl.json
+pl Polish	pl.json
+pt Portuguese	pt.json
+ru Russian	ru.json
+sv Swedish	sv.json
+ta Tamil	ta.json
+te Telugu	te.json
+th Thai		th.json
+zh Chinese (Mandarin)	zh.json
+
+"ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "kn", "nl", "pl", "pt", "ru", "sv", "ta", "te", "th", "zh"
+
+Arabic
+Danish
+German
+Greek
+English
+Spanish
+Finnish
+French
+Hebrew
+Hindi
+Italian
+Japanese
+Korean
+Kannada
+Dutch
+Polish
+Portuguese
+Russian
+Swedish
+Tamil
+Telugu
+Thai
+Chinese (Mandarin)
+
+

@@ -1,0 +1,21 @@
+.rippleContainer {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.rippleEffect {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: rippleAnimation 1s ease-out;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+@keyframes rippleAnimation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "HomePage": {
+    "title": "Hallo!",
+    "content": "Willkommen auf unserer Website."
+  },
+  "AboutPage": {
+    "title": "Über uns",
+    "content": "Wir sind leidenschaftliche Entwickler, die großartige Dinge erschaffen."
+  },
+  "Navigation": {
+    "home": "Startseite",
+    "portfolio": "Portfolio",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "Header": {
+    "ariaLabel": "Startseite"
+  }
+}

@@ -1,0 +1,110 @@
+.header {
+  background-color: var(--headerBgColor, #f2f2f2);
+  color: var(--headerColor, #333);
+  padding: 0.75rem 1rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo container: icon + text aligned horizontally */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  /* space between icon and text */
+  font-size: 26px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--logoColorMain);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.logoText {
+  color: var(--logoColorMain);
+}
+
+.highlight {
+  color: var(--logoColor);
+  font-weight: 600;
+}
+
+/* Lucide icon inside logo */
+.logoIcon {
+  width: 30px;
+  height: 30px;
+  color: var(--logoColorMain);
+}
+
+/* Navigation links */
+.nav {
+  display: flex;
+  gap: 6px;
+}
+
+.nav a {
+  color: var(--headerLinkColor, #333);
+  text-decoration: none;
+  padding: 4px 10px;
+  font-weight: 400;
+  font-size: 15px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  background-color: var(--headerLinkBgColor, #e0e0e0);
+  text-decoration: none;
+}
+
+.navLink {
+  position: relative;
+  /* required for ripple containment */
+  overflow: hidden;
+  /* required for ripple containment */
+  padding: 6px 12px;
+  /* optional spacing */
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* Right-side controls (ThemeToggle + LanguageSelector) */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    /* Can be replaced by mobile menu */
+  }
+
+  .controls {
+    gap: 0.5rem;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .logoIcon {
+    width: 26px;
+    height: 26px;
+  }
+}

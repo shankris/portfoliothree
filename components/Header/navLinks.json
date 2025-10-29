@@ -1,0 +1,6 @@
+[
+  { "id": 1, "label": "Home", "href": "/", "icon": "Home" },
+  { "id": 2, "label": "Portfolio", "href": "/portfolio", "icon": "Palette" },
+  { "id": 3, "label": "About", "href": "/about", "icon": "UserRound" },
+  { "id": 4, "label": "Contact", "href": "/contact", "icon": "Mail" }
+]
