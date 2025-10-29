@@ -36,6 +36,9 @@
 
    --headerLinkColor: #333;
    --headerLinkBgColor: #dbdbdb;
+   --LanguageSelectortextcolor: #5a5a5a;
+   --languageDropDownBg: var(--headerBgColor);
+   --languageDropDownBgHover: #414447;
 
 
    --footerHeight: 50px;
@@ -140,6 +143,11 @@ body.dark {
 
    --headerLinkColor: #aaaaaa;
    --headerLinkBgColor: #253774;
+
+   --LanguageSelectortextcolor: #848c95;
+   --languageDropDownBg: var(--headerBgColor);
+   --languageDropDownBgHover: #3d4043;
+
 
    --footerBgColor: #282a2c;
    --footerTxtColor: #fafafa;
