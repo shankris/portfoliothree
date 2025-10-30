@@ -8,7 +8,11 @@ export default function ContactPage() {
   return (
     <main>
       <h1>{t("title")}</h1>
-      <p>{t("content")}</p>
+      <p>{t("subHead")}</p>
+      <div>{t("txt1")}</div>
+      <div>{t("txt2")}</div>
+      <div>{t("txt3")}</div>
+      <div>{t("txt4")}</div>
     </main>
   );
 }

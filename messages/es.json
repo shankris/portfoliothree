@@ -1,28 +1,102 @@
 {
   "language": "Language: Spanish",
   "HomePage": {
-    "title": "¡Hola!",
-    "content": "Bienvenidos a nuestro sitio web."
+    "title": "¡Dale vida a tus aplicaciones!",
+    "content": "Transforma tus aplicaciones en experiencias intuitivas y atractivas",
+    "content2": "con componentes modulares, responsivos y accesibles",
+    "aesthetic": {
+      "title": "Efecto Estético-Usabilidad",
+      "txt1": "El efecto estético-usabilidad se refiere a la tendencia de los usuarios a percibir los productos atractivos como más utilizables. La gente tiende a creer que las cosas que se ven mejor funcionarán mejor, incluso si en realidad no son más efectivas o eficientes.",
+      "txt2": "Los diseños estéticos parecen más fáciles de usar y tienen una mayor probabilidad de ser utilizados, sean o no realmente más fáciles de usar.",
+      "txt3": "Impacto Emocional y Satisfacción del Usuario: La estética puede evocar emociones y crear una experiencia de usuario placentera. Cuando los usuarios encuentran un diseño visualmente atractivo y emocionalmente atractivo, mejora su satisfacción general con el producto. Esta conexión emocional positiva fomenta una sensación de disfrute y puede influir positivamente en su percepción de usabilidad, incluso si encuentran desafíos de usabilidad.",
+      "image": "foto"
+    },
+    "uiAdvantage": {
+      "title": "Ventaja de la Interfaz de Usuario",
+      "txt1": "Ya sea que necesites una revisión completa de la interfaz de usuario o asistencia con elementos específicos, estoy bien equipado para manejar proyectos de todos los tamaños y complejidades. Aprovecho una amplia experiencia en principios de diseño, mejores prácticas de la industria y herramientas de vanguardia para ofrecer diseños de interfaz de usuario que se destacan de la competencia.",
+      "txt2": "Con un enfoque en el diseño responsivo, mis soluciones de interfaz de usuario se adaptan perfectamente a través de diferentes dispositivos y tamaños de pantalla. Esto asegura que tus usuarios puedan acceder a tus plataformas digitales, ya sea un sitio web o una aplicación móvil, y disfrutar de una experiencia consistente y optimizada.",
+      "txt3": "También se trata de organizar y estructurar la información de una manera intuitiva y fácil de navegar. Esto implica crear jerarquías claras, sistemas de etiquetado y menús de navegación para ayudar a los usuarios a encontrar la información que necesitan de forma rápida y sin esfuerzo.",
+      "image": "foto"
+    },
+    "minimalism": {
+      "title": "Menos es Más",
+      "txt1": "'Menos es más' es un principio de diseño que enfatiza el poder y la efectividad de la simplicidad. Sugiere que eliminar elementos innecesarios y centrarse en elementos esenciales a menudo puede resultar en un diseño más impactante y estéticamente agradable.",
+      "txt2": "En un mundo saturado de información y ruido visual, el minimalismo ofrece un soplo de aire fresco. Al eliminar los elementos sobrantes y despojar los diseños a sus componentes esenciales, creamos interfaces limpias, ordenadas y fáciles de navegar. Esta simplificación intencional permite a los usuarios centrarse en el mensaje central y la funcionalidad, mejorando su experiencia general.",
+      "txt3": "El minimalismo no se trata de sacrificar la estética; se trata de encontrar el equilibrio perfecto entre forma y función. Selecciono cuidadosamente la tipografía, los colores y las imágenes para crear un lenguaje visual armonioso. Cada elemento tiene un propósito, y nada se incluye sin una cuidadosa consideración.",
+      "txt4": "Más allá del atractivo visual, el minimalismo también contribuye a una mejor usabilidad. Al eliminar la complejidad innecesaria, los usuarios pueden comprender e interactuar rápidamente con la interfaz, reduciendo la carga cognitiva y la fricción. Este enfoque optimizado garantiza un recorrido de usuario fluido y alienta a los usuarios a interactuar más profundamente.",
+      "image": "foto"
+    }
   },
   "AboutPage": {
-    "title": "Sobre Nosotros",
-    "content": "Somos desarrolladores apasionados dedicados a crear experiencias digitales elegantes y fáciles de usar que inspiran y atraen."
+    "title": "Acerca de Creative Dev",
+    "subHead": "La creatividad no siempre es el foco en el desarrollo, pero cuando lo es, destaca",
+    "sweetspot": {
+      "title": "El Punto Clave",
+      "txt1": "Como parte de mi trabajo, me he encontrado con algunos desarrolladores excepcionales y diseñadores gráficos increíbles, sin embargo, un rasgo común entre todos ellos fue que los desarrolladores son malos para diseñar y los diseñadores gráficos casi no tienen habilidades de codificación.",
+      "txt2": "Si tan solo los desarrolladores pudieran pensar como diseñadores y los diseñadores como desarrolladores, uno estaría al tanto de todas las posibilidades técnicas y de diseño disponibles y también sería consciente de las limitaciones. Aquí es donde mi ingrediente secreto sale a la luz. Yo diseño y yo codifico y pongo el listón bastante alto en ambos aspectos.",
+      "txt3": "Esta brecha de mercado es una oportunidad que llama a mi puerta. Solo la conveniencia pura de todo y la transición fluida de un lado a otro entre los dos reinos... el punto clave... aquí es donde ocurre la magia."
+    },
+    "superpower": {
+      "title": "Creación de Interfaces de Usuario — Mi Superpoder",
+      "txt1": "Con mi combinación única de creatividad, experiencia técnica y una profunda comprensión del comportamiento del usuario, poseo el superpoder de dar vida a los productos digitales. Canalizo mi pasión por el diseño de interfaz de usuario para crear interfaces que no solo se vean impresionantes, sino que también eleven la experiencia general del usuario.",
+      "txt2": "Mi superpoder reside en mi capacidad para fusionar la estética con la funcionalidad sin problemas. Considero cada aspecto del recorrido del usuario, diseñando meticulosamente cada punto de interacción para asegurar una experiencia suave e intuitiva. Desde el momento en que los usuarios llegan a la plataforma hasta la conversión final, me esfuerzo por crear una interfaz de usuario visualmente cohesiva y atractiva que los mantenga enganchados.",
+      "txt3": "Escucho, colaboro y aprovecho mi superpoder para crear interfaces que resuenen con tu público objetivo, fortalezcan la identidad de tu marca e impulsen resultados medibles.",
+      "txt4": "Experimenta el poder de un diseño de interfaz de usuario excepcional. Unamos fuerzas y transformemos tu presencia digital y creemos experiencias que dejen un impacto duradero. Juntos, podemos hacer realidad tus sueños digitales."
+    },
+    "htmlCss": {
+      "title": "Fácil de aprender pero difícil de dominar",
+      "txt1": "HTML y CSS a menudo reciben una mala reputación de los desarrolladores, especialmente aquellos que trabajan principalmente con lenguajes de programación o frameworks más complejos.",
+      "txt2": "Simplicidad Percibida: HTML y CSS a menudo son vistos como lenguajes de 'nivel de entrada' debido a su sintaxis y conceptos relativamente simples. Algunos desarrolladores pueden subestimar su importancia o verlos como menos desafiantes en comparación con lenguajes más avanzados como JavaScript o Python.",
+      "txt3": "Sin embargo, a pesar de estas percepciones, HTML y CSS siguen siendo habilidades fundamentales para el desarrollo web y son esenciales para crear experiencias web visualmente atractivas, accesibles y responsivas. Proporcionan los bloques de construcción para crear interfaces de usuario, estructurar contenido y dar estilo a las páginas web.",
+      "txt4": "En última instancia, si bien HTML y CSS pueden no ser tan glamorosos o de vanguardia como otras tecnologías, son fundamentales para el proceso de desarrollo web. Los desarrolladores que se toman el tiempo para dominar HTML y CSS y comprender sus capacidades pueden crear experiencias web elegantes, eficientes y fáciles de usar."
+    }
   },
   "PortfolioPage": {
     "title": "Nuestro Portafolio",
     "content": "Explore una selección curada de nuestro mejor trabajo, desde modernas aplicaciones web hasta proyectos de diseño interactivo."
   },
   "ContactPage": {
-    "title": "Contáctenos",
-    "content": "¡Nos encantaría saber de usted! Póngase en contacto con nosotros para colaboraciones, consultas o simplemente para saludar."
+    "title": "Primer Contacto",
+    "subHead": "Aquí es donde todo comienza",
+    "txt1": "Unamos nuestros talentos, compartamos ideas y aprovechemos nuestra sabiduría colectiva. Creemos soluciones que no solo satisfagan las demandas actuales del mercado, sino que también allanen el camino para el éxito sostenible a largo plazo.",
+    "txt2": "Ya sea que necesites una revisión completa de la interfaz de usuario, asistencia con elementos específicos o soporte continuo, estoy aquí para ayudarte.",
+    "txt3": "Una palabra sobre mí — Soy Shankar Krishnasamy. Vivo en Bangalore, India. Bangalore es el centro tecnológico de TI de la India, un lugar muy activo para todo lo relacionado con TI. Y sí, el entusiasmo por la TI se contagia a cualquiera que viene aquí.",
+    "txt4": "Obtén más información sobre mí en mi Perfil de LinkedIn",
+    "contact": "Ponte en contacto conmigo a través de WhatsApp, correo electrónico o teléfono."
   },
   "Navigation": {
     "home": "Inicio",
     "portfolio": "Portafolio",
-    "about": "Sobre",
+    "about": "Acerca de",
     "contact": "Contacto"
   },
   "Header": {
     "ariaLabel": "Página de inicio"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Wireframes / Prototipos",
+      "description": "Los wireframes de alta fidelidad creados usando HTML, CSS, JavaScript o React permiten probar y refinar el diseño y la funcionalidad antes de invertir tiempo y recursos."
+    },
+    "ux": {
+      "title": "Diseño de Experiencia de Usuario",
+      "description": "Mi enfoque prioriza las necesidades y objetivos de tus usuarios, asegurando que cada interacción con tu producto o sitio web sea intuitiva, eficiente y agradable."
+    },
+    "react": {
+      "title": "Interfaces React / Next.js",
+      "description": "Ya sea que estés construyendo una pequeña aplicación de una sola página o una gran plataforma a nivel empresarial, aprovecha al máximo todas las ventajas de React Js y Next Js."
+    },
+    "accessibility": {
+      "title": "Accesibilidad",
+      "description": "Cumplimiento completo de la lista de verificación WCAG 2.0 de inmediato. Al priorizar la accesibilidad, no solo cumplimos con los requisitos legales, sino que también fomentamos un sentido de inclusión, diversidad y responsabilidad social."
+    },
+    "responsive": {
+      "title": "Diseño Responsivo",
+      "description": "Las experiencias responsivas fluidas y optimizadas aseguran que el contenido, el diseño y la experiencia del usuario se mantengan consistentes en dispositivos como computadoras de escritorio, portátiles, tabletas y teléfonos inteligentes."
+    },
+    "graphic": {
+      "title": "Diseño Gráfico",
+      "description": "No se trata solo de crear diseños visualmente atractivos; se trata de construir una identidad visual sólida que te distinga de la competencia y resuene con tu público objetivo."
+    }
   }
 }

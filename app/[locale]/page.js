@@ -1,86 +1,84 @@
 import { getTranslations } from "next-intl/server";
+import styles from "./page.module.css";
+
+import FeaturesColumn from "@/components/FeaturesColumn/FeaturesColumn";
 
 export default async function Home() {
   const t = await getTranslations("HomePage");
-  const root = await getTranslations(); // 👈 no namespace = root level keys
+  const root = await getTranslations(); // 👈 root-level keys
 
   return (
     <main>
-      <h1 className='text-xl font-bold'>{t("title")}</h1>
-      <p>{t("content")}</p>
-      <p>{t("content2")}</p>
-      <p>{root("language")}</p> {/* 👈 Root key */}
-      <section>
-        <h2>Beautiful Interfaces Are Born Here</h2>
-        <div className='subhead'>Discover the smart way to design and build applications</div>
-
-        <div className='features'>
-          <div className='col1'>
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
-            </div>
-
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
-            </div>
-
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
-            </div>
+      <div className={styles.hero}>
+        <div className={styles.heading}>
+          <h1 className={styles.heading}>{t("title")}</h1>
+          <div className={styles.subHead}>
+            {t("content")}
+            <br />
+            {t("content2")}
           </div>
+          {/* {root("language")} 👈 Root key */}
+        </div>
+      </div>
 
-          <div className='col2'>Phone Image</div>
+      <section className={styles.section}>
+        <div className='container'>
+          <h2 className={styles.heading}>Where Great Interfaces Are Born</h2>
+          <div className={styles.subHead}>Discover the smart way to design and build applications</div>
 
-          <div className='col3'>
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
+          <div className={styles.features}>
+            <div className={styles.col1}>
+              <div className={styles.feature}>
+                <div className={styles.icon}></div>
+                <div className={styles.heading}></div>
+                <div className={styles.text}></div>
+              </div>
+              <FeaturesColumn col={1} />
             </div>
+            <div className={styles.col2}>Phone Image</div>
 
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
-            </div>
-
-            <div className='feature'>
-              <div className='icon'></div>
-              <div className='heading'></div>
-              <div className='text'></div>
+            <div className={styles.col3}>
+              <FeaturesColumn col={2} />
             </div>
           </div>
         </div>
       </section>
-      <section>
-        <div className='left'>
-          <h2 className='sectionHead'></h2>
-          <div className='SectionTxt'></div>
-        </div>
 
-        <div className='right'>Image</div>
-      </section>
-      <section>
-        <div className='left'>Image</div>
-
-        <div className='right'>
-          <h2 className='sectionHead'></h2>
-          <div className='SectionTxt'></div>
+      <section className={styles.section}>
+        <div className={`container ${styles.twoColFlex}`}>
+          <div className={styles.left}>
+            <h2 className={styles.sectionHead}>{t("aesthetic.title")}</h2>
+            <div className={styles.sectionTxt}>{t("aesthetic.txt1")}</div>
+            <div className={styles.sectionTxt}>{t("aesthetic.txt2")}</div>
+            <div className={styles.sectionTxt}>{t("aesthetic.txt3")}</div>
+          </div>
+          <div className={styles.right}>Image</div>
         </div>
       </section>
-      <section>
-        <div className='left'>
-          <h2 className='sectionHead'></h2>
-          <div className='SectionTxt'></div>
-        </div>
 
-        <div className='right'>Image</div>
+      <section className={styles.section}>
+        <div className={`container ${styles.twoColFlex}`}>
+          <div className={styles.left}> Image</div>
+          <div className={styles.right}>
+            <h2 className={styles.sectionHead}>{t("uiAdvantage.title")}</h2>
+            <div className={styles.sectionTxt}>{t("uiAdvantage.txt1")}</div>
+            <div className={styles.sectionTxt}>{t("uiAdvantage.txt2")}</div>
+            <div className={styles.sectionTxt}>{t("uiAdvantage.txt3")}</div>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <div className={`container ${styles.twoColFlex}`}>
+          <div className={styles.left}>
+            <h2 className={styles.sectionHead}>{t("minimalism.title")}</h2>
+            <div className={styles.sectionTxt}>{t("minimalism.txt1")}</div>
+            <div className={styles.sectionTxt}>{t("minimalism.txt2")}</div>
+            <div className={styles.sectionTxt}>{t("minimalism.txt3")}</div>
+            <div className={styles.sectionTxt}>{t("minimalism.txt4")}</div>
+          </div>
+          <div className={styles.right}>Image</div>
+        </div>
       </section>
     </main>
   );

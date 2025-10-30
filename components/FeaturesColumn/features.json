@@ -1,0 +1,8 @@
+[
+  { "id": 1, "col": 1, "titleKey": "wireframes.title", "descriptionKey": "wireframes.description", "icon": "LayoutDashboard" },
+  { "id": 2, "col": 1, "titleKey": "ux.title", "descriptionKey": "ux.description", "icon": "UserRound" },
+  { "id": 3, "col": 1, "titleKey": "react.title", "descriptionKey": "react.description", "icon": "Code" },
+  { "id": 4, "col": 2, "titleKey": "accessibility.title", "descriptionKey": "accessibility.description", "icon": "Eye" },
+  { "id": 5, "col": 2, "titleKey": "responsive.title", "descriptionKey": "responsive.description", "icon": "MonitorSmartphone" },
+  { "id": 6, "col": 2, "titleKey": "graphic.title", "descriptionKey": "graphic.description", "icon": "Palette" }
+]
