@@ -37,11 +37,17 @@
       "txt3": "The Minimalism version that I follow is not about sacrificing aesthetics; it's about finding the perfect balance between form and function. I carefully select typography, colors, and imagery to create a harmonious visual language. Every element serves a purpose, and nothing is included without careful consideration.",
       "txt4": "Beyond visual appeal, minimalism also contributes to improved usability. By eliminating unnecessary complexity, users can quickly understand and interact with the interface, reducing cognitive load and friction. This streamlined approach ensures a seamless user journey and encourages users to engage more deeply.",
       "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - my Wingman",
+      "txt1": "As a web developer and designer, I’ve embraced Artificial Intelligence as a core part of my creative process — accelerating development and elevating design quality.",
+      "txt2": "AI has evolved from a futuristic concept into an indispensable digital collaborator. It efficiently manages repetitive, time-consuming tasks, allowing me to focus on what truly matters: crafting intuitive experiences, solving complex problems, and designing with purpose.",
+      "txt3": "A great example of this synergy — this very website is available in multiple languages. With a few guided prompts to ChatGPT, the entire website comes alive in 23 languages, ready for a global audience — a testament to how far creativity and code can go when paired with AI."
     }
   },
   "AboutPage": {
     "title": "About Creative Dev",
-    "subHead": "Creativity isn’t always the focus in development but when it is, it stands out",
+    "subHead": "Creativity isn’t always the focus in development, but when it is, it shows.",
     "sweetspot": {
       "title": "The Sweetspot",
       "txt1": "As part of my work I've come across some exceptional Developers and awesome Graphic Designers, however one common trait among them all were that Developers are poor at designing and Graphic Designers have almost no coding skills to speak of.",

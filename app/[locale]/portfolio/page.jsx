@@ -6,9 +6,9 @@ export default function PortfolioPage() {
   const t = useTranslations("PortfolioPage");
 
   return (
-    <main>
+    <div className='main'>
       <h1>{t("title")}</h1>
       <p>{t("content")}</p>
-    </main>
+    </div>
   );
 }
