@@ -19,6 +19,10 @@
    --fontStack: 'Open Sans', sans-serif;
    --lineHeight: 1.6;
 
+   /* Images */
+   --img-phone-bg: url("/img/phone1_light.png");
+
+
    /* Colors */
    --txtColor: #333;
    --bgColor: #dfdfdf;
@@ -130,6 +134,12 @@ body.dark {
    --txtColor: #e4e4e4;
    --bgColor: #1b1c1d;
    --accentColor: #bec4f7;
+
+
+
+   /* Images */
+   --img-phone-bg: url("/img/phone1_dark.png");
+
 
    /* Header & Footer */
 

@@ -41,7 +41,7 @@
   margin: 0;
   padding: 6px 0 0 0;
   font-weight: 400;
-  font-size: 22px;
+  font-size: 18px;
   color: #355681;
 }
 
@@ -49,4 +49,5 @@
   margin-top: 8px;
   line-height: 1.4;
   color: #555;
+  font-size: 14px;
 }

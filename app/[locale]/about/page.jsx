@@ -1,13 +1,18 @@
 import { getTranslations } from "next-intl/server";
 import React from "react";
+import styles from "./page.module.css";
 
 export default async function About() {
   const t = await getTranslations("AboutPage");
 
   return (
-    <main>
-      <h1>{t("title")}</h1>
-      <h2>{t("subHead")}</h2>
+    <div className='main'>
+      <section className={styles.section}>
+        <div className='container'>
+          <h1>{t("title")}</h1>
+          <h2>{t("subHead")}</h2>
+        </div>
+      </section>
 
       <section>
         <h3>{t("sweetspot.title")}</h3>
@@ -31,6 +36,6 @@ export default async function About() {
         <p>{t("htmlCss.txt3")}</p>
         <p>{t("htmlCss.txt4")}</p>
       </section>
-    </main>
+    </div>
   );
 }

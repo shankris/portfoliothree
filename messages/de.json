@@ -1,29 +1,38 @@
 {
-  "language": "Language: German",
+  "language": "German",
   "HomePage": {
     "title": "Erwecken Sie Ihre Anwendungen zum Leben!",
     "content": "Verwandeln Sie Ihre Anwendungen in intuitive, ansprechende Erlebnisse",
-    "content2": "mit modularen, reaktionsfähigen und barrierefreien Komponenten",
+    "content2": "mit modularen, responsiven und barrierefreien Komponenten",
+    "interfaces": {
+      "title": "Wo großartige Benutzeroberflächen entstehen",
+      "txt1": "Entdecken Sie den cleveren Weg, Anwendungen zu designen und zu entwickeln"
+    },
+    "uiDesign": {
+      "title": "Benutzerzentriertes Design — Der entscheidende Vorteil",
+      "txt1": "Nicht nur eine hübsche Fassade — es ist eine nahtlose, benutzerfreundliche User Experience.",
+      "image": "Bild"
+    },
     "aesthetic": {
       "title": "Ästhetik-Usability-Effekt",
-      "txt1": "Der Ästhetik-Usability-Effekt bezieht sich auf die Tendenz von Nutzern, attraktive Produkte als benutzerfreundlicher wahrzunehmen. Menschen neigen dazu zu glauben, dass Dinge, die besser aussehen, auch besser funktionieren – selbst wenn sie tatsächlich nicht effektiver oder effizienter sind.",
-      "txt2": "Ästhetische Designs sehen einfacher zu bedienen aus und haben eine höhere Wahrscheinlichkeit, verwendet zu werden, unabhängig davon, ob sie tatsächlich einfacher zu bedienen sind oder nicht.",
-      "txt3": "Emotionale Wirkung und Benutzerzufriedenheit: Ästhetik kann Emotionen hervorrufen und eine angenehme Benutzererfahrung schaffen. Wenn Benutzer ein Design visuell ansprechend und emotional fesselnd finden, steigert dies ihre allgemeine Zufriedenheit mit dem Produkt. Diese positive emotionale Verbindung fördert ein Gefühl des Vergnügens und kann ihre Wahrnehmung der Benutzerfreundlichkeit positiv beeinflussen, selbst wenn sie auf Herausforderungen stoßen.",
+      "txt1": "Der Ästhetik-Usability-Effekt beschreibt die Tendenz von Nutzern, attraktive Produkte als benutzerfreundlicher wahrzunehmen. Menschen neigen dazu zu glauben, dass Dinge, die besser aussehen, auch besser funktionieren – selbst wenn sie tatsächlich nicht effektiver oder effizienter sind.",
+      "txt2": "Ästhetische Designs erscheinen einfacher zu bedienen und haben eine höhere Wahrscheinlichkeit, verwendet zu werden, unabhängig davon, ob sie tatsächlich einfacher zu bedienen sind oder nicht.",
+      "txt3": "Emotionale Wirkung und Nutzerzufriedenheit: Ästhetik kann Emotionen hervorrufen und eine angenehme Nutzererfahrung schaffen. Wenn Benutzer ein Design visuell ansprechend und emotional fesselnd finden, steigert dies ihre allgemeine Zufriedenheit mit dem Produkt. Diese positive emotionale Verbindung fördert ein Gefühl des Vergnügens und kann ihre Wahrnehmung der Usability positiv beeinflussen, selbst wenn sie auf Usability-Herausforderungen stoßen.",
       "image": "Bild"
     },
     "uiAdvantage": {
-      "title": "Vorteil der Benutzeroberfläche",
-      "txt1": "Ob Sie eine komplette Überarbeitung der Benutzeroberfläche oder Unterstützung bei bestimmten Elementen benötigen, ich bin bestens gerüstet, um Projekte jeder Größe und Komplexität zu bewältigen. Ich nutze umfassende Erfahrung in Designprinzipien, Best Practices der Branche und hochmodernen Tools, um UI-Designs zu liefern, die sich von der Konkurrenz abheben.",
-      "txt2": "Mit einem Fokus auf Responsive Design passen sich meine UI-Lösungen nahtlos an verschiedene Geräte und Bildschirmgrößen an. Dies stellt sicher, dass Ihre Benutzer auf Ihre digitalen Plattformen zugreifen können, egal ob es sich um eine Website oder eine mobile Anwendung handelt, und eine konsistente und optimierte Erfahrung genießen.",
+      "title": "Der Vorteil der Benutzeroberfläche",
+      "txt1": "Ob Sie eine komplette Überarbeitung der Benutzeroberfläche (UI) oder Unterstützung bei bestimmten Elementen benötigen, ich bin bestens gerüstet, um Projekte jeder Größe und Komplexität zu bewältigen. Ich nutze umfassende Erfahrung in Designprinzipien, Best Practices der Branche und hochmodernen Tools, um UI-Designs zu liefern, die sich von der Konkurrenz abheben.",
+      "txt2": "Mit einem Fokus auf **Responsive Design** passen sich meine UI-Lösungen nahtlos an verschiedene Geräte und Bildschirmgrößen an. Dies stellt sicher, dass Ihre Benutzer auf Ihre digitalen Plattformen zugreifen können, egal ob es sich um eine Website oder eine mobile Anwendung handelt, und eine konsistente und optimierte Erfahrung genießen.",
       "txt3": "Es geht auch darum, Informationen auf intuitive und leicht navigierbare Weise zu organisieren und zu strukturieren. Dazu gehört die Erstellung klarer Hierarchien, Beschriftungssysteme und Navigationsmenüs, um Benutzern zu helfen, die benötigten Informationen schnell und mühelos zu finden.",
       "image": "Bild"
     },
     "minimalism": {
       "title": "Weniger ist mehr",
-      "txt1": "'Weniger ist mehr' ist ein Designprinzip, das die Kraft und Effektivität der Einfachheit betont. Es legt nahe, dass das Entfernen unnötiger Elemente und die Konzentration auf wesentliche Elemente oft zu einem wirkungsvolleren und ästhetisch ansprechenderen Design führen kann.",
-      "txt2": "In einer Welt, die mit Informationen und visuellem Lärm gesättigt ist, bietet Minimalismus einen Hauch frischer Luft. Indem wir überschüssige Elemente entfernen und Designs auf ihre wesentlichen Komponenten reduzieren, schaffen wir Oberflächen, die sauber, übersichtlich und einfach zu navigieren sind. Diese bewusste Vereinfachung ermöglicht es Benutzern, sich auf die Kernbotschaft und Funktionalität zu konzentrieren, was ihre Gesamterfahrung verbessert.",
-      "txt3": "Beim Minimalismus geht es nicht darum, Ästhetik zu opfern; es geht darum, die perfekte Balance zwischen Form und Funktion zu finden. Ich wähle sorgfältig Typografie, Farben und Bilder aus, um eine harmonische visuelle Sprache zu schaffen. Jedes Element dient einem Zweck, und nichts wird ohne sorgfältige Überlegung eingefügt.",
-      "txt4": "Über die visuelle Attraktivität hinaus trägt Minimalismus auch zu einer verbesserten Benutzerfreundlichkeit bei. Durch die Eliminierung unnötiger Komplexität können Benutzer die Oberfläche schnell verstehen und mit ihr interagieren, wodurch die kognitive Belastung und Friktion reduziert wird. Dieser optimierte Ansatz gewährleistet eine nahtlose Benutzerreise und ermutigt Benutzer, sich tiefer zu engagieren.",
+      "txt1": "«Weniger ist mehr» ist ein Designprinzip, das die Kraft und Effektivität der Einfachheit betont. Es legt nahe, dass das Entfernen unnötiger Elemente und die Konzentration auf wesentliche Elemente oft zu einem wirkungsvolleren und ästhetisch ansprechenderen Design führen kann.",
+      "txt2": "In einer Welt, die mit Informationen und visuellem Lärm gesättigt ist, bietet **Minimalismus** einen Hauch frischer Luft. Indem wir überschüssige Elemente entfernen und Designs auf ihre wesentlichen Komponenten reduzieren, schaffen wir Oberflächen, die sauber, übersichtlich und einfach zu navigieren sind. Diese bewusste Vereinfachung ermöglicht es Benutzern, sich auf die Kernbotschaft und Funktionalität zu konzentrieren, was ihre Gesamterfahrung verbessert.",
+      "txt3": "Minimalismus bedeutet nicht, Ästhetik zu opfern; es geht darum, die perfekte Balance zwischen Form und Funktion zu finden. Ich wähle sorgfältig Typografie, Farben und Bilder aus, um eine harmonische visuelle Sprache zu schaffen. Jedes Element dient einem Zweck, und nichts wird ohne sorgfältige Überlegung eingefügt.",
+      "txt4": "Über die visuelle Attraktivität hinaus trägt Minimalismus auch zu einer **verbesserten Usability** bei. Durch die Eliminierung unnötiger Komplexität können Benutzer die Oberfläche schnell verstehen und mit ihr interagieren, wodurch die kognitive Belastung und Friktion reduziert wird. Dieser optimierte Ansatz gewährleistet eine nahtlose Benutzerreise und ermutigt Benutzer, sich tiefer zu engagieren.",
       "image": "Bild"
     }
   },
@@ -31,9 +40,9 @@
     "title": "Über Creative Dev",
     "subHead": "Kreativität steht nicht immer im Fokus der Entwicklung, aber wenn doch, sticht sie hervor",
     "sweetspot": {
-      "title": "Der Sweetspot",
+      "title": "Der Sweetspot (Idealer Schnittpunkt)",
       "txt1": "Im Rahmen meiner Arbeit bin ich auf einige außergewöhnliche Entwickler und großartige Grafikdesigner gestoßen. Ein gemeinsames Merkmal unter ihnen allen war jedoch, dass Entwickler schlecht im Design sind und Grafikdesigner kaum Programmierkenntnisse besitzen.",
-      "txt2": "Wenn Entwickler nur wie Designer und Designer wie Entwickler denken könnten, wäre man über alle verfügbaren technischen und gestalterischen Möglichkeiten im Bilde und sich auch der Einschränkungen bewusst. Hier kommt meine geheime Zutat ins Spiel. Ich designe und ich code und setze die Messlatte in beiden Bereichen ziemlich hoch.",
+      "txt2": "Wenn Entwickler nur wie Designer und Designer wie Entwickler denken könnten, wäre man über alle verfügbaren technischen und gestalterischen Möglichkeiten im Bilde und sich auch der Einschränkungen bewusst. Hier kommt meine geheime Zutat ins Spiel. **Ich designe und ich code** und setze die Messlatte in beiden Bereichen ziemlich hoch.",
       "txt3": "Diese Marktlücke ist eine Chance, die an meine Tür klopft. Allein die schiere Bequemlichkeit des Ganzen und der nahtlose Übergang zwischen den beiden Bereichen... der Sweetspot... hier geschieht die Magie."
     },
     "superpower": {
@@ -47,19 +56,19 @@
       "title": "Leicht zu lernen, aber schwer zu meistern",
       "txt1": "HTML und CSS bekommen oft einen schlechten Ruf von Entwicklern, insbesondere von denen, die hauptsächlich mit komplexeren Programmiersprachen oder Frameworks arbeiten.",
       "txt2": "Wahrgenommene Einfachheit: HTML und CSS werden aufgrund ihrer relativ einfachen Syntax und Konzepte oft als 'Einstiegssprachen' angesehen. Einige Entwickler unterschätzen möglicherweise ihre Bedeutung oder betrachten sie als weniger herausfordernd im Vergleich zu fortgeschritteneren Sprachen wie JavaScript oder Python.",
-      "txt3": "Trotz dieser Wahrnehmungen bleiben HTML und CSS jedoch grundlegende Fähigkeiten für die Webentwicklung und sind unerlässlich für die Erstellung visuell ansprechender, barrierefreier und responsiver Weberlebnisse. Sie bieten die Bausteine für die Erstellung von Benutzeroberflächen, die Strukturierung von Inhalten und das Styling von Webseiten.",
-      "txt4": "Letztendlich, auch wenn HTML und CSS möglicherweise nicht so glamourös oder hochmodern sind wie andere Technologien, sind sie für den Webentwicklungsprozess von grundlegender Bedeutung. Entwickler, die sich die Zeit nehmen, HTML und CSS zu meistern und ihre Fähigkeiten zu verstehen, können elegante, effiziente und benutzerfreundliche Weberlebnisse schaffen."
+      "txt3": "Trotz dieser Wahrnehmungen bleiben **HTML und CSS** jedoch grundlegende Fähigkeiten für die Webentwicklung und sind unerlässlich für die Erstellung visuell ansprechender, barrierefreier und responsiver Weberlebnisse. Sie bieten die Bausteine für die Erstellung von Benutzeroberflächen, die Strukturierung von Inhalten und das Styling von Webseiten.",
+      "txt4": "Letztendlich, auch wenn HTML und CSS möglicherweise nicht so glamourös oder hochmodern sind wie andere Technologien, sind sie fundamental für den Webentwicklungsprozess. Entwickler, die sich die Zeit nehmen, HTML und CSS zu meistern und ihre Fähigkeiten zu verstehen, können elegante, effiziente und benutzerfreundliche Weberlebnisse schaffen."
     }
   },
   "PortfolioPage": {
     "title": "Unser Portfolio",
-    "content": "Entdecken Sie eine kuratierte Auswahl unserer besten Arbeiten – von modernen Webanwendungen bis hin zu interaktiven Designprojekten."
+    "content": "Entdecken Sie eine kuratierte Auswahl unserer besten Arbeiten — von modernen Webanwendungen bis hin zu interaktiven Designprojekten."
   },
   "ContactPage": {
     "title": "Erster Kontakt",
     "subHead": "Hier beginnt alles",
     "txt1": "Lassen Sie uns unsere Talente bündeln, Ideen austauschen und unser kollektives Wissen nutzen. Lassen Sie uns Lösungen schaffen, die nicht nur die aktuellen Marktanforderungen erfüllen, sondern auch den Weg für langfristigen, nachhaltigen Erfolg ebnen.",
-    "txt2": "Ob Sie eine komplette Überarbeitung der Benutzeroberfläche, Unterstützung bei bestimmten Elementen oder fortlaufenden Support benötigen, ich bin für Sie da.",
+    "txt2": "Ob Sie eine komplette UI-Überarbeitung, Unterstützung bei bestimmten Elementen oder fortlaufenden Support benötigen, **ich bin für Sie da**.",
     "txt3": "Ein Wort zu meiner Person – Ich bin Shankar Krishnasamy. Ich lebe in Bangalore, Indien. Bangalore ist der IT-Tech-Hub Indiens – ein sehr lebendiger Ort für alles rund um IT. Und ja, die IT-Begeisterung färbt auf jeden ab, der hierher kommt.",
     "txt4": "Erfahren Sie mehr über mich in meinem LinkedIn-Profil",
     "contact": "Nehmen Sie Kontakt mit mir auf über WhatsApp, E-Mail oder Telefon."
@@ -67,7 +76,7 @@
   "Navigation": {
     "home": "Startseite",
     "portfolio": "Portfolio",
-    "about": "Über uns",
+    "about": "Über mich",
     "contact": "Kontakt"
   },
   "Header": {
@@ -87,7 +96,7 @@
       "description": "Egal, ob Sie eine kleine Single-Page-Anwendung oder eine große Plattform auf Unternehmensebene erstellen, nutzen Sie alle Vorteile von React Js und Next Js maximal aus."
     },
     "accessibility": {
-      "title": "Barrierefreiheit",
+      "title": "Barrierefreiheit (Accessibility)",
       "description": "Sofortige vollständige Einhaltung der WCAG 2.0-Checkliste. Durch die Priorisierung der Barrierefreiheit erfüllen wir nicht nur gesetzliche Anforderungen, sondern fördern auch ein Gefühl der Inklusion, Vielfalt und sozialen Verantwortung."
     },
     "responsive": {

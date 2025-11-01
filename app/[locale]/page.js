@@ -8,7 +8,7 @@ export default async function Home() {
   const root = await getTranslations(); // 👈 root-level keys
 
   return (
-    <main>
+    <div className='main'>
       <div className={styles.hero}>
         <div className={styles.heading}>
           <h1 className={styles.heading}>{t("title")}</h1>
@@ -23,24 +23,28 @@ export default async function Home() {
 
       <section className={styles.section}>
         <div className='container'>
-          <h2 className={styles.heading}>Where Great Interfaces Are Born</h2>
-          <div className={styles.subHead}>Discover the smart way to design and build applications</div>
+          <h2 className={styles.heading}>{t("interfaces.title")}</h2>
+          <div className={styles.subHead}>{t("interfaces.txt1")}</div>
 
           <div className={styles.features}>
             <div className={styles.col1}>
-              <div className={styles.feature}>
-                <div className={styles.icon}></div>
-                <div className={styles.heading}></div>
-                <div className={styles.text}></div>
-              </div>
               <FeaturesColumn col={1} />
             </div>
-            <div className={styles.col2}>Phone Image</div>
+            <div className={styles.col2a}>&nbsp;</div>
 
             <div className={styles.col3}>
               <FeaturesColumn col={2} />
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className={styles.section}>
+        <div className='container'>
+          <h2 className={styles.heading}>{t("uiDesign.title")}</h2>
+          <div className={styles.subHead}>{t("uiDesign.txt1")}</div>
+          Image
+          <div className={styles.txt}>{t("uiDesign.txt2")}</div>
         </div>
       </section>
 
@@ -80,6 +84,6 @@ export default async function Home() {
           <div className={styles.right}>Image</div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

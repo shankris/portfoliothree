@@ -1,0 +1,9 @@
+.section {
+  min-height: 60vh;
+  width: 100%;
+  padding: 80px 0;
+}
+
+.title, .subHead {
+  text-align: center;
+}

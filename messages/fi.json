@@ -1,28 +1,111 @@
 {
-  "language": "Language: Finnish",
+  "language": "Langue : Français",
   "HomePage": {
-    "title": "Hei!",
-    "content": "Tervetuloa verkkosivuillemme."
+    "title": "Donnez vie à vos applications !",
+    "content": "Transformez vos applications en expériences intuitives et engageantes",
+    "content2": "avec des composants modulaires, réactifs et accessibles",
+    "interfaces": {
+      "title": "Là où naissent les excellentes interfaces",
+      "txt1": "Découvrez la manière intelligente de concevoir et de développer des applications"
+    },
+    "uiDesign": {
+      "title": "Conception centrée sur l'utilisateur — un tournant décisif",
+      "txt1": "Pas seulement un joli visage — c'est une Expérience Utilisateur fluide et facile à utiliser.",
+      "image": "image"
+    },
+    "aesthetic": {
+      "title": "Effet Esthétique-Utilisabilité",
+      "txt1": "L'effet esthétique-utilisabilité fait référence à la tendance des utilisateurs à percevoir les produits attrayants comme plus utilisables. Les gens ont tendance à croire que les choses qui ont une meilleure apparence fonctionneront mieux — même si elles ne sont pas réellement plus efficaces ou efficientes.",
+      "txt2": "Les designs esthétiques semblent plus faciles à utiliser et ont une probabilité plus élevée d'être utilisés, qu'ils le soient réellement ou non.",
+      "txt3": "Impact émotionnel et satisfaction de l'utilisateur : L'esthétique peut évoquer des émotions et créer une expérience utilisateur agréable. Lorsque les utilisateurs trouvent un design visuellement attrayant et émotionnellement engageant, cela améliore leur satisfaction globale avec le produit. Cette connexion émotionnelle positive favorise un sentiment de plaisir et peut influencer positivement leur perception de l'utilisabilité, même s'ils rencontrent des défis d'utilisabilité.",
+      "image": "image"
+    },
+    "uiAdvantage": {
+      "title": "L'avantage de l'Interface Utilisateur",
+      "txt1": "Que vous ayez besoin d'une refonte complète de l'interface utilisateur ou d'une assistance sur des éléments spécifiques, je suis bien équipé pour gérer des projets de toutes tailles et complexités. Je m'appuie sur une vaste expérience des principes de conception, des meilleures pratiques de l'industrie et des outils de pointe pour fournir des conceptions d'interface utilisateur qui se démarquent de la concurrence.",
+      "txt2": "En mettant l'accent sur la conception **réactive** (*responsive design*), mes solutions d'interface utilisateur s'adaptent parfaitement à différents appareils et tailles d'écran. Cela garantit que vos utilisateurs peuvent accéder à vos plateformes numériques, qu'il s'agisse d'un site web ou d'une application mobile, et profiter d'une expérience cohérente et optimisée.",
+      "txt3": "Il s'agit également d'organiser et de structurer l'information d'une manière intuitive et facile à naviguer. Cela implique de créer des hiérarchies claires, des systèmes d'étiquetage et des menus de navigation pour aider les utilisateurs à trouver l'information dont ils ont besoin rapidement et sans effort.",
+      "image": "image"
+    },
+    "minimalism": {
+      "title": "Moins, c'est Plus",
+      "txt1": "« Moins, c'est plus » est un principe de conception qui met l'accent sur la puissance et l'efficacité de la simplicité. Il suggère que la suppression des éléments inutiles et la concentration sur les éléments essentiels peuvent souvent aboutir à un design plus percutant et esthétiquement agréable.",
+      "txt2": "Dans un monde saturé d'informations et de bruit visuel, le **minimalisme** offre une bouffée d'air frais. En supprimant l'excès d'éléments et en réduisant les designs à leurs composants essentiels, nous créons des interfaces épurées, claires et faciles à naviguer. Cette simplification intentionnelle permet aux utilisateurs de se concentrer sur le message et la fonctionnalité principaux, améliorant ainsi leur expérience globale.",
+      "txt3": "Le minimalisme ne consiste pas à sacrifier l'esthétique; il s'agit de trouver l'équilibre parfait entre la forme et la fonction. Je sélectionne soigneusement la typographie, les couleurs et l'imagerie pour créer un langage visuel harmonieux. Chaque élément sert un objectif, et rien n'est inclus sans une mûre réflexion.",
+      "txt4": "Au-delà de l'attrait visuel, le minimalisme contribue également à améliorer l'utilisabilité. En éliminant la complexité inutile, les utilisateurs peuvent rapidement comprendre et interagir avec l'interface, réduisant la charge cognitive et la friction. Cette approche simplifiée garantit un parcours utilisateur fluide et encourage les utilisateurs à s'engager plus profondément.",
+      "image": "image"
+    }
   },
   "AboutPage": {
-    "title": "Meistä",
-    "content": "Olemme intohimoisia kehittäjiä, jotka ovat omistautuneet luomaan tyylikkäitä, käyttäjäystävällisiä digitaalisia kokemuksia, jotka inspiroivat ja sitouttavat."
+    "title": "À propos de Creative Dev",
+    "subHead": "La créativité n'est pas toujours au centre du développement, mais quand elle l'est, elle se démarque",
+    "sweetspot": {
+      "title": "Le point d'équilibre (Sweetspot)",
+      "txt1": "Dans le cadre de mon travail, j'ai rencontré des développeurs exceptionnels et d'impressionnants graphistes, cependant un trait commun parmi eux était que les développeurs sont peu doués pour le design et que les graphistes n'ont presque aucune compétence en codage.",
+      "txt2": "Si seulement les développeurs pouvaient penser comme des designers et les designers comme des développeurs, on serait au courant de toutes les possibilités techniques et de design disponibles et aussi conscient des limitations. C'est là que mon ingrédient secret entre en jeu. **Je conçois et je code**, et je place la barre très haut sur les deux aspects.",
+      "txt3": "Ce vide sur le marché est une opportunité qui frappe à ma porte. Juste la commodité pure de tout cela et la transition fluide entre les deux domaines... le point d'équilibre... c'est là que la magie opère."
+    },
+    "superpower": {
+      "title": "Créer des Interfaces Utilisateur — Ma Superpuissance",
+      "txt1": "Avec mon mélange unique de créativité, d'expertise technique et d'une compréhension approfondie du comportement de l'utilisateur, je possède la superpuissance d'insuffler la vie aux produits numériques. Je canalise ma passion pour le design d'interface utilisateur pour créer des interfaces qui non seulement ont un aspect époustouflant, mais qui améliorent également l'expérience utilisateur globale.",
+      "txt2": "Ma superpuissance réside dans ma capacité à fusionner l'esthétique et la fonctionnalité de manière transparente. Je considère chaque aspect du parcours utilisateur, concevant méticuleusement chaque point d'interaction pour assurer une expérience fluide et intuitive. Du moment où les utilisateurs atterrissent sur la plateforme à la conversion finale, je m'efforce de créer une interface utilisateur visuellement cohérente et engageante qui les maintient accros.",
+      "txt3": "J'écoute, je collabore et j'exploite ma superpuissance pour créer des interfaces qui résonnent avec votre public cible, renforcent votre identité de marque et génèrent des résultats mesurables.",
+      "txt4": "Découvrez le pouvoir d'un design d'interface utilisateur exceptionnel. Unissons nos forces pour transformer votre présence numérique et créer des expériences qui laissent un impact durable. Ensemble, nous pouvons concrétiser vos rêves numériques."
+    },
+    "htmlCss": {
+      "title": "Facile à apprendre mais difficile à maîtriser",
+      "txt1": "HTML et CSS sont souvent mal vus par les développeurs, en particulier ceux qui travaillent principalement avec des langages de programmation ou des frameworks plus complexes.",
+      "txt2": "Simplicité Perçue : HTML et CSS sont souvent considérés comme des langages de 'niveau débutant' en raison de leur syntaxe et de leurs concepts relativement simples. Certains développeurs peuvent sous-estimer leur importance ou les considérer comme moins stimulants par rapport à des langages plus avancés comme JavaScript ou Python.",
+      "txt3": "Cependant, malgré ces perceptions, HTML et CSS restent des compétences fondamentales pour le développement web et sont essentiels pour créer des expériences web visuellement attrayantes, accessibles et réactives. Ils fournissent les blocs de construction pour créer des interfaces utilisateur, structurer le contenu et styliser les pages web.",
+      "txt4": "En fin de compte, bien que HTML et CSS ne soient pas aussi glamour ou à la pointe que d'autres technologies, ils sont fondamentaux pour le processus de développement web. Les développeurs qui prennent le temps de maîtriser HTML et CSS et de comprendre leurs capacités peuvent créer des expériences web élégantes, efficaces et conviviales."
+    }
   },
   "PortfolioPage": {
-    "title": "Portfoliomme",
-    "content": "Tutustu kuratoituun valikoimaan parhaita töitämme – moderneista verkkosovelluksista interaktiivisiin suunnitteluprojekteihin."
+    "title": "Notre Portfolio",
+    "content": "Explorez une sélection soignée de nos meilleures réalisations — des applications web modernes aux projets de design interactifs."
   },
   "ContactPage": {
-    "title": "Ota yhteyttä",
-    "content": "Haluaisimme kuulla sinusta! Ota meihin yhteyttä yhteistyöehdotuksissa, tiedusteluissa tai vain tervehtiäksesi."
+    "title": "Premier Contact",
+    "subHead": "C'est là que tout commence",
+    "txt1": "Mettons en commun nos talents, partageons des idées et exploitons notre sagesse collective. Créons des solutions qui non seulement répondent aux demandes actuelles du marché, mais ouvrent également la voie à un succès durable à long terme.",
+    "txt2": "Que vous ayez besoin d'une refonte complète de l'interface utilisateur, d'une assistance sur des éléments spécifiques ou d'un support continu, **je suis là pour vous aider**.",
+    "txt3": "Un mot sur moi-même — Je suis Shankar Krishnasamy. Je vis à Bangalore, en Inde. Bangalore est le pôle technologique informatique de l'Inde — un endroit très dynamique pour tout ce qui touche à l'informatique. Et oui, l'enthousiasme pour l'informatique déteint sur quiconque vient ici.",
+    "txt4": "En savoir plus sur moi via mon profil LinkedIn",
+    "contact": "Contactez-moi via WhatsApp, Email ou Téléphone."
   },
   "Navigation": {
-    "home": "Koti",
+    "home": "Accueil",
     "portfolio": "Portfolio",
-    "about": "Meistä",
-    "contact": "Ota yhteyttä"
+    "about": "À Propos",
+    "contact": "Contact"
   },
   "Header": {
-    "ariaLabel": "Kotisivu"
+    "ariaLabel": "Page d'accueil"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Maquettes Filaires (Wireframes) / Prototypes",
+      "description": "Les maquettes filaires haute fidélité créées à l'aide de HTML, CSS, JavaScript ou React permettent de tester et d'affiner la mise en page et la fonctionnalité avant d'investir du temps et des ressources."
+    },
+    "ux": {
+      "title": "Conception d'Expérience Utilisateur (UX)",
+      "description": "Mon approche privilégie les besoins et les objectifs de vos utilisateurs, garantissant que chaque interaction avec votre produit ou site web soit intuitive, efficace et agréable."
+    },
+    "react": {
+      "title": "Interfaces React / Next.js",
+      "description": "Que vous construisiez une petite application monopage ou une grande plateforme au niveau de l'entreprise, tirez le meilleur parti de tous les avantages de React Js et Next Js."
+    },
+    "accessibility": {
+      "title": "Accessibilité",
+      "description": "Conformité complète à la liste de contrôle WCAG 2.0 dès le départ. En privilégiant l'accessibilité, nous ne faisons pas que satisfaire les exigences légales, nous favorisons également un sentiment d'inclusivité, de diversité et de responsabilité sociale."
+    },
+    "responsive": {
+      "title": "Design Réactif (Responsive Design)",
+      "description": "Des expériences réactives fluides et optimisées garantissent que le contenu, la mise en page et l'expérience utilisateur restent cohérents sur tous les appareils tels que les ordinateurs de bureau, les ordinateurs portables, les tablettes et les smartphones."
+    },
+    "graphic": {
+      "title": "Conception Graphique",
+      "description": "Il ne s'agit pas seulement de créer des designs visuellement attrayants; il s'agit de construire une identité visuelle forte qui vous distingue de la concurrence et résonne avec votre public cible."
+    }
   }
 }

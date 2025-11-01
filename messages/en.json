@@ -4,6 +4,18 @@
     "title": "Bring Your Applications to Life!",
     "content": "Transform your applications into intuitive, engaging experiences",
     "content2": "with Modular, Responsive, and Accessible Components",
+
+    "interfaces": {
+      "title": "Where Great Interfaces Are Born",
+      "txt1": "Discover the smart way to design and build applications"
+    },
+
+    "uiDesign": {
+      "title": "User-centered Design — the Game Changer",
+      "txt1": "Not just a pretty face — it’s a seamless, easy-to-use User Experience.",
+      "txt2": "A truly user-centered design balances aesthetics, accessibility, and performance, ensuring that every interface not only looks elegant but feels effortless to use.",
+      "image": "pic"
+    },
     "aesthetic": {
       "title": "Aesthetic-Usability Effect",
       "txt1": "The aesthetic-usability effect refers to users’ tendency to perceive attractive products as more usable. People tend to believe that things that look better will work better — even if they aren’t actually more effective or efficient.",
@@ -15,14 +27,14 @@
       "title": "User Interface Advantage",
       "txt1": "Whether you need a complete UI overhaul or assistance with specific elements, I am well equipped to handle projects of all sizes and complexities. I leverage extensive experience in design principles, industry best practices, and cutting-edge tools to deliver UI designs that stand out from the competition.",
       "txt2": "With a focus on responsive design, my UI solutions adapt seamlessly across different devices and screen sizes. This ensures that your users can access your digital platforms, whether it's a web site or mobile application, and enjoy a consistent and optimised experience.",
-      "txt3": "Its also about organizing and structuring information in a way that is intuitive and easy to navigate. This involves creating clear hierarchies, labeling systems, and navigation menus to help users find the information they need quickly and effortlessly.",
+      "txt3": "It’s also about organizing and structuring information in a way that is intuitive and easy to navigate. This involves creating clear hierarchies, labeling systems, and navigation menus to help users find the information they need quickly and effortlessly.",
       "image": "pic"
     },
     "minimalism": {
-      "title": "Less is More",
+      "title": "Minimalism - Form Meets Function",
       "txt1": "'Less is more' is a design principle that emphasizes the power and effectiveness of simplicity. It suggests that removing unnecessary elements and focusing on essential elements can often result in a more impactful and aesthetically pleasing design.",
       "txt2": "In a world saturated with information and visual noise, minimalism offers a breath of fresh air. By removing excess elements and stripping designs down to their essential components, we create interfaces that are clean, uncluttered, and easy to navigate. This intentional simplification allows users to focus on the core message and functionality, enhancing their overall experience.",
-      "txt3": "Minimalism is not about sacrificing aesthetics; it's about finding the perfect balance between form and function. I carefully select typography, colors, and imagery to create a harmonious visual language. Every element serves a purpose, and nothing is included without careful consideration.",
+      "txt3": "The Minimalism version that I follow is not about sacrificing aesthetics; it's about finding the perfect balance between form and function. I carefully select typography, colors, and imagery to create a harmonious visual language. Every element serves a purpose, and nothing is included without careful consideration.",
       "txt4": "Beyond visual appeal, minimalism also contributes to improved usability. By eliminating unnecessary complexity, users can quickly understand and interact with the interface, reducing cognitive load and friction. This streamlined approach ensures a seamless user journey and encourages users to engage more deeply.",
       "image": "pic"
     }

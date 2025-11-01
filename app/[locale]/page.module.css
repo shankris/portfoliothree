@@ -2,13 +2,14 @@
   min-height: 90vh;
   width: 100%;
   margin: 0 auto 10px;
-  background-color: #fff;
+  /* background-color: #fff; */
+
 }
 
 .section {
   min-height: 60vh;
   width: 100%;
-  padding: 80px 0;
+  padding: 40px 0;
 }
 
 .section:nth-child(odd) {
@@ -55,16 +56,20 @@ h2.heading {
   /* background-color: #999999; */
 }
 
-.col2 {
-  min-width: 450px;
-  background-color: #cccccc;
+.col2a {
+  min-width: 300px;
+  /* background-image: url('/img/phone1_dark.png'); */
+  background-image: var(--img-phone-bg);
+  height: 560px;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 .twoColFlex {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 10px;
+  gap: 30px;
 }
 
 .left, .right {
@@ -77,4 +82,11 @@ h2.heading {
 .sectionTxt {
   margin: 18px 0;
   line-height: 1.5;
+}
+
+.txt {
+  width: 800px;
+  max-width: 96%;
+  margin: 20px auto;
+  text-align: center;
 }

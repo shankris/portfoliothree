@@ -273,3 +273,7 @@ main.mainDiv {
   justify-content: space-between;
   align-items: center;
 }
+
+.main {
+  padding: calc(var(--headerHeight) + 40px) 0 0 0
+}
