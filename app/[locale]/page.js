@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import styles from "./page.module.css";
 
 import FeaturesColumn from "@/components/FeaturesColumn/FeaturesColumn";
+import Image from "next/image";
 
 export default async function Home() {
   const t = await getTranslations("HomePage");
@@ -12,11 +13,11 @@ export default async function Home() {
       <div className='hero'>
         <h1 className='heading'>{t("title")}</h1>
         <div className='subHead'>
-          {t("content")} {t("content2")}
+          <p>{t("content")}</p>
         </div>
       </div>
 
-      <section className='section'>
+      <section className='features'>
         <div className='container'>
           <h2 className='heading'>{t("interfaces.title")}</h2>
           <div className='subHead'>{t("interfaces.txt1")}</div>
@@ -34,12 +35,23 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className={styles.section}>
+      <section className='section'>
         <div className='container'>
           <h2 className='heading'>{t("uiDesign.title")}</h2>
           <div className='subHead'>{t("uiDesign.txt1")}</div>
-          Image
-          <div className='sectionTxt'>{t("uiDesign.txt2")}</div>
+          <div className='imageCenterDiv'>
+            <Image
+              src='/img/phoneStagger.png'
+              alt='phone stagger'
+              width={800}
+              height={600}
+              className={styles.phone}
+            />
+          </div>
+
+          <div className='subHead'>
+            <p>{t("uiDesign.txt2")}</p>
+          </div>
         </div>
       </section>
 

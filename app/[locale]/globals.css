@@ -279,7 +279,7 @@ main.mainDiv {
 }
 
 .hero {
-  min-height: 90vh;
+  min-height: 80vh;
   width: 100%;
   margin: 0 auto 10px;
   /* background-color: #fff; */
@@ -308,11 +308,18 @@ h2.heading {
 }
 
 .subHead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+
+  text-wrap: pretty;
+  /* max-width: 65ch; */
   text-align: center;
   color: #808080;
   font-weight: 400;
-  font-size: 26px;
-  padding: 10px;
+  font-size: 22px;
+  padding: 4px;
   margin: 0 0 20px 0;
   line-height: 1.3;
 }
@@ -342,6 +349,13 @@ h2.heading {
   max-width: 96%;
   margin: 20px auto;
   text-align: center;
+}
+
+.imageCenterDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
 }
 
 

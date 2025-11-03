@@ -2,8 +2,7 @@
   "language": "Language: English",
   "HomePage": {
     "title": "Bring Your Applications to Life!",
-    "content": "Transform your applications into intuitive, engaging experiences",
-    "content2": "with Modular, Responsive, and Accessible Components",
+    "content": "Transform your applications into intuitive, engaging experiences with Modular, Responsive, and Accessible Components",
 
     "interfaces": {
       "title": "Where Great Interfaces Are Born",
@@ -39,7 +38,7 @@
       "image": "pic"
     },
     "wingman": {
-      "title": "ChatGPT - my Wingman",
+      "title": "ChatGPT - The Wingman",
       "txt1": "As a web developer and designer, I’ve embraced Artificial Intelligence as a core part of my creative process — accelerating development and elevating design quality.",
       "txt2": "AI has evolved from a futuristic concept into an indispensable digital collaborator. It efficiently manages repetitive, time-consuming tasks, allowing me to focus on what truly matters: crafting intuitive experiences, solving complex problems, and designing with purpose.",
       "txt3": "A great example of this synergy — this very website is available in multiple languages. With a few guided prompts to ChatGPT, the entire website comes alive in 23 languages, ready for a global audience — a testament to how far creativity and code can go when paired with AI."

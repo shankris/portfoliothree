@@ -25,6 +25,10 @@
   background-repeat: no-repeat;
 }
 
+.features {
+  background-color: transparent;
+}
+
 @media screen and (max-width: 1024px) {
   .col2a {
     min-width: 300px;
