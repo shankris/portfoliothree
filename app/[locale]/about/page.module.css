@@ -7,3 +7,38 @@
 .title, .subHead {
   text-align: center;
 }
+
+.linkedIn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background-color: #ededed;
+  border-radius: 4px;
+}
+
+.linkedinButton {
+  display: flex;
+  /* 👈 This is the key fix */
+  align-items: center;
+  gap: 18px;
+  text-decoration: none;
+  color: #000;
+  padding: 10px 20px;
+}
+
+.logoContainer {
+  width: 50px;
+}
+
+.textContainer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.aboutHeroImage {
+  margin: 30px auto;
+}

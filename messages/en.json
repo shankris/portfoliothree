@@ -8,7 +8,6 @@
       "title": "Where Great Interfaces Are Born",
       "txt1": "Discover the smart way to design and build applications"
     },
-
     "uiDesign": {
       "title": "User-centered Design — the Game Changer",
       "txt1": "Not just a pretty face — it’s a seamless, easy-to-use User Experience.",
@@ -47,6 +46,12 @@
   "AboutPage": {
     "title": "About Creative Dev",
     "subHead": "Creativity isn’t always the focus in development, but when it is, it shows.",
+
+    "AboutMe": {
+      "title": "Experiences from India's Tech Capital",
+      "txt1": "Residing in Bangalore, the IT Tech hub of India, feels like being in the midst of a beehive of activity. This high-stakes, fast-paced environment demands peak performance — all deliverables being due yesterday. However, the sheer enthusiasm and robust work ethic here is infectious, and I’ve channeled that collective energy to hone my skills and now bring a wealth of experience in web design and development to tackle complex, real-world problems.",
+      "txt2": "Connect with me on LinkedIn as I chart my course through the rough seas of web design and development."
+    },
     "sweetspot": {
       "title": "The Sweetspot",
       "txt1": "As part of my work I've come across some exceptional Developers and awesome Graphic Designers, however one common trait among them all were that Developers are poor at designing and Graphic Designers have almost no coding skills to speak of.",
@@ -77,10 +82,20 @@
     "subHead": "This is where it all begins",
     "txt1": "Let's pool our talents, share ideas, and leverage our collective wisdom. Let's create solutions that not only fulfill current market demands but also pave the way for long-term, sustainable success.",
     "txt2": "Whether you need a complete UI overhaul, assistance with specific elements, or ongoing support, I'm here to help.",
-    "txt3": "A word about myself — I am Shankar Krishnasamy. I live in Bangalore, India. Bangalore is the IT Tech hub of India — a very happening place for all things IT. And yes, the IT enthusiasm does rub off on anyone who comes here.",
-    "txt4": "Learn more about me from my LinkedIn Profile",
-    "contact": "Get in touch with me through WhatsApp, Email, or Phone."
+    "contact": "Get in touch with me through email.",
+    "uxCase": {
+      "title": "The UX case against 'Contact Forms'",
+      "txt1": "Submitting a contact form is a controlled action, whereas writing an email is free-form — something most users naturally prefer.",
+      "txt2": "Users can easily mistype information (such as their email address), which could result in a lost lead. However, when using their own email client, the sender’s address is automatically included — eliminating this risk.",
+      "txt3": "An email is saved to the Sent folder, giving the user context when reading the reply.",
+      "txt4": "Additionally, replies to previously sent email is far less likely to end up in spam or junk folders.",
+      "txt5": "Emails provide a clear conversation history, making it easier for users to follow up or reference previous communication.",
+      "txt6": "Email allows users to attach files, links, or screenshots naturally — without restrictive form fields.",
+      "txt7": "Contact forms often have poor mobile usability or accessibility issues (e.g., small input fields, unclear validation).",
+      "image": "pic"
+    }
   },
+
   "Navigation": {
     "home": "Home",
     "portfolio": "Portfolio",

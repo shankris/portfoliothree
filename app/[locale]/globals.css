@@ -283,10 +283,14 @@ main.mainDiv {
   width: 100%;
   margin: 0 auto 10px;
   /* background-color: #fff; */
+
+
 }
 
+
+
 .section {
-  min-height: 40vh;
+  min-height: 60vh;
   width: 100%;
   padding: 40px 0;
 }
@@ -358,6 +362,32 @@ h2.heading {
   margin: 20px auto;
 }
 
+.link {
+  color: var(--accent-color, #0077b5);
+  /* LinkedIn blue */
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 1rem;
+  padding: 4px 10px
+}
+
+
+a:focus-visible {
+  outline: 2px solid #0077b5;
+  /* LinkedIn blue border when tabbed */
+  outline-offset: 3px;
+  text-decoration: none;
+}
 
 @media screen and (max-width: 768px) {
   .twoColFlex {
