@@ -1,28 +1,132 @@
 {
-  "language": "Language: Swedish",
+  "language": "Språk: Svenska",
   "HomePage": {
-    "title": "Hej!",
-    "content": "Välkommen till vår webbplats."
+    "title": "Ge Dina Applikationer Liv!",
+    "content": "Förvandla dina applikationer till intuitiva, engagerande upplevelser med Modulära, Responsiva och Tillgängliga Komponenter",
+    "interfaces": {
+      "title": "Där Stora Gränssnitt Föds",
+      "txt1": "Upptäck det smarta sättet att designa och bygga applikationer"
+    },
+    "uiDesign": {
+      "title": "Användarcentrerad Design — Game Changern",
+      "txt1": "Inte bara ett vackert yttre — det är en sömlös, lättanvänd Användarupplevelse.",
+      "txt2": "En verkligt användarcentrerad design balanserar estetik, tillgänglighet och prestanda, vilket säkerställer att varje gränssnitt inte bara ser elegant ut utan också känns enkelt att använda.",
+      "image": "pic"
+    },
+    "aesthetic": {
+      "title": "Estetisk-Användbarhets Effekt",
+      "txt1": "Den estetiska-användbarhetseffekten hänvisar till användares tendens att uppfatta attraktiva produkter som mer användbara. Människor tenderar att tro att saker som ser bättre ut kommer att fungera bättre — även om de faktiskt inte är mer effektiva eller effektiva.",
+      "txt2": "Estetiska designer ser enklare ut att använda och har en högre sannolikhet att användas, oavsett om de faktiskt är enklare att använda eller inte.",
+      "txt3": "Emotionell Påverkan och Användarnöjdhet: Estetik kan framkalla känslor och skapa en trevlig användarupplevelse. När användare tycker att en design är visuellt tilltalande och känslomässigt engagerande, ökar det deras totala nöjdhet med produkten. Denna positiva känslomässiga koppling främjar en känsla av glädje och kan positivt påverka deras uppfattning om användbarhet, även om de stöter på användbarhetsutmaningar.",
+      "image": "pic"
+    },
+    "uiAdvantage": {
+      "title": "Fördel med Användargränssnitt",
+      "txt1": "Oavsett om du behöver en komplett UI-översyn eller assistans med specifika element, är jag väl utrustad för att hantera projekt av alla storlekar och komplexiteter. Jag utnyttjar omfattande erfarenhet av designprinciper, branschens bästa praxis och banbrytande verktyg för att leverera UI-designer som sticker ut från konkurrensen.",
+      "txt2": "Med fokus på responsiv design anpassar sig mina UI-lösningar sömlöst över olika enheter och skärmstorlekar. Detta säkerställer att dina användare kan komma åt dina digitala plattformar, oavsett om det är en webbplats eller mobilapplikation, och njuta av en konsekvent och optimerad upplevelse.",
+      "txt3": "Det handlar också om att organisera och strukturera information på ett sätt som är intuitivt och lätt att navigera. Detta innebär att skapa tydliga hierarkier, märkningssystem och navigeringsmenyer för att hjälpa användare att hitta informationen de behöver snabbt och enkelt.",
+      "image": "pic"
+    },
+    "minimalism": {
+      "title": "Minimalism - Form Möter Funktion",
+      "txt1": "'Mindre är mer' är en designprincip som betonar kraften och effektiviteten i enkelhet. Den antyder att borttagandet av onödiga element och fokus på väsentliga element ofta kan resultera i en mer slagkraftig och estetiskt tilltalande design.",
+      "txt2": "I en värld mättad med information och visuellt brus erbjuder minimalism en fläkt av frisk luft. Genom att ta bort överflödiga element och skala ner designer till deras väsentliga komponenter, skapar vi gränssnitt som är rena, överskådliga och lätta att navigera. Denna avsiktliga förenkling gör att användarna kan fokusera på kärnmeddelandet och funktionaliteten, vilket förbättrar deras övergripande upplevelse.",
+      "txt3": "Den version av minimalism som jag följer handlar inte om att offra estetik; det handlar om att hitta den perfekta balansen mellan form och funktion. Jag väljer noggrant typografi, färger och bilder för att skapa ett harmoniskt visuellt språk. Varje element tjänar ett syfte, och ingenting inkluderas utan noggrant övervägande.",
+      "txt4": "Utöver visuell tilltalande bidrar minimalism också till förbättrad användbarhet. Genom att eliminera onödig komplexitet kan användare snabbt förstå och interagera med gränssnittet, vilket minskar kognitiv belastning och friktion. Denna strömlinjeformade strategi säkerställer en sömlös användarresa och uppmuntrar användare att engagera sig djupare.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - Högra Handen (The Wingman)",
+      "txt1": "Som webbutvecklare och designer har jag anammat Artificiell Intelligens som en kärndel av min kreativa process — vilket påskyndar utvecklingen och höjer designkvaliteten.",
+      "txt2": "AI har utvecklats från ett futuristiskt koncept till en oumbärlig digital samarbetspartner. Den hanterar effektivt repetitiva, tidskrävande uppgifter, vilket gör att jag kan fokusera på det som verkligen betyder något: att skapa intuitiva upplevelser, lösa komplexa problem och designa med syfte.",
+      "txt3": "Ett utmärkt exempel på denna synergi — den här webbplatsen är tillgänglig på flera språk. Med några guidade uppmaningar till ChatGPT får hela webbplatsen liv på 23 språk, redo för en global publik — ett bevis på hur långt kreativitet och kod kan nå när de paras ihop med AI."
+    }
   },
   "AboutPage": {
-    "title": "Om Oss",
-    "content": "Vi är passionerade utvecklare dedikerade till att skapa eleganta, användarvänliga digitala upplevelser som inspirerar och engagerar."
+    "title": "Om Creative Dev",
+    "subHead": "Kreativitet är inte alltid fokus i utveckling, men när den är det, syns det.",
+    "AboutMe": {
+      "title": "Erfarenheter från Indiens Teknikhuvudstad",
+      "txt1": "Att bo i Bangalore, IT-tekniknavet i Indien, känns som att vara mitt i en bikupa av aktivitet. Denna miljö med höga insatser och snabbt tempo kräver topprestanda — alla leveranser ska helst vara klara igår.",
+      "txt2": "Men den rena **entusiasmen och robusta arbetsmoralen** i Bangalore är smittsam, och jag har kanaliserat den **kollektiva energin** för att finslipa mina färdigheter och tar nu med mig en rik erfarenhet inom webbdesign och utveckling för att tackla komplexa problem i verkligheten.",
+      "txt3": "Anslut med mig på LinkedIn när jag stakar ut min kurs genom webbdesign- och utvecklingens tuffa hav."
+    },
+    "sweetspot": {
+      "title": "The Sweetspot (Den Optimala Platsen)",
+      "txt1": "Som en del av mitt arbete har jag stött på några exceptionella Utvecklare och fantastiska Grafiska Designers, men ett gemensamt drag hos dem alla var att Utvecklare är dåliga på att designa och Grafiska Designers har nästan inga kodningsfärdigheter att tala om.",
+      "txt2": "Om bara Utvecklare kunde tänka som Designers och Designers som Utvecklare, skulle man vara medveten om alla tekniska och designmässiga möjligheter som finns tillgängliga och även vara medveten om begränsningarna. Det är här min hemliga ingrediens kommer i förgrunden. Jag Designar och jag Kodar, och jag sätter ribban ganska högt på båda punkterna.",
+      "txt3": "Denna marknadslucka är en möjlighet som knackar på min dörr. Bara den rena bekvämligheten i allt och den sömlösa övergången fram och tillbaka mellan de två sfärerna... den optimala platsen... det är där magin händer."
+    },
+    "superpower": {
+      "title": "Skapande av Användargränssnitt — Min Superkraft",
+      "txt1": "Med min unika blandning av kreativitet, teknisk expertis och en djup förståelse för användarbeteende, besitter jag superkraften att blåsa liv i digitala produkter. Jag kanaliserar min passion för UI-design för att skapa gränssnitt som inte bara ser fantastiska ut utan också höjer den övergripande användarupplevelsen.",
+      "txt2": "Min superkraft ligger i min förmåga att sömlöst blanda estetik med funktionalitet. Jag överväger varje aspekt av användarresan och designar noggrant varje interaktionspunkt för att säkerställa en smidig och intuitiv upplevelse. Från det ögonblick användare landar på plattformen till den slutliga konverteringen strävar jag efter att skapa ett visuellt sammanhängande och engagerande UI som håller dem intresserade.",
+      "txt3": "Jag lyssnar, samarbetar och utnyttjar min superkraft för att skapa gränssnitt som resonerar med din målgrupp, stärker ditt varumärkes identitet och driver mätbara resultat.",
+      "txt4": "Upplev kraften i exceptionell UI-design. Låt oss förena våra krafter och transformera din digitala närvaro och skapa upplevelser som lämnar ett varaktigt intryck. Tillsammans kan vi förverkliga dina digitala drömmar."
+    },
+    "htmlCss": {
+      "title": "Lätt att Lära sig men Svårt att Bemästra",
+      "txt1": "HTML och CSS får ofta dåligt rykte från utvecklare, särskilt de som primärt arbetar med mer komplexa programmeringsspråk eller ramverk.",
+      "txt2": "Upplevd Enkelhet: HTML och CSS ses ofta som 'ingångsnivå'-språk på grund av deras relativt enkla syntax och koncept. Vissa utvecklare kan underskatta deras betydelse eller se dem som mindre utmanande jämfört med mer avancerade språk som JavaScript eller Python.",
+      "txt3": "Men trots dessa uppfattningar förblir HTML och CSS grundläggande färdigheter för webbutveckling och är avgörande för att skapa visuellt tilltalande, tillgängliga och responsiva webbupplevelser. De tillhandahåller byggstenarna för att skapa användargränssnitt, strukturera innehåll och stilisera webbsidor.",
+      "txt4": "I slutändan, även om HTML och CSS kanske inte är lika glamorösa eller banbrytande som andra tekniker, är de grundläggande för webbutvecklingsprocessen. Utvecklare som tar sig tid att bemästra HTML och CSS och förstår deras kapacitet kan skapa eleganta, effektiva och användarvänliga webbupplevelser."
+    }
   },
   "PortfolioPage": {
     "title": "Vår Portfölj",
-    "content": "Utforska ett kurerat urval av vårt bästa arbete – från moderna webbapplikationer till interaktiva designprojekt."
+    "content": "Utforska ett kurerat urval av vårt bästa arbete — från moderna webbapplikationer till interaktiva designprojekt."
   },
   "ContactPage": {
-    "title": "Kontakta Oss",
-    "content": "Vi vill gärna höra från dig! Hör av dig till oss för samarbeten, förfrågningar eller bara för att säga hej."
+    "title": "Första Kontakten",
+    "subHead": "Det är här allt börjar",
+    "txt1": "Låt oss samla våra talanger, dela idéer och utnyttja vår kollektiva visdom. Låt oss skapa lösningar som inte bara uppfyller nuvarande marknadskrav utan också banar väg för långsiktig, hållbar framgång.",
+    "txt2": "Oavsett om du behöver en komplett UI-översyn, assistans med specifika element eller löpande support, är jag här för att hjälpa till.",
+    "contact": "Kontakta mig via e-post.",
+    "uxCase": {
+      "title": "UX-argumentet mot 'Kontaktformulär'",
+      "txt1": "Att skicka ett kontaktformulär är en kontrollerad åtgärd, medan att skriva ett e-postmeddelande är fritt utformande — något de flesta användare naturligt föredrar.",
+      "txt2": "Användare kan lätt felstava information (som sin e-postadress), vilket kan leda till en förlorad lead. Men när man använder sin egen e-postklient inkluderas avsändarens adress automatiskt — vilket eliminerar denna risk.",
+      "txt3": "Ett e-postmeddelande sparas i mappen 'Skickat', vilket ger användaren sammanhang när de läser svaret.",
+      "txt4": "Dessutom är svar på tidigare skickade e-postmeddelanden mycket mindre benägna att hamna i spam- eller skräppostmappar.",
+      "txt5": "E-postmeddelanden ger en tydlig konversationshistorik, vilket gör det lättare för användare att följa upp eller referera till tidigare kommunikation.",
+      "txt6": "E-post tillåter användare att naturligt bifoga filer, länkar eller skärmdumpar — utan begränsande formulärfält.",
+      "txt7": "Kontaktformulär har ofta dålig mobilanvändbarhet eller tillgänglighetsproblem (t.ex. små inmatningsfält, otydlig validering).",
+      "image": "pic"
+    }
   },
   "Navigation": {
     "home": "Hem",
     "portfolio": "Portfölj",
-    "about": "Om oss",
+    "about": "Om",
     "contact": "Kontakt"
   },
   "Header": {
     "ariaLabel": "Hemsida"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Wireframes / Prototyper",
+      "description": "High-Fidelity wireframes skapade med HTML, CSS, JavaScript eller React möjliggör testning och förfining av layout och funktionalitet innan tid och resurser investeras."
+    },
+    "ux": {
+      "title": "Användarupplevelsedesign",
+      "description": "Mitt tillvägagångssätt prioriterar dina användares behov och mål, vilket säkerställer att varje interaktion med din produkt eller webbplats är intuitiv, effektiv och njutbar."
+    },
+    "react": {
+      "title": "React / Next.js Gränssnitt",
+      "description": "Oavsett om du bygger en liten en-sidig applikation eller en stor plattform på företagsnivå, utnyttja all godhet från React Js och Next Js till fullo."
+    },
+    "accessibility": {
+      "title": "Tillgänglighet",
+      "description": "Fullständig WCAG 2.0 checklist-efterlevnad från start. Genom att prioritera tillgänglighet möter vi inte bara lagkrav utan främjar också en känsla av inkludering, mångfald och socialt ansvar."
+    },
+    "responsive": {
+      "title": "Responsiv Design",
+      "description": "Sömlösa och optimerade responsiva upplevelser säkerställer att innehåll, layout och användarupplevelse förblir konsekventa över enheter som stationära datorer, bärbara datorer, surfplattor och smartphones."
+    },
+    "graphic": {
+      "title": "Grafisk Design",
+      "description": "Det handlar inte bara om att skapa visuellt tilltalande designer; det handlar om att bygga en stark visuell identitet som skiljer dig från konkurrensen och resonerar med din målgrupp."
+    }
   }
 }

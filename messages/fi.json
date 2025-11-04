@@ -1,111 +1,132 @@
 {
-  "language": "Langue : Français",
+  "language": "Kieli: Suomi",
   "HomePage": {
-    "title": "Donnez vie à vos applications !",
-    "content": "Transformez vos applications en expériences intuitives et engageantes",
-    "content2": "avec des composants modulaires, réactifs et accessibles",
+    "title": "Herätä Sovelluksesi Elämään!",
+    "content": "Muuta sovelluksesi intuitiivisiksi, mukaansatempaaviksi kokemuksiksi Modulaaristen, Responsiivisten ja Saavutettavien Komponenttien avulla",
     "interfaces": {
-      "title": "Là où naissent les excellentes interfaces",
-      "txt1": "Découvrez la manière intelligente de concevoir et de développer des applications"
+      "title": "Missä Mahtavat Käyttöliittymät Syntyvät",
+      "txt1": "Löydä älykäs tapa suunnitella ja rakentaa sovelluksia"
     },
     "uiDesign": {
-      "title": "Conception centrée sur l'utilisateur — un tournant décisif",
-      "txt1": "Pas seulement un joli visage — c'est une Expérience Utilisateur fluide et facile à utiliser.",
-      "image": "image"
+      "title": "Käyttäjäkeskeinen Suunnittelu — Pelin Muuttaja",
+      "txt1": "Ei vain kauniit kasvot — se on saumaton, helppokäyttöinen Käyttäjäkokemus.",
+      "txt2": "Todella käyttäjäkeskeinen suunnittelu tasapainottaa estetiikan, saavutettavuuden ja suorituskyvyn, varmistaen, että jokainen käyttöliittymä ei vain näytä elegantilta, vaan tuntuu vaivattomalta käyttää.",
+      "image": "pic"
     },
     "aesthetic": {
-      "title": "Effet Esthétique-Utilisabilité",
-      "txt1": "L'effet esthétique-utilisabilité fait référence à la tendance des utilisateurs à percevoir les produits attrayants comme plus utilisables. Les gens ont tendance à croire que les choses qui ont une meilleure apparence fonctionneront mieux — même si elles ne sont pas réellement plus efficaces ou efficientes.",
-      "txt2": "Les designs esthétiques semblent plus faciles à utiliser et ont une probabilité plus élevée d'être utilisés, qu'ils le soient réellement ou non.",
-      "txt3": "Impact émotionnel et satisfaction de l'utilisateur : L'esthétique peut évoquer des émotions et créer une expérience utilisateur agréable. Lorsque les utilisateurs trouvent un design visuellement attrayant et émotionnellement engageant, cela améliore leur satisfaction globale avec le produit. Cette connexion émotionnelle positive favorise un sentiment de plaisir et peut influencer positivement leur perception de l'utilisabilité, même s'ils rencontrent des défis d'utilisabilité.",
-      "image": "image"
+      "title": "Esteettisyyden ja Käytettävyyden Vaikutus",
+      "txt1": "Esteettisyyden ja käytettävyyden vaikutus viittaa käyttäjien taipumukseen mieltää houkuttelevat tuotteet käyttökelpoisemmiksi. Ihmiset uskovat yleensä, että asiat, jotka näyttävät paremmilta, toimivat paremmin — vaikka ne eivät todellisuudessa olisikaan tehokkaampia tai tuottavampia.",
+      "txt2": "Esteettiset suunnitelmat näyttävät helpommilta käyttää ja niillä on suurempi todennäköisyys tulla käytetyiksi, olivatpa ne todellisuudessa helpompia käyttää tai eivät.",
+      "txt3": "Emotionaalinen Vaikutus ja Käyttäjätyytyväisyys: Estetiikka voi herättää tunteita ja luoda miellyttävän käyttäjäkokemuksen. Kun käyttäjät pitävät suunnittelua visuaalisesti houkuttelevana ja emotionaalisesti mukaansatempaavana, se parantaa heidän yleistä tyytyväisyyttään tuotteeseen. Tämä positiivinen tunneyhteys edistää nautinnon tunnetta ja voi vaikuttaa myönteisesti heidän käsitykseensä käytettävyydestä, vaikka he kohtaisivat käytettävyyden haasteita.",
+      "image": "pic"
     },
     "uiAdvantage": {
-      "title": "L'avantage de l'Interface Utilisateur",
-      "txt1": "Que vous ayez besoin d'une refonte complète de l'interface utilisateur ou d'une assistance sur des éléments spécifiques, je suis bien équipé pour gérer des projets de toutes tailles et complexités. Je m'appuie sur une vaste expérience des principes de conception, des meilleures pratiques de l'industrie et des outils de pointe pour fournir des conceptions d'interface utilisateur qui se démarquent de la concurrence.",
-      "txt2": "En mettant l'accent sur la conception **réactive** (*responsive design*), mes solutions d'interface utilisateur s'adaptent parfaitement à différents appareils et tailles d'écran. Cela garantit que vos utilisateurs peuvent accéder à vos plateformes numériques, qu'il s'agisse d'un site web ou d'une application mobile, et profiter d'une expérience cohérente et optimisée.",
-      "txt3": "Il s'agit également d'organiser et de structurer l'information d'une manière intuitive et facile à naviguer. Cela implique de créer des hiérarchies claires, des systèmes d'étiquetage et des menus de navigation pour aider les utilisateurs à trouver l'information dont ils ont besoin rapidement et sans effort.",
-      "image": "image"
+      "title": "Käyttöliittymän Etu",
+      "txt1": "Tarvitsetpa täydellisen käyttöliittymän uudistuksen tai apua tietyissä elementeissä, olen hyvin varusteltu käsittelemään kaikenkokoisia ja -monimutkaisia projekteja. Hyödynnän laajaa kokemusta suunnitteluperiaatteista, alan parhaista käytännöistä ja huippuluokan työkaluista toimittaakseni käyttöliittymäsuunnitelmia, jotka erottuvat kilpailijoista.",
+      "txt2": "Keskittymällä responsiiviseen suunnitteluun, käyttöliittymäratkaisuni mukautuvat saumattomasti eri laitteisiin ja näytön kokoihin. Tämä varmistaa, että käyttäjäsi voivat käyttää digitaalisia alustojasi, olipa kyseessä verkkosivusto tai mobiilisovellus, ja nauttia yhtenäisestä ja optimoidusta kokemuksesta.",
+      "txt3": "Kyse on myös tiedon järjestämisestä ja jäsentämisestä tavalla, joka on intuitiivinen ja helppo navigoida. Tähän sisältyy selkeiden hierarkioiden, merkintäjärjestelmien ja navigointivalikoiden luominen, jotta käyttäjät löytävät tarvitsemansa tiedon nopeasti ja vaivattomasti.",
+      "image": "pic"
     },
     "minimalism": {
-      "title": "Moins, c'est Plus",
-      "txt1": "« Moins, c'est plus » est un principe de conception qui met l'accent sur la puissance et l'efficacité de la simplicité. Il suggère que la suppression des éléments inutiles et la concentration sur les éléments essentiels peuvent souvent aboutir à un design plus percutant et esthétiquement agréable.",
-      "txt2": "Dans un monde saturé d'informations et de bruit visuel, le **minimalisme** offre une bouffée d'air frais. En supprimant l'excès d'éléments et en réduisant les designs à leurs composants essentiels, nous créons des interfaces épurées, claires et faciles à naviguer. Cette simplification intentionnelle permet aux utilisateurs de se concentrer sur le message et la fonctionnalité principaux, améliorant ainsi leur expérience globale.",
-      "txt3": "Le minimalisme ne consiste pas à sacrifier l'esthétique; il s'agit de trouver l'équilibre parfait entre la forme et la fonction. Je sélectionne soigneusement la typographie, les couleurs et l'imagerie pour créer un langage visuel harmonieux. Chaque élément sert un objectif, et rien n'est inclus sans une mûre réflexion.",
-      "txt4": "Au-delà de l'attrait visuel, le minimalisme contribue également à améliorer l'utilisabilité. En éliminant la complexité inutile, les utilisateurs peuvent rapidement comprendre et interagir avec l'interface, réduisant la charge cognitive et la friction. Cette approche simplifiée garantit un parcours utilisateur fluide et encourage les utilisateurs à s'engager plus profondément.",
-      "image": "image"
+      "title": "Minimalismi - Muoto Kohtaa Funktion",
+      "txt1": "'Vähemmän on enemmän' on suunnitteluperiaate, joka korostaa yksinkertaisuuden voimaa ja tehokkuutta. Se ehdottaa, että tarpeettomien elementtien poistaminen ja keskittyminen olennaisiin elementteihin voi usein johtaa vaikuttavampaan ja esteettisesti miellyttävämpään suunnitteluun.",
+      "txt2": "Maailmassa, joka on kyllästetty tiedolla ja visuaalisella melulla, minimalismi tarjoaa raikkaan tuulahduksen. Poistamalla ylimääräiset elementit ja riisumalla suunnitelmat niiden olennaisiin osiin, luomme käyttöliittymiä, jotka ovat puhtaita, selkeitä ja helppoja navigoida. Tämä tarkoituksellinen yksinkertaistaminen antaa käyttäjille mahdollisuuden keskittyä ydinviestiin ja toiminnallisuuteen, parantaen heidän kokonaiskokemustaan.",
+      "txt3": "Se minimalismin versio, jota noudatan, ei tarkoita estetiikan uhraamista; kyse on täydellisen tasapainon löytämisestä muodon ja funktion välillä. Valitsen huolellisesti typografian, värit ja kuvituksen luodakseni harmonisen visuaalisen kielen. Jokainen elementti palvelee tarkoitusta, eikä mitään sisällytetä ilman huolellista harkintaa.",
+      "txt4": "Visuaalisen houkuttelevuuden lisäksi minimalismi edistää myös parantunutta käytettävyyttä. Poistamalla tarpeettoman monimutkaisuuden käyttäjät voivat nopeasti ymmärtää ja olla vuorovaikutuksessa käyttöliittymän kanssa, mikä vähentää kognitiivista kuormitusta ja kitkaa. Tämä virtaviivainen lähestymistapa varmistaa saumattoman käyttäjäpolun ja kannustaa käyttäjiä sitoutumaan syvemmälle.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - Siipimies",
+      "txt1": "Verkkokehittäjänä ja suunnittelijana olen omaksunut tekoälyn luovan prosessini ydin osaksi — nopeuttaen kehitystä ja nostaen suunnittelun laatua.",
+      "txt2": "Tekoäly on kehittynyt futuristisesta konseptista välttämättömäksi digitaaliseksi yhteistyökumppaniksi. Se hallinnoi tehokkaasti toistuvia, aikaa vieviä tehtäviä, antaen minulle mahdollisuuden keskittyä siihen, mikä todella merkitsee: intuitiivisten kokemusten luomiseen, monimutkaisten ongelmien ratkaisemiseen ja tarkoitukselliseen suunnitteluun.",
+      "txt3": "Loistava esimerkki tästä synergiasta — tämä sama verkkosivusto on saatavilla useilla kielillä. Muutaman ohjatun kehotteen avulla ChatGPT:lle koko verkkosivusto herää eloon 23 kielellä, valmiina maailmanlaajuiselle yleisölle — todiste siitä, kuinka pitkälle luovuus ja koodi voivat päästä tekoälyn kanssa yhdistettynä."
     }
   },
   "AboutPage": {
-    "title": "À propos de Creative Dev",
-    "subHead": "La créativité n'est pas toujours au centre du développement, mais quand elle l'est, elle se démarque",
+    "title": "Tietoja Creative Devistä",
+    "subHead": "Luovuus ei aina ole kehityksen painopiste, mutta kun se on, se näkyy.",
+    "AboutMe": {
+      "title": "Kokemuksia Intian Teknologiakeskuksesta",
+      "txt1": "Asuminen Bangaloressa, Intian IT-teknologiakeskuksessa, tuntuu siltä, että on keskellä mehiläispesän toimintaa. Tämä korkean panoksen, nopeatempoinen ympäristö vaatii huippusuoritusta — kaikkien toimitusten ollessa 'erääntyneet eilen'. Kuitenkin, puhdas innostus ja vankka työmoraali täällä ovat tarttuvia, ja olen kanavoinut tuon kollektiivisen energian hioakseni taitojani ja tuon nyt runsaan kokemuksen verkkosuunnittelusta ja -kehityksestä ratkaistakseni monimutkaisia, todellisia ongelmia.",
+      "txt2": "Ota yhteyttä minuun LinkedInissä, kun kartoitan kurssini läpi verkkosuunnittelun ja -kehityksen karkeiden vesien."
+    },
     "sweetspot": {
-      "title": "Le point d'équilibre (Sweetspot)",
-      "txt1": "Dans le cadre de mon travail, j'ai rencontré des développeurs exceptionnels et d'impressionnants graphistes, cependant un trait commun parmi eux était que les développeurs sont peu doués pour le design et que les graphistes n'ont presque aucune compétence en codage.",
-      "txt2": "Si seulement les développeurs pouvaient penser comme des designers et les designers comme des développeurs, on serait au courant de toutes les possibilités techniques et de design disponibles et aussi conscient des limitations. C'est là que mon ingrédient secret entre en jeu. **Je conçois et je code**, et je place la barre très haut sur les deux aspects.",
-      "txt3": "Ce vide sur le marché est une opportunité qui frappe à ma porte. Juste la commodité pure de tout cela et la transition fluide entre les deux domaines... le point d'équilibre... c'est là que la magie opère."
+      "title": "The Sweetspot (Paras Kohta)",
+      "txt1": "Osana työtäni olen törmännyt poikkeuksellisiin kehittäjiin ja mahtaviin graafisiin suunnittelijoihin, mutta yksi yhteinen piirre heidän kaikkien keskuudessa oli, että kehittäjät ovat huonoja suunnittelussa ja graafisilla suunnittelijoilla ei ole juurikaan koodaustaitoja.",
+      "txt2": "Jos vain kehittäjät voisivat ajatella kuin suunnittelijat ja suunnittelijat kuin kehittäjät, olisi tietoinen kaikista käytettävissä olevista teknisistä ja suunnittelumahdollisuuksista ja olisi tietoinen myös rajoituksista. Tässä kohtaa salainen ainesosani tulee esiin. Suunnittelen ja koodaan ja asetan riman melko korkealle molemmissa asioissa.",
+      "txt3": "Tämä markkinakuilu on tilaisuus, joka kolkuttaa ovelleni. Pelkkä kaiken mukavuus ja saumaton siirtyminen edestakaisin kahden alueen välillä ... sweetspot ... tässä taika tapahtuu."
     },
     "superpower": {
-      "title": "Créer des Interfaces Utilisateur — Ma Superpuissance",
-      "txt1": "Avec mon mélange unique de créativité, d'expertise technique et d'une compréhension approfondie du comportement de l'utilisateur, je possède la superpuissance d'insuffler la vie aux produits numériques. Je canalise ma passion pour le design d'interface utilisateur pour créer des interfaces qui non seulement ont un aspect époustouflant, mais qui améliorent également l'expérience utilisateur globale.",
-      "txt2": "Ma superpuissance réside dans ma capacité à fusionner l'esthétique et la fonctionnalité de manière transparente. Je considère chaque aspect du parcours utilisateur, concevant méticuleusement chaque point d'interaction pour assurer une expérience fluide et intuitive. Du moment où les utilisateurs atterrissent sur la plateforme à la conversion finale, je m'efforce de créer une interface utilisateur visuellement cohérente et engageante qui les maintient accros.",
-      "txt3": "J'écoute, je collabore et j'exploite ma superpuissance pour créer des interfaces qui résonnent avec votre public cible, renforcent votre identité de marque et génèrent des résultats mesurables.",
-      "txt4": "Découvrez le pouvoir d'un design d'interface utilisateur exceptionnel. Unissons nos forces pour transformer votre présence numérique et créer des expériences qui laissent un impact durable. Ensemble, nous pouvons concrétiser vos rêves numériques."
+      "title": "Käyttöliittymien Luominen — Supervoimani",
+      "txt1": "Ainutlaatuisella sekoituksellani luovuutta, teknistä asiantuntemusta ja syvällistä ymmärrystä käyttäjien käyttäytymisestä, minulla on supervoima puhaltaa elämää digitaalisiin tuotteisiin. Kanavoin intohimoni käyttöliittymäsuunnitteluun luodakseni käyttöliittymiä, jotka eivät vain näytä upeilta, vaan myös nostavat käyttökokemusta kokonaisuutena.",
+      "txt2": "Supervoimani piilee kyvyssäni yhdistää estetiikka toiminnallisuuteen saumattomasti. Otan huomioon käyttäjäpolun jokaisen näkökulman, suunnittelen huolellisesti jokaisen vuorovaikutuspisteen varmistaakseni sujuvan ja intuitiivisen kokemuksen. Siitä hetkestä, kun käyttäjät laskeutuvat alustalle, lopulliseen konversioon, pyrin luomaan visuaalisesti yhtenäisen ja mukaansatempaavan käyttöliittymän, joka pitää heidät koukussa.",
+      "txt3": "Kuuntelen, teen yhteistyötä ja hyödynnän supervoimaani luodakseni käyttöliittymiä, jotka resonoivat kohdeyleisösi kanssa, vahvistavat brändi-identiteettiäsi ja tuottavat mitattavissa olevia tuloksia.",
+      "txt4": "Koe poikkeuksellisen käyttöliittymäsuunnittelun voima. Yhdistetään voimat ja muutetaan digitaalinen läsnäolosi ja luodaan kokemuksia, jotka jättävät pysyvän vaikutuksen. Yhdessä voimme toteuttaa digitaaliset unelmasi.",
+      "image": "pic"
     },
     "htmlCss": {
-      "title": "Facile à apprendre mais difficile à maîtriser",
-      "txt1": "HTML et CSS sont souvent mal vus par les développeurs, en particulier ceux qui travaillent principalement avec des langages de programmation ou des frameworks plus complexes.",
-      "txt2": "Simplicité Perçue : HTML et CSS sont souvent considérés comme des langages de 'niveau débutant' en raison de leur syntaxe et de leurs concepts relativement simples. Certains développeurs peuvent sous-estimer leur importance ou les considérer comme moins stimulants par rapport à des langages plus avancés comme JavaScript ou Python.",
-      "txt3": "Cependant, malgré ces perceptions, HTML et CSS restent des compétences fondamentales pour le développement web et sont essentiels pour créer des expériences web visuellement attrayantes, accessibles et réactives. Ils fournissent les blocs de construction pour créer des interfaces utilisateur, structurer le contenu et styliser les pages web.",
-      "txt4": "En fin de compte, bien que HTML et CSS ne soient pas aussi glamour ou à la pointe que d'autres technologies, ils sont fondamentaux pour le processus de développement web. Les développeurs qui prennent le temps de maîtriser HTML et CSS et de comprendre leurs capacités peuvent créer des expériences web élégantes, efficaces et conviviales."
+      "title": "Helppo Oppia, mutta Vaikea Hallita",
+      "txt1": "HTML ja CSS saavat usein huonon maineen kehittäjiltä, erityisesti niiltä, jotka työskentelevät ensisijaisesti monimutkaisempien ohjelmointikielien tai viitekehysten kanssa.",
+      "txt2": "Koettu Yksinkertaisuus: HTML ja CSS nähdään usein 'aloitustason' kielinä niiden suhteellisen yksinkertaisen syntaksin ja käsitteiden vuoksi. Jotkut kehittäjät saattavat aliarvioida niiden merkityksen tai pitää niitä vähemmän haastavina verrattuna edistyneempiin kieliin, kuten JavaScript tai Python.",
+      "txt3": "Näistä käsityksistä huolimatta HTML ja CSS pysyvät perustavanlaatuisina taitoina verkkokehityksessä ja ovat välttämättömiä visuaalisesti houkuttelevien, saavutettavien ja responsiivisten verkkokokemusten luomiseksi. Ne tarjoavat rakennuspalikat käyttöliittymien luomiseen, sisällön jäsentämiseen ja verkkosivujen tyylittelyyn.",
+      "txt4": "Viime kädessä, vaikka HTML ja CSS eivät ehkä ole yhtä lumoavia tai huippuluokan kuin muut tekniikat, ne ovat perustavanlaatuisia verkkokehitysprosessille. Kehittäjät, jotka käyttävät aikaa HTML:n ja CSS:n hallitsemiseen ja niiden ominaisuuksien ymmärtämiseen, voivat luoda elegantteja, tehokkaita ja käyttäjäystävällisiä verkkokokemuksia."
     }
   },
   "PortfolioPage": {
-    "title": "Notre Portfolio",
-    "content": "Explorez une sélection soignée de nos meilleures réalisations — des applications web modernes aux projets de design interactifs."
+    "title": "Portfoliomme",
+    "content": "Tutustu kuratoituun valikoimaan parhaista töistämme — moderneista verkkosovelluksista interaktiivisiin suunnitteluprojekteihin."
   },
   "ContactPage": {
-    "title": "Premier Contact",
-    "subHead": "C'est là que tout commence",
-    "txt1": "Mettons en commun nos talents, partageons des idées et exploitons notre sagesse collective. Créons des solutions qui non seulement répondent aux demandes actuelles du marché, mais ouvrent également la voie à un succès durable à long terme.",
-    "txt2": "Que vous ayez besoin d'une refonte complète de l'interface utilisateur, d'une assistance sur des éléments spécifiques ou d'un support continu, **je suis là pour vous aider**.",
-    "txt3": "Un mot sur moi-même — Je suis Shankar Krishnasamy. Je vis à Bangalore, en Inde. Bangalore est le pôle technologique informatique de l'Inde — un endroit très dynamique pour tout ce qui touche à l'informatique. Et oui, l'enthousiasme pour l'informatique déteint sur quiconque vient ici.",
-    "txt4": "En savoir plus sur moi via mon profil LinkedIn",
-    "contact": "Contactez-moi via WhatsApp, Email ou Téléphone."
+    "title": "Ensimmäinen Yhteydenotto",
+    "subHead": "Tästä kaikki alkaa",
+    "txt1": "Yhdistetään kykymme, jaetaan ideoita ja hyödynnetään kollektiivista viisauttamme. Luodaan ratkaisuja, jotka eivät vain täytä nykyisiä markkinavaatimuksia, vaan myös tasoittavat tietä pitkäaikaiselle, kestävälle menestykselle.",
+    "txt2": "Tarvitsetpa täydellisen käyttöliittymän uudistuksen, apua tietyissä elementeissä tai jatkuvaa tukea, olen täällä auttamassa.",
+    "contact": "Ota minuun yhteyttä sähköpostitse.",
+    "uxCase": {
+      "title": "UX-argumentti 'Yhteydenottolomakkeita' vastaan",
+      "txt1": "Yhteydenottolomakkeen lähettäminen on kontrolloitu toimenpide, kun taas sähköpostin kirjoittaminen on vapaamuotoista — jotain, mitä useimmat käyttäjät luonnostaan suosivat.",
+      "txt2": "Käyttäjät voivat helposti kirjoittaa tietoja väärin (kuten sähköpostiosoitteensa), mikä voi johtaa menetettyyn liidiin. Kuitenkin, kun he käyttävät omaa sähköpostiohjelmaansa, lähettäjän osoite sisällytetään automaattisesti — mikä eliminoi tämän riskin.",
+      "txt3": "Sähköposti tallennetaan Lähetetyt-kansioon, mikä antaa käyttäjälle kontekstin vastausta lukiessaan.",
+      "txt4": "Lisäksi aiemmin lähetettyihin sähköposteihin vastaaminen on paljon epätodennäköisempää päätyä roskaposti- tai turhat-kansioihin.",
+      "txt5": "Sähköpostit tarjoavat selkeän keskusteluhistorian, mikä helpottaa käyttäjien seurantaa tai viittaamista aikaisempaan viestintään.",
+      "txt6": "Sähköposti antaa käyttäjille mahdollisuuden liittää tiedostoja, linkkejä tai kuvakaappauksia luonnollisesti — ilman rajoittavia lomakekenttiä.",
+      "txt7": "Yhteydenottolomakkeilla on usein huono mobiilikäytettävyys tai saavutettavuusongelmia (esim. pienet syöttökentät, epäselvä validointi).",
+      "image": "pic"
+    }
   },
   "Navigation": {
-    "home": "Accueil",
+    "home": "Koti",
     "portfolio": "Portfolio",
-    "about": "À Propos",
-    "contact": "Contact"
+    "about": "Tietoja",
+    "contact": "Ota Yhteyttä"
   },
   "Header": {
-    "ariaLabel": "Page d'accueil"
+    "ariaLabel": "Kotisivu"
   },
   "Features": {
     "wireframes": {
-      "title": "Maquettes Filaires (Wireframes) / Prototypes",
-      "description": "Les maquettes filaires haute fidélité créées à l'aide de HTML, CSS, JavaScript ou React permettent de tester et d'affiner la mise en page et la fonctionnalité avant d'investir du temps et des ressources."
+      "title": "Wireframe / Prototyypit",
+      "description": "Korkean tarkkuuden wireframe-rakenteet, jotka on luotu käyttämällä HTML:ää, CSS:ää, JavaScriptiä tai Reactia, mahdollistavat asettelun ja toiminnallisuuden testaamisen ja hienosäädön ennen ajan ja resurssien investoimista."
     },
     "ux": {
-      "title": "Conception d'Expérience Utilisateur (UX)",
-      "description": "Mon approche privilégie les besoins et les objectifs de vos utilisateurs, garantissant que chaque interaction avec votre produit ou site web soit intuitive, efficace et agréable."
+      "title": "Käyttäjäkokemuksen Suunnittelu",
+      "description": "Lähestymistapani priorisoi käyttäjiesi tarpeet ja tavoitteet, varmistaen, että jokainen vuorovaikutus tuotteesi tai verkkosivustosi kanssa on intuitiivinen, tehokas ja nautinnollinen."
     },
     "react": {
-      "title": "Interfaces React / Next.js",
-      "description": "Que vous construisiez une petite application monopage ou une grande plateforme au niveau de l'entreprise, tirez le meilleur parti de tous les avantages de React Js et Next Js."
+      "title": "React / Next.js Käyttöliittymät",
+      "description": "Rakennatpa pientä yhden sivun sovellusta tai suurta yritystason alustaa, hyödynnä kaikki React Js:n ja Next Js:n hyödyt maksimaalisesti."
     },
     "accessibility": {
-      "title": "Accessibilité",
-      "description": "Conformité complète à la liste de contrôle WCAG 2.0 dès le départ. En privilégiant l'accessibilité, nous ne faisons pas que satisfaire les exigences légales, nous favorisons également un sentiment d'inclusivité, de diversité et de responsabilité sociale."
+      "title": "Saavutettavuus",
+      "description": "Täydellinen WCAG 2.0 -tarkistuslistan noudattaminen heti alusta alkaen. Priorisoimalla saavutettavuuden emme vain täytä lakisääteisiä vaatimuksia, vaan myös edistämme osallisuuden, monimuotoisuuden ja sosiaalisen vastuun tunnetta."
     },
     "responsive": {
-      "title": "Design Réactif (Responsive Design)",
-      "description": "Des expériences réactives fluides et optimisées garantissent que le contenu, la mise en page et l'expérience utilisateur restent cohérents sur tous les appareils tels que les ordinateurs de bureau, les ordinateurs portables, les tablettes et les smartphones."
+      "title": "Responsiivinen Suunnittelu",
+      "description": "Saumattomat ja optimoidut responsiiviset kokemukset varmistavat, että sisältö, asettelu ja käyttökokemus pysyvät yhdenmukaisina eri laitteissa, kuten pöytätietokoneissa, kannettavissa tietokoneissa, tableteissa ja älypuhelimissa."
     },
     "graphic": {
-      "title": "Conception Graphique",
-      "description": "Il ne s'agit pas seulement de créer des designs visuellement attrayants; il s'agit de construire une identité visuelle forte qui vous distingue de la concurrence et résonne avec votre public cible."
+      "title": "Graafinen Suunnittelu",
+      "description": "Kyse ei ole vain visuaalisesti houkuttelevien suunnitelmien luomisesta; kyse on vahvan visuaalisen identiteetin rakentamisesta, joka erottaa sinut kilpailijoista ja resonoi kohdeyleisösi kanssa."
     }
   }
 }

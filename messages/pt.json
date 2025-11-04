@@ -1,20 +1,98 @@
 {
-  "language": "Language: Portuguese",
+  "language": "Idioma: Português",
   "HomePage": {
-    "title": "Olá!",
-    "content": "Bem-vindo ao nosso site."
+    "title": "Dê Vida às Suas Aplicações!",
+    "content": "Transforme suas aplicações em experiências intuitivas e envolventes com Componentes Modulares, Responsivos e Acessíveis",
+    "interfaces": {
+      "title": "Onde Nascem Grandes Interfaces",
+      "txt1": "Descubra a maneira inteligente de projetar e construir aplicações"
+    },
+    "uiDesign": {
+      "title": "Design Centrado no Usuário — O Diferencial",
+      "txt1": "Não é apenas uma cara bonita — é uma Experiência do Usuário contínua e fácil de usar.",
+      "txt2": "Um design verdadeiramente centrado no usuário equilibra estética, acessibilidade e desempenho, garantindo que toda interface não só pareça elegante, mas também seja fácil de usar.",
+      "image": "pic"
+    },
+    "aesthetic": {
+      "title": "Efeito Estético-Usabilidade",
+      "txt1": "O efeito estético-usabilidade refere-se à tendência dos usuários de perceber produtos atraentes como mais usáveis. As pessoas tendem a acreditar que coisas que parecem melhores funcionarão melhor — mesmo que não sejam de fato mais eficazes ou eficientes.",
+      "txt2": "Designs estéticos parecem mais fáceis de usar e têm uma maior probabilidade de serem usados, independentemente de serem realmente mais fáceis de usar ou não.",
+      "txt3": "Impacto Emocional e Satisfação do Usuário: A estética pode evocar emoções e criar uma experiência de usuário agradável. Quando os usuários consideram um design visualmente atraente e emocionalmente envolvente, isso aumenta sua satisfação geral com o produto. Essa conexão emocional positiva fomenta uma sensação de prazer e pode influenciar positivamente sua percepção de usabilidade, mesmo que encontrem desafios de usabilidade.",
+      "image": "pic"
+    },
+    "uiAdvantage": {
+      "title": "Vantagem da Interface do Usuário",
+      "txt1": "Seja qual for sua necessidade — uma reformulação completa da UI ou assistência com elementos específicos — estou bem equipado para lidar com projetos de todos os tamanhos e complexidades. Aproveito uma vasta experiência em princípios de design, melhores práticas da indústria e ferramentas de ponta para entregar designs de UI que se destacam da concorrência.",
+      "txt2": "Com foco em design responsivo, minhas soluções de UI se adaptam perfeitamente a diferentes dispositivos e tamanhos de tela. Isso garante que seus usuários possam acessar suas plataformas digitais, seja um website ou um aplicativo móvel, e desfrutar de uma experiência consistente e otimizada.",
+      "txt3": "Também se trata de organizar e estruturar a informação de uma maneira que seja intuitiva e fácil de navegar. Isso envolve a criação de hierarquias claras, sistemas de rotulagem e menus de navegação para ajudar os usuários a encontrar as informações de que precisam de forma rápida e sem esforço.",
+      "image": "pic"
+    },
+    "minimalism": {
+      "title": "Minimalismo - A Forma Encontra a Função",
+      "txt1": "'Menos é mais' é um princípio de design que enfatiza o poder e a eficácia da simplicidade. Sugere que remover elementos desnecessários e focar nos elementos essenciais pode frequentemente resultar em um design mais impactante e esteticamente agradável.",
+      "txt2": "Em um mundo saturado de informação e ruído visual, o minimalismo oferece um sopro de ar fresco. Ao remover elementos em excesso e reduzir os designs aos seus componentes essenciais, criamos interfaces que são limpas, desimpedidas e fáceis de navegar. Essa simplificação intencional permite que os usuários se concentrem na mensagem e funcionalidade centrais, aprimorando sua experiência geral.",
+      "txt3": "A versão do Minimalismo que sigo não se trata de sacrificar a estética; trata-se de encontrar o equilíbrio perfeito entre forma e função. Eu seleciono cuidadosamente a tipografia, cores e imagens para criar uma linguagem visual harmoniosa. Cada elemento serve a um propósito, e nada é incluído sem uma consideração cuidadosa.",
+      "txt4": "Além do apelo visual, o minimalismo também contribui para uma usabilidade aprimorada. Ao eliminar a complexidade desnecessária, os usuários podem entender e interagir rapidamente com a interface, reduzindo a carga cognitiva e o atrito. Essa abordagem simplificada garante uma jornada do usuário contínua e incentiva os usuários a se envolverem mais profundamente.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - O Braço Direito",
+      "txt1": "Como desenvolvedor e designer web, adotei a Inteligência Artificial como uma parte central do meu processo criativo — acelerando o desenvolvimento e elevando a qualidade do design.",
+      "txt2": "A IA evoluiu de um conceito futurista para um colaborador digital indispensável. Ela gerencia eficientemente tarefas repetitivas e demoradas, permitindo-me focar no que realmente importa: criar experiências intuitivas, resolver problemas complexos e projetar com um propósito.",
+      "txt3": "Um ótimo exemplo dessa sinergia — este mesmo website está disponível em vários idiomas. Com algumas instruções guiadas ao ChatGPT, o website inteiro ganha vida em 23 idiomas, pronto para um público global — um testemunho de até onde a criatividade e o código podem ir quando combinados com a IA."
+    }
   },
   "AboutPage": {
-    "title": "Sobre Nós",
-    "content": "Somos desenvolvedores apaixonados dedicados a criar experiências digitais elegantes e fáceis de usar que inspiram e envolvem."
+    "title": "Sobre a Creative Dev",
+    "subHead": "A criatividade nem sempre é o foco no desenvolvimento, mas quando é, isso se manifesta.",
+    "AboutMe": {
+      "title": "Experiências da Capital de Tecnologia da Índia",
+      "txt1": "Residir em Bangalore, o polo tecnológico de TI da Índia, é como estar no meio de uma colmeia de atividades. Este ambiente de alto risco e ritmo acelerado exige desempenho máximo — com todas as entregas devidas para ontem.",
+      "txt2": "No entanto, o puro **entusiasmo e a robusta ética de trabalho** de Bangalore são contagiantes, e canalizei essa **energia coletiva** para aprimorar minhas habilidades e agora trago uma riqueza de experiência em design e desenvolvimento web para enfrentar problemas complexos do mundo real.",
+      "txt3": "Conecte-se comigo no LinkedIn enquanto traço meu curso pelos mares agitados do design e desenvolvimento web."
+    },
+    "sweetspot": {
+      "title": "O Ponto Ideal (Sweetspot)",
+      "txt1": "Como parte do meu trabalho, encontrei alguns Desenvolvedores excepcionais e Designers Gráficos incríveis, no entanto, uma característica comum entre todos eles era que Desenvolvedores são ruins em projetar e Designers Gráficos quase não têm habilidades de codificação.",
+      "txt2": "Se ao menos Desenvolvedores pudessem pensar como Designers e Designers como Desenvolvedores, ter-se-ia conhecimento de todas as possibilidades técnicas e de design disponíveis e também estaria ciente das limitações. É aqui que meu ingrediente secreto entra em ação. Eu Designo e eu Código e eu coloco a barra bem alta em ambos os aspectos.",
+      "txt3": "Essa lacuna de mercado é uma oportunidade batendo à minha porta. A simples conveniência de tudo isso e a transição contínua de um lado para o outro entre os dois reinos... o ponto ideal... é onde a mágica acontece."
+    },
+    "superpower": {
+      "title": "Criação de Interfaces do Usuário — Meu Superpoder",
+      "txt1": "Com minha mistura única de criatividade, expertise técnica e uma profunda compreensão do comportamento do usuário, possuo o superpoder de dar vida a produtos digitais. Canalizo minha paixão por design de UI para criar interfaces que não apenas parecem deslumbrantes, mas também elevam a experiência geral do usuário.",
+      "txt2": "Meu superpoder reside na minha capacidade de mesclar estética com funcionalidade de forma contínua. Considero todos os aspectos da jornada do usuário, projetando meticulosamente cada ponto de interação para garantir uma experiência suave e intuitiva. Do momento em que os usuários chegam à plataforma até a conversão final, eu me esforço para criar uma UI visualmente coesa e envolvente que os mantenha engajados.",
+      "txt3": "Eu escuto, colaboro e alavanco meu superpoder para criar interfaces que ressoam com seu público-alvo, fortalecem a identidade de sua marca e impulsionam resultados mensuráveis.",
+      "txt4": "Experimente o poder de um design de UI excepcional. Vamos unir forças e transformar sua presença digital e criar experiências que deixem um impacto duradouro. Juntos, podemos tornar seus sonhos digitais realidade."
+    },
+    "htmlCss": {
+      "title": "Fácil de Aprender, mas Difícil de Dominar",
+      "txt1": "HTML e CSS frequentemente recebem uma má reputação de desenvolvedores, especialmente aqueles que trabalham principalmente com linguagens de programação ou frameworks mais complexos.",
+      "txt2": "Simplicidade Percebida: HTML e CSS são frequentemente vistos como linguagens de 'nível de entrada' devido à sua sintaxe e conceitos relativamente simples. Alguns desenvolvedores podem subestimar sua importância ou vê-los como menos desafiadores em comparação com linguagens mais avançadas como JavaScript ou Python.",
+      "txt3": "No entanto, apesar dessas percepções, HTML e CSS continuam sendo habilidades fundamentais para o desenvolvimento web e são essenciais para criar experiências web visualmente atraentes, acessíveis e responsivas. Eles fornecem os blocos de construção para criar interfaces de usuário, estruturar conteúdo e estilizar páginas web.",
+      "txt4": "Em última análise, embora HTML e CSS possam não ser tão glamorosos ou de ponta quanto outras tecnologias, eles são fundamentais para o processo de desenvolvimento web. Desenvolvedores que dedicam tempo para dominar HTML e CSS e entender suas capacidades podem criar experiências web elegantes, eficientes e amigáveis ao usuário."
+    }
   },
   "PortfolioPage": {
     "title": "Nosso Portfólio",
-    "content": "Explore uma seleção com curadoria do nosso melhor trabalho — de aplicações web modernas a projetos de design interativo."
+    "content": "Explore uma seleção curada do nosso melhor trabalho — de aplicações web modernas a projetos de design interativo."
   },
   "ContactPage": {
-    "title": "Fale Conosco",
-    "content": "Adoraríamos ouvir você! Entre em contato conosco para colaborações, dúvidas ou apenas para dizer olá."
+    "title": "Primeiro Contacto",
+    "subHead": "É aqui que tudo começa",
+    "txt1": "Vamos unir nossos talentos, compartilhar ideias e aproveitar nossa sabedoria coletiva. Vamos criar soluções que não apenas atendam às demandas atuais do mercado, mas também abram caminho para o sucesso sustentável e de longo prazo.",
+    "txt2": "Seja qual for sua necessidade — uma reformulação completa da UI, assistência com elementos específicos ou suporte contínuo — estou aqui para ajudar.",
+    "contact": "Entre em contacto comigo por e-mail.",
+    "uxCase": {
+      "title": "O caso UX contra 'Formulários de Contato'",
+      "txt1": "Enviar um formulário de contato é uma ação controlada, enquanto escrever um e-mail é de forma livre — algo que a maioria dos usuários prefere naturalmente.",
+      "txt2": "Os usuários podem facilmente digitar informações incorretamente (como o endereço de e-mail), o que pode resultar em uma lead perdida. No entanto, ao usar seu próprio cliente de e-mail, o endereço do remetente é incluído automaticamente — eliminando esse risco.",
+      "txt3": "Um e-mail é salvo na pasta 'Enviados', dando ao usuário contexto ao ler a resposta.",
+      "txt4": "Além disso, as respostas a e-mails enviados anteriormente são muito menos propensas a acabar em pastas de spam ou lixo eletrônico.",
+      "txt5": "Os e-mails fornecem um histórico de conversas claro, tornando mais fácil para os usuários acompanharem ou referenciarem comunicações anteriores.",
+      "txt6": "O e-mail permite que os usuários anexem arquivos, links ou capturas de tela naturalmente — sem campos de formulário restritivos.",
+      "txt7": "Os formulários de contato frequentemente têm baixa usabilidade móvel ou problemas de acessibilidade (por exemplo, campos de entrada pequenos, validação pouco clara).",
+      "image": "pic"
+    }
   },
   "Navigation": {
     "home": "Início",
@@ -23,6 +101,32 @@
     "contact": "Contato"
   },
   "Header": {
-    "ariaLabel": "Página inicial"
+    "ariaLabel": "Página Inicial"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Wireframes / Protótipos",
+      "description": "Wireframes de Alta Fidelidade criados usando HTML, CSS, JavaScript ou React permitem testar e refinar o layout e a funcionalidade antes de investir tempo e recursos."
+    },
+    "ux": {
+      "title": "Design de Experiência do Usuário",
+      "description": "Minha abordagem prioriza as necessidades e objetivos de seus usuários, garantindo que cada interação com seu produto ou website seja intuitiva, eficiente e agradável."
+    },
+    "react": {
+      "title": "Interfaces React / Next.js",
+      "description": "Seja você construindo um pequeno aplicativo de página única ou uma grande plataforma de nível empresarial, aproveite ao máximo todas as vantagens do React Js e Next Js."
+    },
+    "accessibility": {
+      "title": "Acessibilidade",
+      "description": "Conformidade completa com a lista de verificação WCAG 2.0 desde o início. Ao priorizar a acessibilidade, não apenas atendemos aos requisitos legais, mas também fomentamos um senso de inclusão, diversidade e responsabilidade social."
+    },
+    "responsive": {
+      "title": "Design Responsivo",
+      "description": "Experiências responsivas contínuas e otimizadas garantem que o conteúdo, o layout e a experiência do usuário permaneçam consistentes em dispositivos como desktops, laptops, tablets e smartphones."
+    },
+    "graphic": {
+      "title": "Design Gráfico",
+      "description": "Não se trata apenas de criar designs visualmente atraentes; trata-se de construir uma identidade visual forte que o diferencie da concorrência e ressoe com seu público-alvo."
+    }
   }
 }

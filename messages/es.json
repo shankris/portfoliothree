@@ -1,68 +1,97 @@
 {
-  "language": "Language: Spanish",
+  "language": "Idioma: Español",
   "HomePage": {
-    "title": "¡Dale vida a tus aplicaciones!",
-    "content": "Transforma tus aplicaciones en experiencias intuitivas y atractivas",
-    "content2": "con componentes modulares, responsivos y accesibles",
+    "title": "¡Dale Vida a Tus Aplicaciones!",
+    "content": "Transforma tus aplicaciones en experiencias intuitivas y atractivas con Componentes Modulares, Responsivos y Accesibles",
+    "interfaces": {
+      "title": "Donde Nacen las Grandes Interfaces",
+      "txt1": "Descubre la forma inteligente de diseñar y construir aplicaciones"
+    },
+    "uiDesign": {
+      "title": "Diseño Centrado en el Usuario — el Cambio de Juego",
+      "txt1": "No es solo una cara bonita — es una Experiencia de Usuario fluida y fácil de usar.",
+      "txt2": "Un diseño verdaderamente centrado en el usuario equilibra la estética, la accesibilidad y el rendimiento, asegurando que cada interfaz no solo se vea elegante sino que se sienta sin esfuerzo de usar.",
+      "image": "pic"
+    },
     "aesthetic": {
       "title": "Efecto Estético-Usabilidad",
       "txt1": "El efecto estético-usabilidad se refiere a la tendencia de los usuarios a percibir los productos atractivos como más utilizables. La gente tiende a creer que las cosas que se ven mejor funcionarán mejor, incluso si en realidad no son más efectivas o eficientes.",
       "txt2": "Los diseños estéticos parecen más fáciles de usar y tienen una mayor probabilidad de ser utilizados, sean o no realmente más fáciles de usar.",
-      "txt3": "Impacto Emocional y Satisfacción del Usuario: La estética puede evocar emociones y crear una experiencia de usuario placentera. Cuando los usuarios encuentran un diseño visualmente atractivo y emocionalmente atractivo, mejora su satisfacción general con el producto. Esta conexión emocional positiva fomenta una sensación de disfrute y puede influir positivamente en su percepción de usabilidad, incluso si encuentran desafíos de usabilidad.",
-      "image": "foto"
+      "txt3": "Impacto Emocional y Satisfacción del Usuario: La estética puede evocar emociones y crear una experiencia de usuario agradable. Cuando los usuarios encuentran un diseño visualmente atractivo y emocionalmente atractivo, mejora su satisfacción general con el producto. Esta conexión emocional positiva fomenta una sensación de disfrute y puede influir positivamente en su percepción de usabilidad, incluso si encuentran desafíos de usabilidad.",
+      "image": "pic"
     },
     "uiAdvantage": {
       "title": "Ventaja de la Interfaz de Usuario",
-      "txt1": "Ya sea que necesites una revisión completa de la interfaz de usuario o asistencia con elementos específicos, estoy bien equipado para manejar proyectos de todos los tamaños y complejidades. Aprovecho una amplia experiencia en principios de diseño, mejores prácticas de la industria y herramientas de vanguardia para ofrecer diseños de interfaz de usuario que se destacan de la competencia.",
-      "txt2": "Con un enfoque en el diseño responsivo, mis soluciones de interfaz de usuario se adaptan perfectamente a través de diferentes dispositivos y tamaños de pantalla. Esto asegura que tus usuarios puedan acceder a tus plataformas digitales, ya sea un sitio web o una aplicación móvil, y disfrutar de una experiencia consistente y optimizada.",
-      "txt3": "También se trata de organizar y estructurar la información de una manera intuitiva y fácil de navegar. Esto implica crear jerarquías claras, sistemas de etiquetado y menús de navegación para ayudar a los usuarios a encontrar la información que necesitan de forma rápida y sin esfuerzo.",
-      "image": "foto"
+      "txt1": "Ya sea que necesites una revisión completa de la UI o asistencia con elementos específicos, estoy bien equipado para manejar proyectos de todos los tamaños y complejidades. Aprovecho una amplia experiencia en principios de diseño, mejores prácticas de la industria y herramientas de vanguardia para ofrecer diseños de UI que se destaquen de la competencia.",
+      "txt2": "Con un enfoque en el diseño responsivo, mis soluciones de UI se adaptan sin problemas a través de diferentes dispositivos y tamaños de pantalla. Esto asegura que tus usuarios puedan acceder a tus plataformas digitales, ya sea un sitio web o una aplicación móvil, y disfrutar de una experiencia consistente y optimizada.",
+      "txt3": "También se trata de organizar y estructurar la información de una manera que sea intuitiva y fácil de navegar. Esto implica crear jerarquías claras, sistemas de etiquetado y menús de navegación para ayudar a los usuarios a encontrar la información que necesitan de forma rápida y sin esfuerzo.",
+      "image": "pic"
     },
     "minimalism": {
-      "title": "Menos es Más",
-      "txt1": "'Menos es más' es un principio de diseño que enfatiza el poder y la efectividad de la simplicidad. Sugiere que eliminar elementos innecesarios y centrarse en elementos esenciales a menudo puede resultar en un diseño más impactante y estéticamente agradable.",
-      "txt2": "En un mundo saturado de información y ruido visual, el minimalismo ofrece un soplo de aire fresco. Al eliminar los elementos sobrantes y despojar los diseños a sus componentes esenciales, creamos interfaces limpias, ordenadas y fáciles de navegar. Esta simplificación intencional permite a los usuarios centrarse en el mensaje central y la funcionalidad, mejorando su experiencia general.",
-      "txt3": "El minimalismo no se trata de sacrificar la estética; se trata de encontrar el equilibrio perfecto entre forma y función. Selecciono cuidadosamente la tipografía, los colores y las imágenes para crear un lenguaje visual armonioso. Cada elemento tiene un propósito, y nada se incluye sin una cuidadosa consideración.",
-      "txt4": "Más allá del atractivo visual, el minimalismo también contribuye a una mejor usabilidad. Al eliminar la complejidad innecesaria, los usuarios pueden comprender e interactuar rápidamente con la interfaz, reduciendo la carga cognitiva y la fricción. Este enfoque optimizado garantiza un recorrido de usuario fluido y alienta a los usuarios a interactuar más profundamente.",
-      "image": "foto"
+      "title": "Minimalismo - La Forma se Encuentra con la Función",
+      "txt1": "'Menos es más' es un principio de diseño que enfatiza el poder y la efectividad de la simplicidad. Sugiere que eliminar elementos innecesarios y centrarse en los elementos esenciales a menudo puede resultar en un diseño más impactante y estéticamente agradable.",
+      "txt2": "En un mundo saturado de información y ruido visual, el minimalismo ofrece un soplo de aire fresco. Al eliminar los elementos en exceso y reducir los diseños a sus componentes esenciales, creamos interfaces limpias, ordenadas y fáciles de navegar. Esta simplificación intencional permite a los usuarios centrarse en el mensaje y la funcionalidad centrales, mejorando su experiencia general.",
+      "txt3": "La versión de Minimalismo que sigo no se trata de sacrificar la estética; se trata de encontrar el equilibrio perfecto entre forma y función. Selecciono cuidadosamente la tipografía, los colores y las imágenes para crear un lenguaje visual armonioso. Cada elemento tiene un propósito, y nada se incluye sin una cuidadosa consideración.",
+      "txt4": "Más allá del atractivo visual, el minimalismo también contribuye a mejorar la usabilidad. Al eliminar la complejidad innecesaria, los usuarios pueden comprender e interactuar rápidamente con la interfaz, reduciendo la carga cognitiva y la fricción. Este enfoque optimizado garantiza un viaje de usuario fluido y alienta a los usuarios a interactuar más profundamente.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - El Compañero",
+      "txt1": "Como desarrollador y diseñador web, he adoptado la Inteligencia Artificial como una parte central de mi proceso creativo — acelerando el desarrollo y elevando la calidad del diseño.",
+      "txt2": "La IA ha evolucionado de un concepto futurista a un colaborador digital indispensable. Gestiona de manera eficiente tareas repetitivas y que consumen mucho tiempo, permitiéndome centrarme en lo que realmente importa: elaborar experiencias intuitivas, resolver problemas complejos y diseñar con un propósito.",
+      "txt3": "Un gran ejemplo de esta sinergia — este mismo sitio web está disponible en varios idiomas. Con unas pocas indicaciones guiadas a ChatGPT, todo el sitio web cobra vida en 23 idiomas, listo para una audiencia global — un testimonio de lo lejos que pueden llegar la creatividad y el código cuando se combinan con la IA."
     }
   },
   "AboutPage": {
     "title": "Acerca de Creative Dev",
-    "subHead": "La creatividad no siempre es el foco en el desarrollo, pero cuando lo es, destaca",
+    "subHead": "La creatividad no siempre es el foco en el desarrollo, pero cuando lo es, se nota.",
+    "AboutMe": {
+      "title": "Experiencias de la Capital Tecnológica de la India",
+      "txt1": "Residir en Bangalore, el centro tecnológico de TI de la India, se siente como estar en medio de una colmena de actividad. Este entorno de alto riesgo y ritmo rápido exige un rendimiento máximo — con todas las entregas 'pendientes desde ayer'. Sin embargo, el puro entusiasmo y la sólida ética de trabajo aquí son contagiosos, y he canalizado esa energía colectiva para perfeccionar mis habilidades y ahora traigo una gran experiencia en diseño y desarrollo web para abordar problemas complejos del mundo real.",
+      "txt2": "Conéctate conmigo en LinkedIn mientras trazo mi rumbo a través de los mares agitados del diseño y desarrollo web."
+    },
     "sweetspot": {
-      "title": "El Punto Clave",
-      "txt1": "Como parte de mi trabajo, me he encontrado con algunos desarrolladores excepcionales y diseñadores gráficos increíbles, sin embargo, un rasgo común entre todos ellos fue que los desarrolladores son malos para diseñar y los diseñadores gráficos casi no tienen habilidades de codificación.",
-      "txt2": "Si tan solo los desarrolladores pudieran pensar como diseñadores y los diseñadores como desarrolladores, uno estaría al tanto de todas las posibilidades técnicas y de diseño disponibles y también sería consciente de las limitaciones. Aquí es donde mi ingrediente secreto sale a la luz. Yo diseño y yo codifico y pongo el listón bastante alto en ambos aspectos.",
-      "txt3": "Esta brecha de mercado es una oportunidad que llama a mi puerta. Solo la conveniencia pura de todo y la transición fluida de un lado a otro entre los dos reinos... el punto clave... aquí es donde ocurre la magia."
+      "title": "El Sweetspot (Punto Óptimo)",
+      "txt1": "Como parte de mi trabajo, me he encontrado con algunos desarrolladores excepcionales y diseñadores gráficos increíbles, sin embargo, un rasgo común entre todos ellos fue que los desarrolladores son malos para diseñar y los diseñadores gráficos casi no tienen habilidades de codificación de las que hablar.",
+      "txt2": "Si solo los desarrolladores pudieran pensar como diseñadores y los diseñadores como desarrolladores, uno estaría al tanto de todas las posibilidades técnicas y de diseño disponibles y también sería consciente de las limitaciones. Aquí es donde mi ingrediente secreto sale a la luz. Yo diseño y yo codifico y pongo el listón bastante alto en ambos aspectos.",
+      "txt3": "Esta brecha de mercado es una oportunidad que llama a mi puerta. Solo la pura conveniencia de todo y la transición sin fisuras de ida y vuelta entre los dos reinos... el sweetspot... aquí es donde sucede la magia."
     },
     "superpower": {
       "title": "Creación de Interfaces de Usuario — Mi Superpoder",
-      "txt1": "Con mi combinación única de creatividad, experiencia técnica y una profunda comprensión del comportamiento del usuario, poseo el superpoder de dar vida a los productos digitales. Canalizo mi pasión por el diseño de interfaz de usuario para crear interfaces que no solo se vean impresionantes, sino que también eleven la experiencia general del usuario.",
-      "txt2": "Mi superpoder reside en mi capacidad para fusionar la estética con la funcionalidad sin problemas. Considero cada aspecto del recorrido del usuario, diseñando meticulosamente cada punto de interacción para asegurar una experiencia suave e intuitiva. Desde el momento en que los usuarios llegan a la plataforma hasta la conversión final, me esfuerzo por crear una interfaz de usuario visualmente cohesiva y atractiva que los mantenga enganchados.",
-      "txt3": "Escucho, colaboro y aprovecho mi superpoder para crear interfaces que resuenen con tu público objetivo, fortalezcan la identidad de tu marca e impulsen resultados medibles.",
-      "txt4": "Experimenta el poder de un diseño de interfaz de usuario excepcional. Unamos fuerzas y transformemos tu presencia digital y creemos experiencias que dejen un impacto duradero. Juntos, podemos hacer realidad tus sueños digitales."
+      "txt1": "Con mi combinación única de creatividad, experiencia técnica y una profunda comprensión del comportamiento del usuario, poseo el superpoder de dar vida a los productos digitales. Canalizo mi pasión por el diseño de UI para crear interfaces que no solo se vean impresionantes, sino que también eleven la experiencia general del usuario.",
+      "txt2": "Mi superpoder reside en mi capacidad para fusionar la estética con la funcionalidad sin problemas. Considero cada aspecto del viaje del usuario, diseñando meticulosamente cada punto de interacción para garantizar una experiencia fluida e intuitiva. Desde el momento en que los usuarios llegan a la plataforma hasta la conversión final, me esfuerzo por crear una UI visualmente cohesiva y atractiva que los mantenga enganchados.",
+      "txt3": "Escucho, colaboro y aprovecho mi superpoder para crear interfaces que resuenan con tu público objetivo, fortalecen la identidad de tu marca y generan resultados medibles.",
+      "txt4": "Experimenta el poder del diseño de UI excepcional. Unamos fuerzas y transformemos tu presencia digital y creemos experiencias que dejen un impacto duradero. Juntos, podemos hacer realidad tus sueños digitales."
     },
     "htmlCss": {
-      "title": "Fácil de aprender pero difícil de dominar",
-      "txt1": "HTML y CSS a menudo reciben una mala reputación de los desarrolladores, especialmente aquellos que trabajan principalmente con lenguajes de programación o frameworks más complejos.",
-      "txt2": "Simplicidad Percibida: HTML y CSS a menudo son vistos como lenguajes de 'nivel de entrada' debido a su sintaxis y conceptos relativamente simples. Algunos desarrolladores pueden subestimar su importancia o verlos como menos desafiantes en comparación con lenguajes más avanzados como JavaScript o Python.",
+      "title": "Fácil de Aprender pero Difícil de Dominar",
+      "txt1": "HTML y CSS a menudo reciben mala prensa de los desarrolladores, especialmente aquellos que trabajan principalmente con lenguajes de programación o frameworks más complejos.",
+      "txt2": "Simplicidad Percibida: HTML y CSS a menudo se consideran lenguajes de 'nivel de entrada' debido a su sintaxis y conceptos relativamente simples. Algunos desarrolladores pueden subestimar su importancia o verlos como menos desafiantes en comparación con lenguajes más avanzados como JavaScript o Python.",
       "txt3": "Sin embargo, a pesar de estas percepciones, HTML y CSS siguen siendo habilidades fundamentales para el desarrollo web y son esenciales para crear experiencias web visualmente atractivas, accesibles y responsivas. Proporcionan los bloques de construcción para crear interfaces de usuario, estructurar contenido y dar estilo a las páginas web.",
       "txt4": "En última instancia, si bien HTML y CSS pueden no ser tan glamorosos o de vanguardia como otras tecnologías, son fundamentales para el proceso de desarrollo web. Los desarrolladores que se toman el tiempo para dominar HTML y CSS y comprender sus capacidades pueden crear experiencias web elegantes, eficientes y fáciles de usar."
     }
   },
   "PortfolioPage": {
     "title": "Nuestro Portafolio",
-    "content": "Explore una selección curada de nuestro mejor trabajo, desde modernas aplicaciones web hasta proyectos de diseño interactivo."
+    "content": "Explora una selección curada de nuestro mejor trabajo — desde aplicaciones web modernas hasta proyectos de diseño interactivo."
   },
   "ContactPage": {
     "title": "Primer Contacto",
     "subHead": "Aquí es donde todo comienza",
-    "txt1": "Unamos nuestros talentos, compartamos ideas y aprovechemos nuestra sabiduría colectiva. Creemos soluciones que no solo satisfagan las demandas actuales del mercado, sino que también allanen el camino para el éxito sostenible a largo plazo.",
-    "txt2": "Ya sea que necesites una revisión completa de la interfaz de usuario, asistencia con elementos específicos o soporte continuo, estoy aquí para ayudarte.",
-    "txt3": "Una palabra sobre mí — Soy Shankar Krishnasamy. Vivo en Bangalore, India. Bangalore es el centro tecnológico de TI de la India, un lugar muy activo para todo lo relacionado con TI. Y sí, el entusiasmo por la TI se contagia a cualquiera que viene aquí.",
-    "txt4": "Obtén más información sobre mí en mi Perfil de LinkedIn",
-    "contact": "Ponte en contacto conmigo a través de WhatsApp, correo electrónico o teléfono."
+    "txt1": "Unamos nuestros talentos, compartamos ideas y aprovechemos nuestra sabiduría colectiva. Creemos soluciones que no solo satisfagan las demandas actuales del mercado sino que también allanen el camino para el éxito sostenible a largo plazo.",
+    "txt2": "Ya sea que necesites una revisión completa de la UI, asistencia con elementos específicos o soporte continuo, estoy aquí para ayudar.",
+    "contact": "Ponte en contacto conmigo por correo electrónico.",
+    "uxCase": {
+      "title": "El caso UX contra los 'Formularios de Contacto'",
+      "txt1": "Enviar un formulario de contacto es una acción controlada, mientras que escribir un correo electrónico es de formato libre — algo que la mayoría de los usuarios prefiere naturalmente.",
+      "txt2": "Los usuarios pueden escribir información incorrectamente con facilidad (como su dirección de correo electrónico), lo que podría resultar en un lead perdido. Sin embargo, al usar su propio cliente de correo electrónico, la dirección del remitente se incluye automáticamente — eliminando este riesgo.",
+      "txt3": "Un correo electrónico se guarda en la carpeta de Enviados, dando contexto al usuario al leer la respuesta.",
+      "txt4": "Además, es mucho menos probable que las respuestas a correos electrónicos enviados previamente terminen en carpetas de spam o correo no deseado.",
+      "txt5": "Los correos electrónicos proporcionan un historial de conversación claro, lo que facilita a los usuarios hacer un seguimiento o hacer referencia a comunicaciones anteriores.",
+      "txt6": "El correo electrónico permite a los usuarios adjuntar archivos, enlaces o capturas de pantalla de forma natural — sin campos de formulario restrictivos.",
+      "txt7": "Los formularios de contacto a menudo tienen poca usabilidad móvil o problemas de accesibilidad (p. ej., campos de entrada pequeños, validación poco clara).",
+      "image": "pic"
+    }
   },
   "Navigation": {
     "home": "Inicio",
@@ -83,8 +112,8 @@
       "description": "Mi enfoque prioriza las necesidades y objetivos de tus usuarios, asegurando que cada interacción con tu producto o sitio web sea intuitiva, eficiente y agradable."
     },
     "react": {
-      "title": "Interfaces React / Next.js",
-      "description": "Ya sea que estés construyendo una pequeña aplicación de una sola página o una gran plataforma a nivel empresarial, aprovecha al máximo todas las ventajas de React Js y Next Js."
+      "title": "Interfaces de React / Next.js",
+      "description": "Ya sea que estés construyendo una pequeña aplicación de una sola página o una gran plataforma a nivel empresarial, aprovecha al máximo todas las bondades de React Js y Next Js."
     },
     "accessibility": {
       "title": "Accesibilidad",

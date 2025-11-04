@@ -1,28 +1,132 @@
 {
-  "language": "Language: Dutch",
+  "language": "Taal: Nederlands",
   "HomePage": {
-    "title": "Hallo!",
-    "content": "Welkom op onze website."
+    "title": "Breng Uw Applicaties tot Leven!",
+    "content": "Transformeer uw applicaties in intuïtieve, boeiende ervaringen met Modulaire, Responsieve en Toegankelijke Componenten",
+    "interfaces": {
+      "title": "Waar Geweldige Interfaces Worden Geboren",
+      "txt1": "Ontdek de slimme manier om applicaties te ontwerpen en te bouwen"
+    },
+    "uiDesign": {
+      "title": "Gebruikersgericht Ontwerp — De Game Changer",
+      "txt1": "Niet zomaar een mooi gezicht — het is een naadloze, eenvoudig te gebruiken Gebruikerservaring.",
+      "txt2": "Een echt gebruikersgericht ontwerp balanceert esthetiek, toegankelijkheid en prestaties, en zorgt ervoor dat elke interface er niet alleen elegant uitziet, maar ook moeiteloos aanvoelt in gebruik.",
+      "image": "pic"
+    },
+    "aesthetic": {
+      "title": "Esthetisch-Bruikbaarheidseffect",
+      "txt1": "Het esthetisch-bruikbaarheidseffect verwijst naar de neiging van gebruikers om aantrekkelijke producten als bruikbaarder te ervaren. Mensen hebben de neiging te geloven dat dingen die er beter uitzien, beter zullen werken — zelfs als ze in werkelijkheid niet effectiever of efficiënter zijn.",
+      "txt2": "Esthetische ontwerpen lijken gemakkelijker te gebruiken en hebben een hogere waarschijnlijkheid om gebruikt te worden, ongeacht of ze daadwerkelijk gemakkelijker te gebruiken zijn.",
+      "txt3": "Emotionele Impact en Gebruikerstevredenheid: Esthetiek kan emoties oproepen en een aangename gebruikerservaring creëren. Wanneer gebruikers een ontwerp visueel aantrekkelijk en emotioneel boeiend vinden, verhoogt dit hun algehele tevredenheid met het product. Deze positieve emotionele connectie bevordert een gevoel van plezier en kan hun perceptie van bruikbaarheid positief beïnvloeden, zelfs als ze bruikbaarheidsuitdagingen tegenkomen.",
+      "image": "pic"
+    },
+    "uiAdvantage": {
+      "title": "Voordeel van de Gebruikersinterface",
+      "txt1": "Of u nu een complete UI-revisie nodig heeft of hulp bij specifieke elementen, ik ben goed uitgerust om projecten van elke omvang en complexiteit aan te pakken. Ik benut uitgebreide ervaring in ontwerpprincipes, best practices uit de industrie en geavanceerde tools om UI-ontwerpen te leveren die zich onderscheiden van de concurrentie.",
+      "txt2": "Met een focus op responsive design, passen mijn UI-oplossingen zich naadloos aan verschillende apparaten en schermformaten aan. Dit zorgt ervoor dat uw gebruikers toegang hebben tot uw digitale platforms, of het nu een website of een mobiele applicatie is, en genieten van een consistente en geoptimaliseerde ervaring.",
+      "txt3": "Het gaat ook om het organiseren en structureren van informatie op een manier die intuïtief en gemakkelijk te navigeren is. Dit omvat het creëren van duidelijke hiërarchieën, labelingsystemen en navigatiemenu's om gebruikers te helpen de informatie die ze nodig hebben snel en moeiteloos te vinden.",
+      "image": "pic"
+    },
+    "minimalism": {
+      "title": "Minimalisme - Vorm Ontmoet Functie",
+      "txt1": "'Less is more' is een ontwerpprincipe dat de kracht en effectiviteit van eenvoud benadrukt. Het suggereert dat het verwijderen van onnodige elementen en het focussen op essentiële elementen vaak kan resulteren in een impactvoller en esthetisch aantrekkelijker ontwerp.",
+      "txt2": "In een wereld verzadigd met informatie en visuele ruis, biedt minimalisme een verademing. Door overtollige elementen te verwijderen en ontwerpen terug te brengen tot hun essentiële componenten, creëren we interfaces die schoon, overzichtelijk en gemakkelijk te navigeren zijn. Deze opzettelijke vereenvoudiging stelt gebruikers in staat zich te concentreren op de kernboodschap en functionaliteit, waardoor hun algehele ervaring verbetert.",
+      "txt3": "De versie van Minimalisme die ik volg, gaat niet over het opofferen van esthetiek; het gaat over het vinden van de perfecte balans tussen vorm en functie. Ik selecteer zorgvuldig typografie, kleuren en beelden om een harmonieuze visuele taal te creëren. Elk element dient een doel, en niets wordt opgenomen zonder zorgvuldige overweging.",
+      "txt4": "Naast visuele aantrekkingskracht draagt minimalisme ook bij aan verbeterde bruikbaarheid. Door onnodige complexiteit te elimineren, kunnen gebruikers de interface snel begrijpen en ermee interageren, waardoor de cognitieve belasting en wrijving verminderen. Deze gestroomlijnde aanpak zorgt voor een naadloze gebruikerstraject en moedigt gebruikers aan om dieper betrokken te raken.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - De Wingman",
+      "txt1": "Als webontwikkelaar en -ontwerper heb ik kunstmatige intelligentie omarmd als een kernonderdeel van mijn creatieve proces — waardoor de ontwikkeling wordt versneld en de ontwerpkwaliteit wordt verhoogd.",
+      "txt2": "AI is geëvolueerd van een futuristisch concept naar een onmisbare digitale samenwerkingspartner. Het beheert efficiënt repetitieve, tijdrovende taken, waardoor ik me kan concentreren op wat er echt toe doet: het creëren van intuïtieve ervaringen, het oplossen van complexe problemen en ontwerpen met een doel.",
+      "txt3": "Een geweldig voorbeeld van deze synergie — deze website zelf is beschikbaar in meerdere talen. Met een paar gerichte prompts aan ChatGPT komt de hele website tot leven in 23 talen, klaar voor een wereldwijd publiek — een bewijs van hoe ver creativiteit en code kunnen gaan wanneer ze worden gecombineerd met AI."
+    }
   },
   "AboutPage": {
-    "title": "Over Ons",
-    "content": "Wij zijn gepassioneerde ontwikkelaars die zich toeleggen op het creëren van elegante, gebruiksvriendelijke digitale ervaringen die inspireren en boeien."
+    "title": "Over Creative Dev",
+    "subHead": "Creativiteit staat niet altijd centraal bij ontwikkeling, maar wanneer dat wel het geval is, dan is dat te zien.",
+    "AboutMe": {
+      "title": "Ervaringen uit India's Tech Hoofdstad",
+      "txt1": "Wonen in Bangalore, de IT Tech hub van India, voelt als in het midden van een bijenkorf van activiteit zijn. Deze high-stakes, snelle omgeving eist topprestaties — alle deliverables moesten gisteren al klaar zijn.",
+      "txt2": "Echter, het pure enthousiasme en de **robuuste werkethiek** van Bangalore zijn besmettelijk, en ik heb die **collectieve energie** gekanaliseerd om mijn vaardigheden aan te scherpen en breng nu een schat aan ervaring in webdesign en -ontwikkeling mee om complexe, reële problemen aan te pakken.",
+      "txt3": "Maak verbinding met mij op LinkedIn terwijl ik mijn koers uitzet door de ruige zeeën van webdesign en -ontwikkeling."
+    },
+    "sweetspot": {
+      "title": "Het Sweetspot",
+      "txt1": "Als onderdeel van mijn werk ben ik een aantal uitzonderlijke Ontwikkelaars en geweldige Grafische Ontwerpers tegengekomen, maar één gemeenschappelijk kenmerk onder hen allen was dat Ontwikkelaars slecht zijn in ontwerpen en Grafische Ontwerpers bijna geen codeervaardigheden hebben om over te spreken.",
+      "txt2": "Als Ontwikkelaars maar als Ontwerpers konden denken en Ontwerpers als Ontwikkelaars, dan zou men op de hoogte zijn van alle technische en ontwerpmogelijkheden die beschikbaar zijn en ook op de hoogte zijn van de beperkingen. Dit is waar mijn geheime ingrediënt naar voren komt. Ik ontwerp en ik codeer en ik leg de lat vrij hoog op beide punten.",
+      "txt3": "Deze marktlacune is een kans die op mijn deur klopt. Gewoon het pure gemak van dit alles en de naadloze overgang heen en weer tussen de twee domeinen... de sweetspot... dit is waar de magie gebeurt."
+    },
+    "superpower": {
+      "title": "Gebruikersinterfaces Creëren — Mijn Superkracht",
+      "txt1": "Met mijn unieke mix van creativiteit, technische expertise en een diepgaand begrip van gebruikersgedrag, bezit ik de superkracht om digitale producten tot leven te brengen. Ik kanaliseer mijn passie voor UI-ontwerp om interfaces te creëren die er niet alleen prachtig uitzien, maar ook de algehele gebruikerservaring verbeteren.",
+      "txt2": "Mijn superkracht ligt in mijn vermogen om esthetiek naadloos met functionaliteit te combineren. Ik overweeg elk aspect van de gebruikerstraject, waarbij ik elk interactiepunt nauwgezet ontwerp om een soepele en intuïtieve ervaring te garanderen. Vanaf het moment dat gebruikers op het platform landen tot de uiteindelijke conversie, streef ik ernaar een visueel samenhangende en boeiende UI te creëren die hen geboeid houdt.",
+      "txt3": "Ik luister, werk samen en gebruik mijn superkracht om interfaces te creëren die resoneren met uw doelgroep, uw merkidentiteit versterken en meetbare resultaten opleveren.",
+      "txt4": "Ervaar de kracht van uitzonderlijk UI-ontwerp. Laten we de krachten bundelen en uw digitale aanwezigheid transformeren en ervaringen creëren die een blijvende impact achterlaten. Samen kunnen we uw digitale dromen waarmaken."
+    },
+    "htmlCss": {
+      "title": "Makkelijk te Leren, maar Moeilijk te Meesteren",
+      "txt1": "HTML en CSS krijgen vaak een slechte reputatie van ontwikkelaars, vooral degenen die voornamelijk werken met complexere programmeertalen of frameworks.",
+      "txt2": "Waargenomen Eenvoud: HTML en CSS worden vaak gezien als 'instapniveau' talen vanwege hun relatief eenvoudige syntaxis en concepten. Sommige ontwikkelaars onderschatten mogelijk hun belang of beschouwen ze als minder uitdagend in vergelijking met meer geavanceerde talen zoals JavaScript of Python.",
+      "txt3": "Ondanks deze percepties blijven HTML en CSS fundamentele vaardigheden voor webontwikkeling en zijn ze essentieel voor het creëren van visueel aantrekkelijke, toegankelijke en responsieve webervaringen. Ze bieden de bouwstenen voor het creëren van gebruikersinterfaces, het structureren van inhoud en het stylen van webpagina's.",
+      "txt4": "Uiteindelijk, hoewel HTML en CSS misschien niet zo glamoureus of cutting-edge zijn als andere technologieën, zijn ze fundamenteel voor het webontwikkelingsproces. Ontwikkelaars die de tijd nemen om HTML en CSS onder de knie te krijgen en hun mogelijkheden te begrijpen, kunnen elegante, efficiënte en gebruiksvriendelijke webervaringen creëren."
+    }
   },
   "PortfolioPage": {
     "title": "Ons Portfolio",
-    "content": "Ontdek een samengestelde selectie van ons beste werk – van moderne webapplicaties tot interactieve ontwerpprojecten."
+    "content": "Ontdek een samengestelde selectie van ons beste werk — van moderne webapplicaties tot interactieve ontwerpprojecten."
   },
   "ContactPage": {
-    "title": "Neem Contact Op",
-    "content": "We horen graag van je! Neem contact met ons op voor samenwerkingen, vragen of gewoon om gedag te zeggen."
+    "title": "Eerste Contact",
+    "subHead": "Hier begint het allemaal",
+    "txt1": "Laten we onze talenten bundelen, ideeën delen en onze collectieve wijsheid benutten. Laten we oplossingen creëren die niet alleen voldoen aan de huidige markteisen, maar ook de weg effenen voor succes op lange termijn en duurzaam succes.",
+    "txt2": "Of u nu een complete UI-revisie, hulp bij specifieke elementen of doorlopende ondersteuning nodig heeft, ik ben hier om te helpen.",
+    "contact": "Neem contact met mij op via e-mail.",
+    "uxCase": {
+      "title": "De UX-zaak tegen 'Contactformulieren'",
+      "txt1": "Het indienen van een contactformulier is een gecontroleerde actie, terwijl het schrijven van een e-mail vrije vorm is — iets wat de meeste gebruikers van nature verkiezen.",
+      "txt2": "Gebruikers kunnen gemakkelijk informatie verkeerd typen (zoals hun e-mailadres), wat kan leiden tot een verloren lead. Wanneer ze echter hun eigen e-mailclient gebruiken, wordt het adres van de afzender automatisch opgenomen — waardoor dit risico wordt geëlimineerd.",
+      "txt3": "Een e-mail wordt opgeslagen in de map 'Verzonden items', waardoor de gebruiker context krijgt bij het lezen van het antwoord.",
+      "txt4": "Bovendien is de kans veel kleiner dat antwoorden op eerder verzonden e-mail in spam- of junk-mappen terechtkomen.",
+      "txt5": "E-mails bieden een duidelijke gespreksgeschiedenis, waardoor het voor gebruikers gemakkelijker wordt om op te volgen of te verwijzen naar eerdere communicatie.",
+      "txt6": "E-mail stelt gebruikers in staat om op natuurlijke wijze bestanden, links of schermafbeeldingen bij te voegen — zonder beperkende formuliervelden.",
+      "txt7": "Contactformulieren hebben vaak een slechte mobiele bruikbaarheid of toegankelijkheidsproblemen (bijv. kleine invoervelden, onduidelijke validatie).",
+      "image": "pic"
+    }
   },
   "Navigation": {
     "home": "Home",
     "portfolio": "Portfolio",
-    "about": "Over ons",
+    "about": "Over",
     "contact": "Contact"
   },
   "Header": {
     "ariaLabel": "Homepage"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Wireframes / Prototypes",
+      "description": "High-Fidelity wireframes gemaakt met HTML, CSS, JavaScript of React maken het testen en verfijnen van de lay-out en functionaliteit mogelijk voordat tijd en middelen worden geïnvesteerd."
+    },
+    "ux": {
+      "title": "Gebruikerservaring Ontwerp",
+      "description": "Mijn aanpak geeft prioriteit aan de behoeften en doelen van uw gebruikers, en zorgt ervoor dat elke interactie met uw product of website intuïtief, efficiënt en plezierig is."
+    },
+    "react": {
+      "title": "React / Next.js Interfaces",
+      "description": "Of u nu een kleine single-page applicatie bouwt of een groot platform op bedrijfsniveau, benut alle voordelen van React Js en Next Js ten volle."
+    },
+    "accessibility": {
+      "title": "Toegankelijkheid",
+      "description": "Volledige WCAG 2.0 checklist-naleving vanaf het begin. Door prioriteit te geven aan toegankelijkheid, voldoen we niet alleen aan wettelijke vereisten, maar bevorderen we ook een gevoel van inclusiviteit, diversiteit en sociale verantwoordelijkheid."
+    },
+    "responsive": {
+      "title": "Responsief Ontwerp",
+      "description": "Naadloze en geoptimaliseerde responsieve ervaringen zorgen ervoor dat inhoud, lay-out en gebruikerservaring consistent blijven op apparaten zoals desktops, laptops, tablets en smartphones."
+    },
+    "graphic": {
+      "title": "Grafisch Ontwerp",
+      "description": "Het gaat niet alleen om het creëren van visueel aantrekkelijke ontwerpen; het gaat om het opbouwen van een sterke visuele identiteit die u onderscheidt van de concurrentie en resoneert met uw doelgroep."
+    }
   }
 }

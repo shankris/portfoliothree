@@ -31,6 +31,8 @@ export default async function About() {
             <div className='left'>
               <h2 className='sectionHeading'>{t("AboutMe.title")}</h2>
               <div className='sectionTxt'>{t("AboutMe.txt1")}</div>
+              <div className='sectionTxt'>{t("AboutMe.txt2")}</div>
+              <div className='sectionTxt'>{t("AboutMe.txt3")}</div>
 
               <div className={styles.linkedIn}>
                 <Link
@@ -51,7 +53,7 @@ export default async function About() {
                   <div className={styles.textContainer}>
                     <div>
                       <div>My LinkedIn Profile</div>
-                      <span className='sectionTxt'>{t("AboutMe.txt2")}</span>
+                      <span className='sectionTxt'>{t("AboutMe.txt3")}</span>
                     </div>
                   </div>
                 </Link>

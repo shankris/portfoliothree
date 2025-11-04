@@ -1,28 +1,132 @@
 {
-  "language": "Language: Polish",
+  "language": "Język: Polski",
   "HomePage": {
-    "title": "Witaj!",
-    "content": "Witamy na naszej stronie internetowej."
+    "title": "Ożyw Swoje Aplikacje!",
+    "content": "Przekształć swoje aplikacje w intuicyjne, angażujące doświadczenia za pomocą Modułowych, Responsywnych i Dostępnych Komponentów",
+    "interfaces": {
+      "title": "Gdzie Rodzą Się Świetne Interfejsy",
+      "txt1": "Odkryj sprytny sposób projektowania i budowania aplikacji"
+    },
+    "uiDesign": {
+      "title": "Projektowanie Zorientowane na Użytkownika — Zmieniacz Gry",
+      "txt1": "Nie tylko ładna buzia — to płynne, łatwe w użyciu Doświadczenie Użytkownika.",
+      "txt2": "Prawdziwie zorientowany na użytkownika projekt równoważy estetykę, dostępność i wydajność, zapewniając, że każdy interfejs nie tylko wygląda elegancko, ale także sprawia wrażenie łatwego w użyciu.",
+      "image": "pic"
+    },
+    "aesthetic": {
+      "title": "Efekt Estetyczno-Użyteczności",
+      "txt1": "Efekt estetyczno-użyteczności odnosi się do tendencji użytkowników do postrzegania atrakcyjnych produktów jako bardziej użytecznych. Ludzie mają skłonność wierzyć, że rzeczy, które wyglądają lepiej, będą działać lepiej — nawet jeśli w rzeczywistości nie są bardziej skuteczne lub wydajne.",
+      "txt2": "Estetyczne projekty wydają się łatwiejsze w użyciu i mają większe prawdopodobieństwo, że zostaną użyte, niezależnie od tego, czy faktycznie są łatwiejsze w użyciu.",
+      "txt3": "Wpływ Emocjonalny i Satysfakcja Użytkownika: Estetyka może wywoływać emocje i tworzyć przyjemne doświadczenie użytkownika. Kiedy użytkownicy uważają projekt za atrakcyjny wizualnie i angażujący emocjonalnie, zwiększa to ich ogólną satysfakcję z produktu. To pozytywne połączenie emocjonalne sprzyja poczuciu radości i może pozytywnie wpływać na ich postrzeganie użyteczności, nawet jeśli napotkają wyzwania związane z użytecznością.",
+      "image": "pic"
+    },
+    "uiAdvantage": {
+      "title": "Zaleta Interfejsu Użytkownika",
+      "txt1": "Niezależnie od tego, czy potrzebujesz całkowitej przebudowy interfejsu użytkownika, czy pomocy z konkretnymi elementami, jestem dobrze przygotowany do obsługi projektów o wszystkich rozmiarach i złożonościach. Wykorzystuję bogate doświadczenie w zasadach projektowania, najlepszych praktykach branżowych i najnowocześniejszych narzędziach, aby dostarczać projekty interfejsu użytkownika, które wyróżniają się na tle konkurencji.",
+      "txt2": "Koncentrując się na responsywnym projektowaniu, moje rozwiązania UI płynnie dostosowują się do różnych urządzeń i rozmiarów ekranu. Zapewnia to, że użytkownicy mogą uzyskać dostęp do Twoich platform cyfrowych, czy to witryny internetowej, czy aplikacji mobilnej, i cieszyć się spójnym i zoptymalizowanym doświadczeniem.",
+      "txt3": "Chodzi również o organizowanie i strukturyzowanie informacji w sposób intuicyjny i łatwy do nawigacji. Obejmuje to tworzenie jasnych hierarchii, systemów etykietowania i menu nawigacyjnych, aby pomóc użytkownikom szybko i bez wysiłku znaleźć potrzebne informacje.",
+      "image": "pic"
+    },
+    "minimalism": {
+      "title": "Minimalizm - Forma Spotyka Funkcję",
+      "txt1": "'Mniej znaczy więcej' to zasada projektowania, która podkreśla moc i skuteczność prostoty. Sugeruje, że usunięcie niepotrzebnych elementów i skupienie się na elementach istotnych często może prowadzić do bardziej wyrazistego i estetycznie przyjemnego projektu.",
+      "txt2": "W świecie nasyconym informacją i szumem wizualnym, minimalizm oferuje powiew świeżości. Usuwając nadmiarowe elementy i sprowadzając projekty do ich podstawowych komponentów, tworzymy interfejsy, które są czyste, uporządkowane i łatwe w nawigacji. To celowe uproszczenie pozwala użytkownikom skoncentrować się na głównej wiadomości i funkcjonalności, poprawiając ich ogólne wrażenia.",
+      "txt3": "Wersja Minimalizmu, którą wyznaję, nie polega na poświęcaniu estetyki; polega na znalezieniu idealnej równowagi między formą a funkcją. Starannie dobieram typografię, kolory i obrazy, aby stworzyć harmonijny język wizualny. Każdy element służy celowi i nic nie jest włączone bez dokładnego rozważenia.",
+      "txt4": "Oprócz atrakcyjności wizualnej, minimalizm przyczynia się również do poprawy użyteczności. Eliminując niepotrzebną złożoność, użytkownicy mogą szybko zrozumieć interfejs i wchodzić z nim w interakcje, zmniejszając obciążenie poznawcze i tarcie. To usprawnione podejście zapewnia płynną podróż użytkownika i zachęca użytkowników do głębszego zaangażowania.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - Pomocnik (The Wingman)",
+      "txt1": "Jako programista i projektant stron internetowych, przyjąłem Sztuczną Inteligencję jako kluczową część mojego procesu twórczego — przyspieszając rozwój i podnosząc jakość projektowania.",
+      "txt2": "AI ewoluowało z futurystycznej koncepcji w niezastąpionego cyfrowego współpracownika. Sprawnie zarządza powtarzalnymi, czasochłonnymi zadaniami, pozwalając mi skupić się na tym, co naprawdę się liczy: tworzeniu intuicyjnych doświadczeń, rozwiązywaniu złożonych problemów i projektowaniu z celem.",
+      "txt3": "Świetny przykład tej synergii — ta sama strona internetowa jest dostępna w wielu językach. Dzięki kilku ukierunkowanym poleceniom dla ChatGPT, cała strona ożywa w 23 językach, gotowa dla globalnej publiczności — świadectwo tego, jak daleko mogą zajść kreatywność i kod w połączeniu z AI."
+    }
   },
   "AboutPage": {
-    "title": "O Nas",
-    "content": "Jesteśmy pasjonatami programowania, oddanymi tworzeniu eleganckich, przyjaznych dla użytkownika doświadczeń cyfrowych, które inspirują i angażują."
+    "title": "O Creative Dev",
+    "subHead": "Kreatywność nie zawsze jest w centrum uwagi w rozwoju, ale kiedy jest, to widać.",
+    "AboutMe": {
+      "title": "Doświadczenia ze Stolicy Technologicznej Indii",
+      "txt1": "Mieszkanie w Bangalore, centrum technologicznym IT w Indiach, wydaje się być w środku ula aktywności. To środowisko o wysokich stawkach i szybkim tempie wymaga szczytowej wydajności — wszystkie dostawy mają być gotowe na wczoraj.",
+      "txt2": "Jednak czysty entuzjazm i **solidna etyka pracy** w Bangalore są zaraźliwe, a ja wykorzystałem tę **zbiorową energię**, aby doskonalić swoje umiejętności i teraz wnoszę bogate doświadczenie w projektowaniu i rozwoju stron internetowych, aby sprostać złożonym problemom w świecie rzeczywistym.",
+      "txt3": "Połącz się ze mną na LinkedIn, gdy wyznaczam swój kurs przez wzburzone morza projektowania i rozwoju stron internetowych."
+    },
+    "sweetspot": {
+      "title": "Najlepszy Punkt (The Sweetspot)",
+      "txt1": "W ramach mojej pracy spotkałem kilku wyjątkowych Programistów i niesamowitych Projektantów Graficznych, jednak wspólną cechą wszystkich było to, że Programiści są słabi w projektowaniu, a Projektanci Graficzni nie mają prawie żadnych umiejętności kodowania.",
+      "txt2": "Gdyby tylko Programiści mogli myśleć jak Projektanci, a Projektanci jak Programiści, byłoby się świadomym wszystkich dostępnych możliwości technicznych i projektowych, a także zdawałoby sobie sprawę z ograniczeń. To jest miejsce, w którym na pierwszy plan wysuwa się mój sekretny składnik. Projektuję i koduję, a poprzeczkę stawiam dość wysoko w obu tych kwestiach.",
+      "txt3": "Ta luka rynkowa to okazja pukająca do moich drzwi. Sama wygoda tego wszystkiego i płynne przejście tam i z powrotem między dwoma obszarami... najlepszy punkt... to tutaj dzieje się magia."
+    },
+    "superpower": {
+      "title": "Tworzenie Interfejsów Użytkownika — Moja Supermoc",
+      "txt1": "Dzięki mojej unikalnej mieszance kreatywności, wiedzy technicznej i głębokiego zrozumienia zachowania użytkowników, posiadam supermoc, by tchnąć życie w produkty cyfrowe. Wykorzystuję swoją pasję do projektowania interfejsów użytkownika, aby tworzyć interfejsy, które nie tylko wyglądają oszałamiająco, ale także podnoszą ogólne wrażenia użytkownika.",
+      "txt2": "Moja supermoc polega na mojej zdolności do płynnego łączenia estetyki z funkcjonalnością. Rozważam każdy aspekt podróży użytkownika, skrupulatnie projektując każdy punkt interakcji, aby zapewnić płynne i intuicyjne doświadczenie. Od momentu, gdy użytkownicy lądują na platformie, do końcowej konwersji, staram się tworzyć spójny wizualnie i angażujący interfejs użytkownika, który ich wciąga.",
+      "txt3": "Słucham, współpracuję i wykorzystuję moją supermoc do tworzenia interfejsów, które rezonują z Twoją docelową publicznością, wzmacniają tożsamość Twojej marki i przynoszą mierzalne rezultaty.",
+      "txt4": "Doświadcz mocy wyjątkowego projektowania interfejsu użytkownika. Połączmy siły i przekształćmy Twoją cyfrową obecność i stwórzmy doświadczenia, które pozostawiają trwały ślad. Razem możemy sprawić, że Twoje cyfrowe marzenia się spełnią."
+    },
+    "htmlCss": {
+      "title": "Łatwe do Nauki, ale Trudne do Opanowania",
+      "txt1": "HTML i CSS często mają złą opinię wśród programistów, zwłaszcza tych, którzy pracują głównie z bardziej złożonymi językami programowania lub frameworkami.",
+      "txt2": "Postrzegana Prostota: HTML i CSS są często postrzegane jako języki 'poziomu podstawowego' ze względu na ich stosunkowo prostą składnię i koncepcje. Niektórzy programiści mogą nie doceniać ich znaczenia lub uważać je za mniej wymagające w porównaniu z bardziej zaawansowanymi językami, takimi jak JavaScript czy Python.",
+      "txt3": "Jednak pomimo tych percepcji, HTML i CSS pozostają podstawowymi umiejętnościami w tworzeniu stron internetowych i są niezbędne do tworzenia atrakcyjnych wizualnie, dostępnych i responsywnych doświadczeń internetowych. Stanowią one bloki konstrukcyjne do tworzenia interfejsów użytkownika, strukturyzowania treści i stylizowania stron internetowych.",
+      "txt4": "Ostatecznie, chociaż HTML i CSS mogą nie być tak efektowne lub nowatorskie jak inne technologie, są one fundamentalne dla procesu tworzenia stron internetowych. Programiści, którzy poświęcają czas na opanowanie HTML i CSS oraz zrozumienie ich możliwości, mogą tworzyć eleganckie, wydajne i przyjazne dla użytkownika doświadczenia internetowe."
+    }
   },
   "PortfolioPage": {
     "title": "Nasze Portfolio",
-    "content": "Poznaj wyselekcjonowany wybór naszych najlepszych prac — od nowoczesnych aplikacji internetowych po interaktywne projekty graficzne."
+    "content": "Poznaj wyselekcjonowany wybór naszych najlepszych prac — od nowoczesnych aplikacji internetowych po interaktywne projekty projektowe."
   },
   "ContactPage": {
-    "title": "Skontaktuj Się z Nami",
-    "content": "Chętnie Cię usłyszymy! Skontaktuj się z nami w sprawie współpracy, zapytań lub po prostu, aby się przywitać."
+    "title": "Pierwszy Kontakt",
+    "subHead": "Tutaj wszystko się zaczyna",
+    "txt1": "Połączmy nasze talenty, dzielmy się pomysłami i wykorzystajmy naszą zbiorową mądrość. Stwórzmy rozwiązania, które nie tylko spełniają obecne wymagania rynkowe, ale także torują drogę do długoterminowego, zrównoważonego sukcesu.",
+    "txt2": "Niezależnie od tego, czy potrzebujesz całkowitej przebudowy interfejsu użytkownika, pomocy z konkretnymi elementami, czy stałego wsparcia, jestem tutaj, aby pomóc.",
+    "contact": "Skontaktuj się ze mną przez e-mail.",
+    "uxCase": {
+      "title": "Argument UX przeciwko 'Formularzom Kontaktowym'",
+      "txt1": "Przesłanie formularza kontaktowego jest działaniem kontrolowanym, podczas gdy pisanie wiadomości e-mail jest swobodne — coś, co większość użytkowników naturalnie preferuje.",
+      "txt2": "Użytkownicy mogą łatwo popełnić błąd w pisaniu informacji (takich jak ich adres e-mail), co może skutkować utratą leada. Jednak podczas korzystania z własnego klienta poczty e-mail, adres nadawcy jest automatycznie dołączany — eliminując to ryzyko.",
+      "txt3": "Wiadomość e-mail jest zapisywana w folderze 'Wysłane', co daje użytkownikowi kontekst podczas czytania odpowiedzi.",
+      "txt4": "Dodatkowo, odpowiedzi na wcześniej wysłane wiadomości e-mail są znacznie mniej prawdopodobne, że trafią do folderów spam lub śmieci.",
+      "txt5": "Wiadomości e-mail zapewniają wyraźną historię rozmów, ułatwiając użytkownikom śledzenie lub odwoływanie się do wcześniejszej komunikacji.",
+      "txt6": "Poczta e-mail umożliwia użytkownikom naturalne dołączanie plików, linków lub zrzutów ekranu — bez ograniczających pól formularza.",
+      "txt7": "Formularze kontaktowe często mają słabą użyteczność mobilną lub problemy z dostępnością (np. małe pola wejściowe, niejasna walidacja).",
+      "image": "pic"
+    }
   },
   "Navigation": {
     "home": "Strona Główna",
     "portfolio": "Portfolio",
-    "about": "O Nas",
+    "about": "O Mnie",
     "contact": "Kontakt"
   },
   "Header": {
-    "ariaLabel": "Strona główna"
+    "ariaLabel": "Strona Główna"
+  },
+  "Features": {
+    "wireframes": {
+      "title": "Wireframe'y / Prototypy",
+      "description": "Wireframe'y o wysokiej wierności stworzone przy użyciu HTML, CSS, JavaScript lub React umożliwiają testowanie i dopracowywanie układu i funkcjonalności przed zainwestowaniem czasu i zasobów."
+    },
+    "ux": {
+      "title": "Projektowanie Doświadczeń Użytkownika",
+      "description": "Moje podejście stawia na pierwszym miejscu potrzeby i cele Twoich użytkowników, zapewniając, że każda interakcja z Twoim produktem lub stroną internetową jest intuicyjna, wydajna i przyjemna."
+    },
+    "react": {
+      "title": "Interfejsy React / Next.js",
+      "description": "Niezależnie od tego, czy budujesz małą aplikację jednostronicową, czy dużą platformę na poziomie przedsiębiorstwa, wykorzystaj wszystkie zalety React Js i Next Js do maksimum."
+    },
+    "accessibility": {
+      "title": "Dostępność",
+      "description": "Pełna zgodność z listą kontrolną WCAG 2.0 od razu. Priorytetyzując dostępność, nie tylko spełniamy wymogi prawne, ale także pielęgnujemy poczucie integracji, różnorodności i odpowiedzialności społecznej."
+    },
+    "responsive": {
+      "title": "Responsywne Projektowanie",
+      "description": "Płynne i zoptymalizowane responsywne doświadczenia zapewniają, że treść, układ i doświadczenie użytkownika pozostają spójne na urządzeniach takich jak komputery stacjonarne, laptopy, tablety i smartfony."
+    },
+    "graphic": {
+      "title": "Projektowanie Graficzne",
+      "description": "Nie chodzi tylko o tworzenie atrakcyjnych wizualnie projektów; chodzi o budowanie silnej tożsamości wizualnej, która odróżnia Cię od konkurencji i rezonuje z Twoją docelową publicznością."
+    }
   }
 }

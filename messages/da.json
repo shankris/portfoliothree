@@ -1,102 +1,131 @@
 {
-  "language": "Language: Arabic",
+  "language": "Sprog: Dansk",
   "HomePage": {
-    "title": "اجعل تطبيقاتك تنبض بالحياة!",
-    "content": "حوّل تطبيقاتك إلى تجارب تفاعلية وبديهية وجذابة",
-    "content2": "بمكونات معيارية، متجاوبة، ومتاحة للجميع",
+    "title": "Giv dine applikationer liv!",
+    "content": "Forvandl dine applikationer til intuitive, engagerende oplevelser med modulære, responsive og tilgængelige komponenter",
+    "interfaces": {
+      "title": "Hvor fantastiske grænseflader fødes",
+      "txt1": "Oplev den smarte måde at designe og bygge applikationer på"
+    },
+    "uiDesign": {
+      "title": "Brugercentreret design — Game Changeren",
+      "txt1": "Ikke kun et kønt ansigt — det er en sømløs, brugervenlig brugeroplevelse.",
+      "txt2": "Et ægte brugercentreret design balancerer æstetik, tilgængelighed og ydeevne, hvilket sikrer, at enhver grænseflade ikke kun ser elegant ud, men føles ubesværet at bruge.",
+      "image": "pic"
+    },
     "aesthetic": {
-      "title": "تأثير الجماليات على قابلية الاستخدام",
-      "txt1": "يشير تأثير الجماليات على قابلية الاستخدام إلى ميل المستخدمين إلى اعتبار المنتجات الجذابة أكثر قابلية للاستخدام. يميل الناس إلى الاعتقاد بأن الأشياء التي تبدو أفضل ستعمل بشكل أفضل - حتى لو لم تكن في الواقع أكثر فعالية أو كفاءة.",
-      "txt2": "التصاميم الجمالية تبدو أسهل في الاستخدام ولديها احتمال أكبر للاستخدام، سواء كانت أسهل في الاستخدام بالفعل أم لا.",
-      "txt3": "التأثير العاطفي ورضا المستخدم: يمكن للجماليات أن تثير المشاعر وتخلق تجربة مستخدم ممتعة. عندما يجد المستخدمون أن التصميم جذاب بصريًا ومؤثر عاطفيًا، فإنه يعزز رضاهم العام عن المنتج. هذا الارتباط العاطفي الإيجابي يغذي الشعور بالمتعة ويمكن أن يؤثر بشكل إيجابي على تصورهم لقابلية الاستخدام، حتى لو واجهوا تحديات في الاستخدام.",
-      "image": "صورة"
+      "title": "Æstetisk-brugbarhedseffekt",
+      "txt1": "Den æstetisk-brugbarhedseffekt henviser til brugeres tendens til at opfatte attraktive produkter som mere brugbare. Folk har en tendens til at tro, at ting, der ser bedre ud, vil fungere bedre — selvom de faktisk ikke er mere effektive eller effektive.",
+      "txt2": "Æstetiske designs ser lettere ud at bruge og har en højere sandsynlighed for at blive brugt, uanset om de faktisk er lettere at bruge.",
+      "txt3": "Følelsesmæssig påvirkning og bruger tilfredshed: Æstetik kan fremkalde følelser og skabe en behagelig brugeroplevelse. Når brugere finder et design visuelt tiltalende og følelsesmæssigt engagerende, forbedrer det deres overordnede tilfredshed med produktet. Denne positive følelsesmæssige forbindelse fremmer en følelse af nydelse og kan positivt påvirke deres opfattelse af brugbarhed, selvom de støder på udfordringer med brugbarhed.",
+      "image": "pic"
     },
     "uiAdvantage": {
-      "title": "ميزة واجهة المستخدم",
-      "txt1": "سواء كنت بحاجة إلى إصلاح شامل لواجهة المستخدم أو مساعدة في عناصر محددة، فأنا مجهز جيدًا للتعامل مع المشاريع بجميع أحجامها وتعقيداتها. أستغل خبرة واسعة في مبادئ التصميم، وأفضل ممارسات الصناعة، والأدوات المتطورة لتقديم تصاميم واجهة مستخدم تبرز عن المنافسة.",
-      "txt2": "مع التركيز على التصميم المتجاوب، تتكيف حلول واجهة المستخدم الخاصة بي بسلاسة عبر مختلف الأجهزة وأحجام الشاشات. يضمن هذا أن يتمكن المستخدمون من الوصول إلى منصاتك الرقمية، سواء كانت موقعًا إلكترونيًا أو تطبيقًا محمولاً، والاستمتاع بتجربة متسقة ومحسّنة.",
-      "txt3": "يتعلق الأمر أيضًا بتنظيم وهيكلة المعلومات بطريقة بديهية وسهلة التنقل. يتضمن ذلك إنشاء تسلسلات هرمية واضحة، وأنظمة تسمية، وقوائم تنقل لمساعدة المستخدمين في العثور على المعلومات التي يحتاجونها بسرعة ودون عناء.",
-      "image": "صورة"
+      "title": "Brugergrænsefladefordel",
+      "txt1": "Uanset om du har brug for en komplet UI-overhaling eller assistance med specifikke elementer, er jeg godt rustet til at håndtere projekter af alle størrelser og kompleksiteter. Jeg udnytter omfattende erfaring inden for designprincipper, bedste praksis i branchen og banebrydende værktøjer til at levere UI-designs, der skiller sig ud fra konkurrencen.",
+      "txt2": "Med fokus på responsivt design tilpasser mine UI-løsninger sig problemfrit på tværs af forskellige enheder og skærmstørrelser. Dette sikrer, at dine brugere kan få adgang til dine digitale platforme, uanset om det er et websted eller en mobilapplikation, og nyde en konsekvent og optimeret oplevelse.",
+      "txt3": "Det handler også om at organisere og strukturere information på en måde, der er intuitiv og nem at navigere. Dette involverer at skabe klare hierarkier, mærkningssystemer og navigationsmenuer for at hjælpe brugerne med at finde den information, de har brug for, hurtigt og ubesværet.",
+      "image": "pic"
     },
     "minimalism": {
-      "title": "الأقل هو الأكثر",
-      "txt1": "مبدأ 'الأقل هو الأكثر' هو مبدأ تصميم يؤكد على قوة وفعالية البساطة. يشير إلى أن إزالة العناصر غير الضرورية والتركيز على العناصر الأساسية يمكن أن يؤدي غالبًا إلى تصميم أكثر تأثيرًا وجاذبية من الناحية الجمالية.",
-      "txt2": "في عالم مليء بالمعلومات والضوضاء البصرية، تقدم البساطة نسمة من الهواء النقي. من خلال إزالة العناصر الزائدة وتجريد التصاميم إلى مكوناتها الأساسية، نخلق واجهات نظيفة، وغير فوضوية، وسهلة التنقل. يسمح هذا التبسيط المتعمد للمستخدمين بالتركيز على الرسالة الأساسية والوظيفة، مما يعزز تجربتهم العامة.",
-      "txt3": "البساطة لا تتعلق بالتضحية بالجماليات؛ بل تتعلق بإيجاد التوازن المثالي بين الشكل والوظيفة. أختار بعناية الطباعة والألوان والصور لإنشاء لغة بصرية متناغمة. كل عنصر يخدم غرضًا، ولا يتم تضمين أي شيء دون دراسة متأنية.",
-      "txt4": "بالإضافة إلى الجاذبية البصرية، تساهم البساطة أيضًا في تحسين قابلية الاستخدام. من خلال إزالة التعقيد غير الضروري، يمكن للمستخدمين فهم الواجهة والتفاعل معها بسرعة، مما يقلل من الحمل المعرفي والاحتكاك. يضمن هذا النهج المبسط رحلة مستخدم سلسة ويشجع المستخدمين على التفاعل بشكل أعمق.",
-      "image": "صورة"
+      "title": "Minimalisme - Form møder funktion",
+      "txt1": "'Mindre er mere' er et designprincip, der understreger enkelhedens kraft og effektivitet. Det antyder, at fjernelse af unødvendige elementer og fokus på essentielle elementer ofte kan resultere i et mere slagkraftigt og æstetisk tiltalende design.",
+      "txt2": "I en verden mættet med information og visuel støj, tilbyder minimalisme et frisk pust. Ved at fjerne overflødige elementer og strippe designs ned til deres essentielle komponenter, skaber vi grænseflader, der er rene, overskuelige og nemme at navigere. Denne tilsigtede forenkling giver brugerne mulighed for at fokusere på kernen og funktionaliteten, hvilket forbedrer deres samlede oplevelse.",
+      "txt3": "Den version af minimalisme, jeg følger, handler ikke om at ofre æstetik; det handler om at finde den perfekte balance mellem form og funktion. Jeg vælger omhyggeligt typografi, farver og billedsprog for at skabe et harmonisk visuelt sprog. Hvert element tjener et formål, og intet er inkluderet uden nøje overvejelse.",
+      "txt4": "Ud over visuel appel bidrager minimalisme også til forbedret brugervenlighed. Ved at eliminere unødvendig kompleksitet kan brugerne hurtigt forstå og interagere med grænsefladen, hvilket reducerer kognitiv belastning og friktion. Denne strømlinede tilgang sikrer en problemfri brugerrejse og opmuntrer brugere til at engagere sig dybere.",
+      "image": "pic"
+    },
+    "wingman": {
+      "title": "ChatGPT - Vingemanden",
+      "txt1": "Som webudvikler og designer har jeg taget kunstig intelligens til mig som en kerne del af min kreative proces — accelererende udvikling og løftende designkvalitet.",
+      "txt2": "AI har udviklet sig fra et futuristisk koncept til en uundværlig digital samarbejdspartner. Det administrerer effektivt gentagne, tidskrævende opgaver, hvilket giver mig mulighed for at fokusere på det, der virkelig betyder noget: at skabe intuitive oplevelser, løse komplekse problemer og designe med formål.",
+      "txt3": "Et godt eksempel på denne synergi — denne selvsamme hjemmeside er tilgængelig på flere sprog. Med et par guidede prompts til ChatGPT kommer hele hjemmesiden til live på 23 sprog, klar til et globalt publikum — et vidnesbyrd om, hvor langt kreativitet og kode kan nå, når de parres med AI."
     }
   },
   "AboutPage": {
-    "title": "حول المطور المبدع",
-    "subHead": "الإبداع ليس دائمًا هو التركيز في التطوير، ولكن عندما يكون كذلك، فإنه يبرز",
+    "title": "Om Creative Dev",
+    "subHead": "Kreativitet er ikke altid fokus i udvikling, men når det er, så ses det.",
+    "AboutMe": {
+      "title": "Erfaringer fra Indiens Tech-hovedstad",
+      "txt1": "At bo i Bangalore, Indiens IT Tech-knudepunkt, føles som at være midt i en bikube af aktivitet. Dette miljø med høje indsatser og højt tempo kræver toppræstationer — alle leverancer var 'due i går'. Dog er den rene entusiasme og robuste arbejdsmoral her smitsom, og jeg har kanaliseret den kollektive energi til at finpudse mine færdigheder og bringer nu et væld af erfaring inden for webdesign og -udvikling til at tackle komplekse, virkelige problemer.",
+      "txt2": "Forbind med mig på LinkedIn, mens jeg udstikker min kurs gennem webdesign og udviklings ru søer."
+    },
     "sweetspot": {
-      "title": "نقطة التوازن المثالية",
-      "txt1": "كجزء من عملي، صادفت بعض المطورين الاستثنائيين ومصممي الجرافيك الرائعين، ولكن السمة المشتركة بينهم جميعًا هي أن المطورين ضعفاء في التصميم ومصممي الجرافيك ليس لديهم تقريبًا أي مهارات في البرمجة.",
-      "txt2": "لو كان بإمكان المطورين التفكير مثل المصممين والمصممين مثل المطورين، لكان المرء على دراية بجميع الإمكانيات التقنية والتصميمية المتاحة، وكذلك معرفة القيود. هذا هو المكان الذي تبرز فيه مكوناتي السرية. أنا أصمم وأنا أبرمج، وأضع معايير عالية جدًا في كلا المجالين.",
-      "txt3": "هذه الفجوة في السوق هي فرصة تطرق بابي. مجرد الراحة المطلقة في كل شيء والتحول السلس ذهابًا وإيابًا بين المجالين... نقطة التوازن المثالية... هذا هو المكان الذي يحدث فيه السحر."
+      "title": "Det Sweetspot",
+      "txt1": "Som en del af mit arbejde er jeg stødt på nogle exceptionelle udviklere og fantastiske grafiske designere, men et fælles træk blandt dem alle var, at udviklere er dårlige til at designe, og grafiske designere har næsten ingen kodningsfærdigheder at tale om.",
+      "txt2": "Hvis bare udviklere kunne tænke som designere og designere som udviklere, ville man være orienteret om alle de tekniske og designmæssige muligheder, der er tilgængelige, og også være opmærksom på begrænsningerne. Det er her, min hemmelige ingrediens kommer i spil. Jeg designer og jeg koder, og jeg sætter barren ret højt på begge punkter.",
+      "txt3": "Dette markedshul er en mulighed, der banker på min dør. Bare den rene bekvemmelighed ved det hele og den sømløse overgang frem og tilbage mellem de to riger... sweetspottet... det er her magien sker."
     },
     "superpower": {
-      "title": "إنشاء واجهات المستخدم — قوتي الخارقة",
-      "txt1": "بفضل مزيجي الفريد من الإبداع والخبرة التقنية والفهم العميق لسلوك المستخدم، أمتلك القوة الخارقة لبث الحياة في المنتجات الرقمية. أوجه شغفي بتصميم واجهة المستخدم لإنشاء واجهات لا تبدو مذهلة فحسب، بل ترفع أيضًا تجربة المستخدم الإجمالية.",
-      "txt2": "تكمن قوتي الخارقة في قدرتي على دمج الجماليات مع الوظائف بسلاسة. أدرس كل جانب من جوانب رحلة المستخدم بدقة، وأصمم كل نقطة تفاعل لضمان تجربة سلسة وبديهية. من اللحظة التي يصل فيها المستخدمون إلى المنصة وحتى التحويل النهائي، أسعى جاهداً لإنشاء واجهة مستخدم متماسكة بصريًا وجذابة تحافظ على اهتمامهم.",
-      "txt3": "أستمع، وأتعاون، وأستغل قوتي الخارقة لإنشاء واجهات تتناسب مع جمهورك المستهدف، وتعزز هوية علامتك التجارية، وتحقق نتائج قابلة للقياس.",
-      "txt4": "جرب قوة تصميم واجهة المستخدم الاستثنائي. لنتكاتف ونحول حضورك الرقمي ونخلق تجارب تترك أثرًا دائمًا. معًا، يمكننا أن نجعل أحلامك الرقمية تتحقق."
+      "title": "Oprettelse af brugergrænseflader — Min superkraft",
+      "txt1": "Med min unikke blanding af kreativitet, teknisk ekspertise og en dyb forståelse af brugeradfærd besidder jeg superkraften til at puste liv i digitale produkter. Jeg kanaliserer min passion for UI-design for at skabe grænseflader, der ikke kun ser fantastiske ud, men også løfter den samlede brugeroplevelse.",
+      "txt2": "Min superkraft ligger i min evne til at blande æstetik med funktionalitet problemfrit. Jeg overvejer alle aspekter af brugerrejsen og designer omhyggeligt hvert interaktionspunkt for at sikre en glat og intuitiv oplevelse. Fra det øjeblik brugere lander på platformen til den endelige konvertering, stræber jeg efter at skabe en visuelt sammenhængende og engagerende UI, der holder dem hooked.",
+      "txt3": "Jeg lytter, samarbejder og udnytter min superkraft til at skabe grænseflader, der resonerer med din målgruppe, styrker dit brandidentitet og driver målbare resultater.",
+      "txt4": "Oplev kraften i exceptionelt UI-design. Lad os forene kræfterne og forvandle din digitale tilstedeværelse og skabe oplevelser, der efterlader en varig indvirkning. Sammen kan vi få dine digitale drømme til at gå i opfyldelse."
     },
     "htmlCss": {
-      "title": "سهلة التعلم ولكن صعبة الإتقان",
-      "txt1": "غالبًا ما تحصل HTML و CSS على سمعة سيئة من المطورين، خاصة أولئك الذين يعملون بشكل أساسي بلغات البرمجة أو الأطر الأكثر تعقيدًا.",
-      "txt2": "البساطة المتصورة: غالبًا ما يُنظر إلى HTML و CSS على أنهما لغات 'مستوى المبتدئين' نظرًا لبنيتهما ومفاهيمهما البسيطة نسبيًا. قد يقلل بعض المطورين من أهميتهما أو ينظرون إليهما على أنهما أقل تحديًا مقارنة باللغات الأكثر تقدمًا مثل JavaScript أو Python.",
-      "txt3": "ومع ذلك، على الرغم من هذه التصورات، تظل HTML و CSS مهارات أساسية لتطوير الويب وضرورية لإنشاء تجارب ويب جذابة بصريًا ومتاحة ومتجاوبة. إنها توفر اللبنات الأساسية لإنشاء واجهات المستخدم وهيكلة المحتوى وتصميم صفحات الويب.",
-      "txt4": "في النهاية، بينما قد لا تكون HTML و CSS براقة أو متطورة مثل التقنيات الأخرى، إلا أنها أساسية لعملية تطوير الويب. يمكن للمطورين الذين يأخذون الوقت الكافي لإتقان HTML و CSS وفهم قدراتهما إنشاء تجارب ويب أنيقة وفعالة وسهلة الاستخدام."
+      "title": "Let at lære, men svær at mestre",
+      "txt1": "HTML og CSS får ofte et dårligt ry fra udviklere, især dem, der primært arbejder med mere komplekse programmeringssprog eller rammer.",
+      "txt2": "Opfattet enkelhed: HTML og CSS ses ofte som 'begynder-niveau'-sprog på grund af deres relativt enkle syntaks og koncepter. Nogle udviklere undervurderer muligvis deres betydning eller ser dem som mindre udfordrende sammenlignet med mere avancerede sprog som JavaScript eller Python.",
+      "txt3": "Men trods disse opfattelser forbliver HTML og CSS grundlæggende færdigheder for webudvikling og er essentielle for at skabe visuelt tiltalende, tilgængelige og responsive weboplevelser. De giver byggestenene til at skabe brugergrænseflader, strukturere indhold og style websider.",
+      "txt4": "I sidste ende, selvom HTML og CSS måske ikke er så glamourøse eller banebrydende som andre teknologier, er de grundlæggende for webudviklingsprocessen. Udviklere, der tager sig tid til at mestre HTML og CSS og forstår deres muligheder, kan skabe elegante, effektive og brugervenlige weboplevelser."
     }
   },
   "PortfolioPage": {
-    "title": "أعمالنا",
-    "content": "استكشف مجموعة منسقة من أفضل أعمالنا - من تطبيقات الويب الحديثة إلى مشاريع التصميم التفاعلية."
+    "title": "Vores portefølje",
+    "content": "Udforsk et udvalgt udvalg af vores bedste arbejde — fra moderne webapplikationer til interaktive designprojekter."
   },
   "ContactPage": {
-    "title": "الاتصال الأول",
-    "subHead": "هذا هو المكان الذي يبدأ فيه كل شيء",
-    "txt1": "دعنا نجمع مواهبنا ونتبادل الأفكار ونستغل حكمتنا الجماعية. دعنا ننشئ حلولًا لا تلبي متطلبات السوق الحالية فحسب، بل تمهد الطريق أيضًا للنجاح المستدام طويل الأمد.",
-    "txt2": "سواء كنت بحاجة إلى إصلاح شامل لواجهة المستخدم، أو مساعدة في عناصر محددة، أو دعم مستمر، فأنا هنا للمساعدة.",
-    "txt3": "كلمة عن نفسي - أنا شانكار كريشناسامي. أعيش في بنغالور، الهند. بنغالور هي مركز تكنولوجيا المعلومات والتكنولوجيا في الهند - مكان مليء بالحيوية لكل ما يتعلق بتكنولوجيا المعلومات. ونعم، حماس تكنولوجيا المعلومات ينتقل إلى أي شخص يأتي إلى هنا.",
-    "txt4": "تعرف على المزيد عني من خلال ملفي الشخصي على LinkedIn",
-    "contact": "تواصل معي عبر واتساب أو البريد الإلكتروني أو الهاتف."
+    "title": "Første kontakt",
+    "subHead": "Det er her det hele starter",
+    "txt1": "Lad os samle vores talenter, dele ideer og udnytte vores kollektive visdom. Lad os skabe løsninger, der ikke kun opfylder de aktuelle markedskrav, men også baner vejen for langsigtet, bæredygtig succes.",
+    "txt2": "Uanset om du har brug for en komplet UI-overhaling, assistance med specifikke elementer eller løbende support, er jeg her for at hjælpe.",
+    "contact": "Kom i kontakt med mig via e-mail.",
+    "uxCase": {
+      "title": "UX-argumentet mod 'Kontaktformularer'",
+      "txt1": "Indsendelse af en kontaktformular er en kontrolleret handling, hvorimod at skrive en e-mail er frit format — noget de fleste brugere naturligt foretrækker.",
+      "txt2": "Brugere kan let fejlindtaste information (såsom deres e-mailadresse), hvilket kan resultere i et tabt lead. Når de bruger deres egen e-mailklient, inkluderes afsenderens adresse dog automatisk — hvilket eliminerer denne risiko.",
+      "txt3": "En e-mail gemmes i mappen 'Sendt', hvilket giver brugeren kontekst, når de læser svaret.",
+      "txt4": "Derudover er det langt mindre sandsynligt, at svar på tidligere sendt e-mail ender i spam- eller uønsket mapper.",
+      "txt5": "E-mails giver en klar samtalehistorik, hvilket gør det lettere for brugere at følge op eller henvise til tidligere kommunikation.",
+      "txt6": "E-mail giver brugerne mulighed for naturligt at vedhæfte filer, links eller skærmbilleder — uden begrænsende formfelter.",
+      "txt7": "Kontaktformularer har ofte dårlig mobilbrugervenlighed eller tilgængelighedsproblemer (f.eks. små inputfelter, uklar validering).",
+      "image": "pic"
+    }
   },
   "Navigation": {
-    "home": "الرئيسية",
-    "portfolio": "أعمالنا",
-    "about": "حول",
-    "contact": "اتصال"
+    "home": "Hjem",
+    "portfolio": "Portefølje",
+    "about": "Om",
+    "contact": "Kontakt"
   },
   "Header": {
-    "ariaLabel": "الصفحة الرئيسية"
+    "ariaLabel": "Hjemmeside"
   },
   "Features": {
     "wireframes": {
-      "title": "الإطارات السلكية / النماذج الأولية",
-      "description": "الإطارات السلكية عالية الدقة التي تم إنشاؤها باستخدام HTML أو CSS أو JavaScript أو React تمكن من اختبار وتحسين التخطيط والوظائف قبل استثمار الوقت والموارد."
+      "title": "Wireframes / Prototyper",
+      "description": "High-Fidelity wireframes oprettet ved hjælp af HTML, CSS, JavaScript eller React muliggør test og forfining af layout og funktionalitet, før tid og ressourcer investeres."
     },
     "ux": {
-      "title": "تصميم تجربة المستخدم",
-      "description": "يعطي نهجي الأولوية لاحتياجات وأهداف المستخدمين، مما يضمن أن يكون كل تفاعل مع منتجك أو موقعك الإلكتروني بديهيًا وفعالًا وممتعًا."
+      "title": "Brugeroplevelsesdesign",
+      "description": "Min tilgang prioriterer dine brugeres behov og mål, hvilket sikrer, at enhver interaktion med dit produkt eller websted er intuitiv, effektiv og fornøjelig."
     },
     "react": {
-      "title": "واجهات React / Next.js",
-      "description": "سواء كنت تقوم ببناء تطبيق صغير من صفحة واحدة أو منصة كبيرة على مستوى المؤسسة، يمكنك الاستفادة من جميع مزايا React Js و Next Js إلى أقصى حد."
+      "title": "React / Next.js Grænseflader",
+      "description": "Uanset om du bygger en lille single-page applikation eller en stor virksomhedsplatform, udnyt alle fordelene ved React Js og Next Js til det maksimale."
     },
     "accessibility": {
-      "title": "إمكانية الوصول",
-      "description": "الامتثال الكامل لقائمة تحقق WCAG 2.0 على الفور. من خلال إعطاء الأولوية لإمكانية الوصول، فإننا لا نلبي المتطلبات القانونية فحسب، بل نعزز أيضًا الشعور بالشمولية والتنوع والمسؤولية الاجتماعية."
+      "title": "Tilgængelighed",
+      "description": "Fuld WCAG 2.0 checkliste-overholdelse med det samme. Ved at prioritere tilgængelighed opfylder vi ikke kun lovmæssige krav, men fremmer også en følelse af inklusion, mangfoldighed og socialt ansvar."
     },
     "responsive": {
-      "title": "التصميم المتجاوب",
-      "description": "تجارب متجاوبة سلسة ومحسّنة تضمن أن يظل المحتوى والتخطيط وتجربة المستخدم متسقة عبر الأجهزة مثل أجهزة سطح المكتب وأجهزة الكمبيوتر المحمولة والأجهزة اللوحية والهواتف الذكية."
+      "title": "Responsivt Design",
+      "description": "Problemfri og optimerede responsive oplevelser sikrer, at indhold, layout og brugeroplevelse forbliver konsekvent på tværs af enheder som desktops, laptops, tablets og smartphones."
     },
     "graphic": {
-      "title": "التصميم الجرافيكي",
-      "description": "الأمر لا يتعلق فقط بإنشاء تصاميم جذابة بصريًا؛ بل يتعلق ببناء هوية بصرية قوية تميزك عن المنافسة وتتناسب مع جمهورك المستهدف."
+      "title": "Grafisk Design",
+      "description": "Det handler ikke kun om at skabe visuelt tiltalende designs; det handler om at opbygge en stærk visuel identitet, der adskiller dig fra konkurrenterne og resonerer med din målgruppe."
     }
   }
 }

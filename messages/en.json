@@ -49,8 +49,9 @@
 
     "AboutMe": {
       "title": "Experiences from India's Tech Capital",
-      "txt1": "Residing in Bangalore, the IT Tech hub of India, feels like being in the midst of a beehive of activity. This high-stakes, fast-paced environment demands peak performance — all deliverables being due yesterday. However, the sheer enthusiasm and robust work ethic here is infectious, and I’ve channeled that collective energy to hone my skills and now bring a wealth of experience in web design and development to tackle complex, real-world problems.",
-      "txt2": "Connect with me on LinkedIn as I chart my course through the rough seas of web design and development."
+      "txt1": "Residing in Bangalore, the IT Tech hub of India, feels like being in the midst of a beehive of activity. This high-stakes, fast-paced environment demands peak performance — all deliverables being due yesterday.",
+      "txt2": "However, the sheer enthusiasm and robust work ethic of Bangalore is infectious, and I’ve channeled that collective energy to hone my skills and now bring a wealth of experience in web design and development to tackle complex, real-world problems.",
+      "txt3": "Connect with me on LinkedIn as I chart my course through the rough seas of web design and development."
     },
     "sweetspot": {
       "title": "The Sweetspot",
