@@ -11,11 +11,20 @@
 .linkedIn {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 8px;
   width: 100%;
   background-color: #ededed;
   border-radius: 4px;
+}
+
+.linkedInTxt {
+  font-size: 14px;
+  font-weight: 400;
+  width: 70ch;
+  display: block;
+  line-height: 1.4;
+  color: #5f5f5f;
 }
 
 .linkedinButton {

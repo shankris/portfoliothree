@@ -1,0 +1,70 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.title {
+  padding: 0.8rem;
+  font-size: 1rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 25px;
+  overflow: hidden;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.imageLarge {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.modalTitle {
+  font-size: 1.4rem;
+  margin: 1rem 0;
+  font-weight: 700;
+}
+
+.description {
+  font-size: 0.95rem;
+  padding: 0 1.5rem 1.5rem;
+  color: #555;
+}

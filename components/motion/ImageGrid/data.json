@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Figma",
+    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/LYpEKZa.default.png",
+    "description": "A collaborative design tool that helps teams create, prototype, and hand off designs effortlessly."
+  },
+  {
+    "id": 2,
+    "title": "Framer",
+    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/BazEPMJ.default.png",
+    "description": "Turn your ideas into high-fidelity prototypes with Framer, a tool made for designers and developers."
+  },
+  {
+    "id": 3,
+    "title": "Notion",
+    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/yLypPRr.default.png",
+    "description": "Organize your work and life with Notion. Write, plan, and collaborate in one unified workspace."
+  },
+  {
+    "id": 4,
+    "title": "Slack",
+    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/oNqLeNP.default.png",
+    "description": "Slack is where work happens. Collaborate with your team and streamline communication."
+  }
+]

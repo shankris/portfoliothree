@@ -26,6 +26,11 @@ This is my en.json file.
 Can you provide me a zip file containing the actual translations for these languages
 "ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "kn", "nl", "pl", "pt", "ru", "sv", "ta", "te", "th", "zh"
 
+
+This is my en.json file.
+Can you provide me the translations for these languages
+
+
 One change the first field needs to appear like this
 
 Language: Arabic
