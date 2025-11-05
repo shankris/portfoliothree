@@ -1,26 +1,7 @@
 [
-  {
-    "id": 1,
-    "title": "Figma",
-    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/LYpEKZa.default.png",
-    "description": "A collaborative design tool that helps teams create, prototype, and hand off designs effortlessly."
-  },
-  {
-    "id": 2,
-    "title": "Framer",
-    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/BazEPMJ.default.png",
-    "description": "Turn your ideas into high-fidelity prototypes with Framer, a tool made for designers and developers."
-  },
-  {
-    "id": 3,
-    "title": "Notion",
-    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/yLypPRr.default.png",
-    "description": "Organize your work and life with Notion. Write, plan, and collaborate in one unified workspace."
-  },
-  {
-    "id": 4,
-    "title": "Slack",
-    "image": "https://assets.codepen.io/3685267/internal/screenshots/pens/oNqLeNP.default.png",
-    "description": "Slack is where work happens. Collaborate with your team and streamline communication."
-  }
+  { "id": "1", "title": "Louvre", "thumbnail": "https://picsum.photos/id/1018/400/300" },
+  { "id": "2", "title": "Eiffel Tower", "thumbnail": "https://picsum.photos/id/1015/400/300" },
+  { "id": "3", "title": "Notre Dame", "thumbnail": "https://picsum.photos/id/1016/400/300" },
+  { "id": "4", "title": "Arc de Triomphe", "thumbnail": "https://picsum.photos/id/1020/400/300" },
+  { "id": "5", "title": "Sacre Coeur", "thumbnail": "https://picsum.photos/id/1024/400/300" }
 ]
