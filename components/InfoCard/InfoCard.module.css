@@ -1,0 +1,120 @@
+/* components/InfoCard/InfoCard.module.css */
+
+/* ---------------------------------------------------- */
+/* Main Container and Layout */
+/* ---------------------------------------------------- */
+.card {
+  position: relative;
+  height: 800px;
+  background-color: white;
+  border-radius: 6px;
+  padding: 32px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* ---------------------------------------------------- */
+/* Typography and Text */
+/* ---------------------------------------------------- */
+.title {
+  position: relative;
+  font-size: 30px;
+  font-weight: 500;
+  z-index: 50;
+}
+
+.description {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.detailContent {
+  font-size: 18px;
+  font-weight: 500;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* ---------------------------------------------------- */
+/* Detail Overlay */
+/* ---------------------------------------------------- */
+.detailContainer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px;
+  border-radius: 6px;
+}
+
+/* ---------------------------------------------------- */
+/* Toggle Button */
+/* ---------------------------------------------------- */
+.toggleButton {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  height: 40px;
+  width: 40px;
+  border-radius: 9999px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+  border: none;
+  padding: 0;
+  outline: none;
+}
+
+/* ---------------------------------------------------- */
+/* Unified Children Area (used by both image and text cards) */
+/* ---------------------------------------------------- */
+.childrenArea {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+}
+
+/* Shared mockup frame for image/text */
+.imageMockup {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  height: 500px;
+  background-color: #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  text-align: center;
+  overflow: hidden;
+  padding: 32px;
+}
+
+/* Placeholder text for mockup images */
+.imagePlaceholder {
+  font-size: 18px;
+  color: #9ca3af;
+}
+
+/* Large text inside the mockup (for text-type cards) */
+.textLarge {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin: 0;
+  color: #374151;
+}
