@@ -65,7 +65,7 @@ export default function BottomSheet({ isOpen, image, onClose, onNext, onPrev, on
           >
             <div className={styles.content}>
               <img
-                src={image.src}
+                src={image.url} // ✅ changed from image.src → image.url
                 alt={image.title}
                 className={styles.largeImage}
               />
