@@ -1,52 +1,78 @@
-/* Styles for the main Dock container */
-.macDockContainer {
+.dockContainer {
+  position: relative;
   display: flex;
-  padding: 0.75rem;
-  /* p-3 */
-  space-x: 0.75rem;
-  /* space-x-3 equivalent for gap */
-  background-color: rgba(255, 255, 255, 0.7);
-  /* bg-white/70 */
-  backdrop-filter: blur(12px);
-  /* backdrop-blur-md */
-  border-radius: 0.75rem;
-  /* rounded-xl */
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-  /* shadow-2xl */
-  border: 1px solid rgba(229, 231, 235, 0.5);
-  /* border border-gray-200/50 */
-
-  /* Custom styles for the magnification effect */
+  justify-content: center;
   align-items: flex-end;
-  /* aligns icons to the bottom */
-  padding-bottom: 0.75rem;
-  /* offset from the bottom edge */
+  gap: 0.75rem;
+  /* same as gap-3 */
+  height: 4rem;
+  /* h-16 */
+  padding: 0 0.5rem 0.75rem;
+  /* px-2 pb-3 */
+  margin: 0 auto;
 }
 
-/* Styles for the individual App Icon */
+.dockBackground {
+  position: absolute;
+  inset: 0;
+  background-color: #374151;
+  /* gray-700 */
+  border: 1px solid #4b5563;
+  /* gray-600 */
+  border-radius: 1rem;
+  /* rounded-2xl */
+  z-index: 0;
+  /* ensure it's behind everything */
+}
+
 .appIcon {
-  height: 2.5rem;
-  /* h-10 (40px) */
-  background-color: rgb(75 85 99);
-  /* bg-gray-600 */
-  border-radius: 0.5rem;
-  /* rounded-lg */
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
-  /* shadow-lg */
+  aspect-ratio: 1 / 1;
+  width: 2.5rem;
+  /* w-10 */
+  border-radius: 9999px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transform-origin: bottom;
+  z-index: 1;
+  /* ensure it stays above the background */
+  position: relative;
 }
 
-/* Container for positioning the dock on the page (from app/page.jsx background) */
-.pageContainer {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-  background-color: rgb(243 244 246);
-  /* bg-gray-100 */
-  padding: 2rem;
-  /* p-8 */
+.mobileContainer {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .dockContainer {
+    display: none;
+  }
+
+  .mobileContainer {
+    display: block;
+  }
+
+  .mobileDock {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    background-color: #374151;
+    border-radius: 1rem;
+    padding: 0 1rem 0.75rem;
+    overflow-x: scroll;
+  }
+
+  .mobileIcon {
+    flex-shrink: 0;
+    aspect-ratio: 1 / 1;
+    width: 2.5rem;
+    border-radius: 9999px;
+    background-color: #f3f4f6;
+  }
+
+  .mobileText {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #d1d5db;
+  }
 }

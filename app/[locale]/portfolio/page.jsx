@@ -13,7 +13,7 @@ import ImageGrid from "@/components/motion/ImageGrid2/ImageGrid";
 
 import { InfoCard } from "@/components/InfoCard/InfoCard";
 import allCardData from "@/components/InfoCard/AllCardData.json";
-import { MacDock } from "@/components/motion/MacDoc/MacDock";
+import MacDock from "@/components/motion/MacDoc/MacDock";
 
 export default function PortfolioPage() {
   const t = useTranslations("PortfolioPage");
