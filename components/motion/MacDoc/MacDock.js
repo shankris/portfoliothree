@@ -42,12 +42,12 @@ export default function MacDock() {
           className={styles.dockBackground}
           style={{ left: leftSpring, right: rightSpring }}
         />
-
         {data.map((app, i) => (
           <AppIcon
             key={i}
             mouseLeft={mouseLeft}
-            label={app}
+            label={app.name}
+            icon={app.icon}
           />
         ))}
       </motion.div>
@@ -70,7 +70,7 @@ export default function MacDock() {
   );
 }
 
-function AppIcon({ mouseLeft, label }) {
+function AppIcon({ mouseLeft, label, icon }) {
   const ref = useRef(null);
 
   const distance = useTransform(() => {
@@ -93,7 +93,7 @@ function AppIcon({ mouseLeft, label }) {
   const y = useMotionValue(0);
 
   return (
-    <motion.button
+    <motion.div
       ref={ref}
       style={{ x: xSpring, scale: scaleSpring, y }}
       onClick={() => {
@@ -107,7 +107,13 @@ function AppIcon({ mouseLeft, label }) {
         });
       }}
       className={styles.appIcon}
-      title={label} // simple tooltip via browser
-    />
+      title={label}
+    >
+      <img
+        src={icon}
+        alt={label}
+        className={styles.iconImage}
+      />
+    </motion.div>
   );
 }

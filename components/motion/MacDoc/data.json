@@ -1,1 +1,42 @@
-["Safari", "Mail", "Messages", "Photos", "Notes", "Calendar", "Reminders", "Music"]
+[
+  {
+    "name": "HTML",
+    "icon": "/img/TechStack/html.svg"
+  },
+  {
+    "name": "CSS",
+    "icon": "/img/TechStack/CSs.svg"
+  },
+  {
+    "name": "JavaScript",
+    "icon": "/img/TechStack/JavaScript.png"
+  },
+  {
+    "name": "NextJs",
+    "icon": "/img/TechStack/NextJs.png"
+  },
+  {
+    "name": "React",
+    "icon": "/img/TechStack/React.png"
+  },
+  {
+    "name": "Greensock",
+    "icon": "/img/TechStack/Greensock.png"
+  },
+  {
+    "name": "FramerMotion",
+    "icon": "/img/TechStack/FramerMotion.png"
+  },
+  {
+    "name": "Figma",
+    "icon": "/img/TechStack/Figma.png"
+  },
+  {
+    "name": "Adobe XD",
+    "icon": "/img/TechStack/adobexd.png"
+  },
+  {
+    "name": "Photoshop",
+    "icon": "/img/TechStack/Photoshop.png"
+  }
+]
