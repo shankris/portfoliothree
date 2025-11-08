@@ -67,7 +67,14 @@ export default async function Home() {
             <div className='sectionTxt'>{t("aesthetic.txt2")}</div>
             <div className='sectionTxt'>{t("aesthetic.txt3")}</div>
           </div>
-          <div className='right'>Image</div>
+          <div className='right'>
+            <Image
+              src='/img/TechStack/GSAP_Ani.gif'
+              alt='Safari'
+              width={450}
+              height={405}
+            />
+          </div>
         </div>
       </section>
 

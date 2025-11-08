@@ -5,7 +5,7 @@ import { useRef } from "react";
 import styles from "./MacDock.module.css";
 import data from "./data.json";
 
-const SCALE = 2.25; // max scale factor of an icon
+const SCALE = 1.5; // max scale factor of an icon
 const DISTANCE = 110; // pixels before mouse affects an icon
 const NUDGE = 40; // pixels icons are moved away from mouse
 const SPRING = {

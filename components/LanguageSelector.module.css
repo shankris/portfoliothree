@@ -21,7 +21,6 @@
   gap: 8px;
   font-size: 14px;
   color: var(--text-color);
-  /* padding: 5px 10px; */
 }
 
 /* Language dropdown */
@@ -37,10 +36,6 @@
   z-index: 10;
   overflow: hidden;
 }
-
-/* .languageDropdown:hover {
-  background-color: var(--dropDownbgHover);
-} */
 
 /* Individual language option */
 .languageOption {
@@ -63,8 +58,22 @@
   height: auto;
   object-fit: cover;
   border-radius: 2px;
+  transition: filter 0.3s ease;
+  /* 👈 Smooth grayscale transition */
+  filter: grayscale(100%) brightness(0);
+  /* 👈 Make it black & white by default */
 }
 
+/* 👇 Remove grayscale when hovering over the entire language item */
+.languageItem:hover .flag {
+  filter: none;
+}
+
+/* 👇 Optional – make text color stronger when hovered */
+.languageItem:hover {
+  background-color: var(--languageDropDownBgHover);
+  color: var(--text-color-hover, #000);
+}
 
 .flagBtn {
   width: 20px;
@@ -91,9 +100,5 @@
   padding: 4px 8px 2px;
   border-radius: 2px;
   font-size: 13px;
-  transition: background-color .6s ease-in;
-}
-
-.languageItem:hover {
-  background-color: var(--languageDropDownBgHover);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
