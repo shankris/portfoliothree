@@ -13,7 +13,6 @@ import ImageGrid from "@/components/motion/ImageGrid2/ImageGrid";
 
 import { InfoCard } from "@/components/InfoCard/InfoCard";
 import allCardData from "@/components/InfoCard/AllCardData.json";
-import MacDock from "@/components/motion/MacDoc/MacDock";
 
 export default function PortfolioPage() {
   const t = useTranslations("PortfolioPage");
@@ -25,7 +24,6 @@ export default function PortfolioPage() {
       className='main'
       style={{ padding: "64px", backgroundColor: "#f9fafb", minHeight: "100vh" }}
     >
-      <MacDock />
       <ImageGrid />
       ;Page Title/Content Section
       <h1 style={{ fontSize: "48px", fontWeight: "bold", marginBottom: "40px", textAlign: "center" }}>{t("title")}</h1>

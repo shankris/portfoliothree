@@ -106,14 +106,17 @@ function AppIcon({ mouseLeft, label, icon }) {
           duration: 0.7,
         });
       }}
-      className={styles.appIcon}
+      className={styles.appIconWrapper}
       title={label}
     >
-      <img
-        src={icon}
-        alt={label}
-        className={styles.iconImage}
-      />
+      <div className={styles.appIcon}>
+        <img
+          src={icon}
+          alt={label}
+          className={styles.iconImage}
+        />
+      </div>
+      <div className={styles.iconLabel}>{label}</div>
     </motion.div>
   );
 }

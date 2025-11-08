@@ -1,6 +1,8 @@
 import { getTranslations } from "next-intl/server";
 import styles from "./page.module.css";
 
+import MacDock from "@/components/motion/MacDoc/MacDock";
+
 import FeaturesColumn from "@/components/FeaturesColumn/FeaturesColumn";
 import Image from "next/image";
 
@@ -15,6 +17,7 @@ export default async function Home() {
         <div className='subHead'>
           <p>{t("content")}</p>
         </div>
+        <MacDock />
       </div>
 
       <section className='features'>
