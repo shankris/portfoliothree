@@ -11,8 +11,9 @@ import { useTranslations } from "next-intl";
 
 import ImageGrid from "@/components/motion/ImageGrid2/ImageGrid";
 
-import { InfoCard } from "../../../components/InfoCard/InfoCard";
-import allCardData from "../../../components/InfoCard/AllCardData.json";
+import { InfoCard } from "@/components/InfoCard/InfoCard";
+import allCardData from "@/components/InfoCard/AllCardData.json";
+import { MacDock } from "@/components/motion/MacDoc/MacDock";
 
 export default function PortfolioPage() {
   const t = useTranslations("PortfolioPage");
@@ -24,7 +25,9 @@ export default function PortfolioPage() {
       className='main'
       style={{ padding: "64px", backgroundColor: "#f9fafb", minHeight: "100vh" }}
     >
-      <ImageGrid />;{/* Page Title/Content Section */}
+      <MacDock />
+      <ImageGrid />
+      ;Page Title/Content Section
       <h1 style={{ fontSize: "48px", fontWeight: "bold", marginBottom: "40px", textAlign: "center" }}>{t("title")}</h1>
       <p style={{ fontSize: "18px", marginBottom: "32px", textAlign: "center" }}>{t("content")}</p>
       {/* 🔑 Card Grid Container: This element applies the two-column grid layout */}
