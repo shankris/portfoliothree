@@ -5,9 +5,9 @@ import { useRef } from "react";
 import styles from "./MacDock.module.css";
 import data from "./data.json";
 
-const SCALE = 1.5; // max scale factor of an icon
-const DISTANCE = 110; // pixels before mouse affects an icon
-const NUDGE = 40; // pixels icons are moved away from mouse
+const SCALE = 1.5;
+const DISTANCE = 110;
+const NUDGE = 40;
 const SPRING = {
   mass: 0.1,
   stiffness: 170,
@@ -24,6 +24,7 @@ export default function MacDock() {
 
   return (
     <>
+      {/* ---- Desktop Dock ---- */}
       <motion.div
         onMouseMove={(e) => {
           const { left, right } = e.currentTarget.getBoundingClientRect();
@@ -48,24 +49,28 @@ export default function MacDock() {
             mouseLeft={mouseLeft}
             label={app.name}
             icon={app.icon}
-            description={app.description}
+            description={app.name} // just show name, no translations
           />
         ))}
       </motion.div>
 
+      {/* ---- Mobile Grid ---- */}
       <div className={styles.mobileContainer}>
-        <div className={styles.mobileDock}>
-          {Array.from(Array(8).keys()).map((i) => (
+        <div className={styles.mobileGrid}>
+          {data.map((app, i) => (
             <div
               key={i}
-              className={styles.mobileIcon}
-            />
+              className={styles.mobileIconWrapper}
+            >
+              <img
+                src={app.icon}
+                alt={app.name}
+                className={styles.mobileIcon}
+              />
+              <div className={styles.mobileLabel}>{app.name}</div>
+            </div>
           ))}
         </div>
-        <p className={styles.mobileText}>
-          View at 640px with a mouse
-          <br /> to see the interaction.
-        </p>
       </div>
     </>
   );

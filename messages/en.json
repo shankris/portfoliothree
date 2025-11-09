@@ -4,6 +4,19 @@
     "title": "Bring Your Applications to Life!",
     "content": "Transform your applications into intuitive, engaging experiences with Modular, Responsive, and Accessible Components",
 
+    "techStack": {
+      "html": "The foundation of web pages and their structure.",
+      "css": "Used for styling and layout of web pages.",
+      "javascript": "Adds interactivity and dynamic behavior to websites.",
+      "nextjs": "A React framework for building fast, scalable web applications.",
+      "react": "A JavaScript library for building component-based user interfaces.",
+      "gsap": "Powerful library for creating smooth, high-performance animations.",
+      "motion": "Declarative animations and gestures for React, by Framer.",
+      "figma": "Collaborative interface design and prototyping tool.",
+      "adobexd": "UX/UI design and prototyping tool from Adobe.",
+      "photoshop": "Industry-standard tool for image editing and digital design."
+    },
+
     "interfaces": {
       "title": "Where Great Interfaces Are Born",
       "txt1": "Discover the smart way to design and build applications"
@@ -39,7 +52,7 @@
     "wingman": {
       "title": "ChatGPT - The Wingman",
       "txt1": "As a web developer and designer, I’ve embraced Artificial Intelligence as a core part of my creative process — accelerating development and elevating design quality.",
-      "txt2": "AI has evolved from a futuristic concept into an indispensable digital collaborator. It efficiently manages repetitive, time-consuming tasks, allowing me to focus on what truly matters: crafting intuitive experiences, solving complex problems, and designing with purpose.",
+      "txt2": "AI has evolved from a fantasy concept of 'Skynet' (in the Terminator 2 movie), into an indispensable digital collaborator. It efficiently manages repetitive, time-consuming tasks, allowing me to focus on what truly matters: crafting intuitive experiences, solving complex problems, and designing with purpose.",
       "txt3": "A great example of this synergy — this very website is available in multiple languages. With a few guided prompts to ChatGPT, the entire website comes alive in 23 languages, ready for a global audience — a testament to how far creativity and code can go when paired with AI."
     }
   },

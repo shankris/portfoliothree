@@ -1,3 +1,4 @@
+/* ---------------- Desktop Dock ---------------- */
 .dockContainer {
   position: relative;
   display: flex;
@@ -22,65 +23,52 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
-  /* gap: 0.3rem; */
   transform-origin: bottom;
   position: relative;
   z-index: 1;
   cursor: pointer;
-
-  padding: 0 20px;
-  margin: 0 -10px
+  padding: 0 30px;
+  margin: 0 -10px;
 }
 
-
-/* Container around the image */
 .appIcon {
   aspect-ratio: 1 / 1;
   width: 60px;
   transform-origin: bottom;
   position: relative;
-  margin: 0 0px;
   transition: filter 0.3s ease;
 }
 
-/* Image: grayscale by default */
 .iconImage {
   width: 100%;
   height: 100%;
-  /* object-fit: cover; */
   filter: grayscale(100%) brightness(0.9);
   transition: filter 0.3s ease;
 }
 
-/* When hovering over the entire wrapper (including label),
-   remove grayscale to show color */
 .appIconWrapper:hover .iconImage {
   filter: none;
 }
 
-/* Label text */
 .iconLabel {
   font-size: 0.7rem;
   color: #363636;
   text-align: center;
-  margin: 10px 0 0 0;
+  margin-top: 10px;
   line-height: 1;
   opacity: 0.85;
   font-weight: 500;
   transition: opacity 0.2s ease, color 0.3s ease;
 }
 
-/* Label gets slightly bolder / darker when hovered */
 .appIconWrapper:hover .iconLabel {
   opacity: 1;
   color: #3638a7;
 }
 
-/* --- Description: absolutely positioned below icon --- */
 .iconDescription {
   position: absolute;
   bottom: -45px;
-  /* Adjust this spacing to control how far below the icon it appears */
   width: 120px;
   text-align: center;
   font-size: 0.65rem;
@@ -92,48 +80,56 @@
   pointer-events: none;
 }
 
-/* Fade in description when hovering anywhere on the icon wrapper */
 .appIconWrapper:hover .iconDescription {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* --- Mobile --- */
+/* ---------------- Mobile Grid ---------------- */
 .mobileContainer {
   display: none;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .dockContainer {
     display: none;
+    /* hide desktop dock */
   }
 
   .mobileContainer {
     display: block;
+    max-width: 600px;
+    margin: 3rem auto;
+    padding: 0 1rem;
   }
 
-  .mobileDock {
-    display: flex;
-    align-items: flex-end;
-    gap: 1rem;
-    background-color: #374151;
-    border-radius: 1rem;
-    padding: 0 1rem 0.75rem;
-    overflow-x: scroll;
+  .mobileGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 1.2rem;
+    justify-items: center;
+  }
+
+  .mobileIconWrapper {
+    text-align: center;
   }
 
   .mobileIcon {
-    flex-shrink: 0;
-    aspect-ratio: 1 / 1;
-    width: 2.5rem;
-    border-radius: 9999px;
-    background-color: #f3f4f6;
+    width: 60px;
+    height: 60px;
+    /* border-radius: 16px; */
+    object-fit: cover;
+    /* filter: grayscale(90%); */
+    transition: filter 0.3s ease;
   }
 
-  .mobileText {
-    margin-top: 1rem;
-    text-align: center;
-    font-size: 0.75rem;
-    color: #d1d5db;
+  .mobileIconWrapper:hover .mobileIcon {
+    filter: none;
+  }
+
+  .mobileLabel {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #333;
   }
 }

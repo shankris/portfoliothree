@@ -41,6 +41,8 @@
   }
 
   .col2a {
-    min-width: 600px;
+    width: 700px;
+    max-width: 100%;
+    background-position: center;
   }
 }
