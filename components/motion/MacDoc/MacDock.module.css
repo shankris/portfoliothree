@@ -72,6 +72,28 @@
   color: #3638a7;
 }
 
+/* --- Description: absolutely positioned below icon --- */
+.iconDescription {
+  position: absolute;
+  bottom: -45px;
+  /* Adjust this spacing to control how far below the icon it appears */
+  width: 120px;
+  text-align: center;
+  font-size: 0.65rem;
+  color: #555;
+  line-height: 1.1;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+/* Fade in description when hovering anywhere on the icon wrapper */
+.appIconWrapper:hover .iconDescription {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* --- Mobile --- */
 .mobileContainer {
   display: none;

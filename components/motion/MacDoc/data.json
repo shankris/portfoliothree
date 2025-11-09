@@ -1,42 +1,52 @@
 [
   {
     "name": "HTML",
-    "icon": "/img/TechStack/html.svg"
+    "icon": "/img/TechStack/html.svg",
+    "description": "The foundation of web pages and structure."
   },
   {
     "name": "CSS",
-    "icon": "/img/TechStack/CSs.svg"
+    "icon": "/img/TechStack/CSS.svg",
+    "description": "Used for styling and layout of web pages."
   },
   {
     "name": "JavaScript",
-    "icon": "/img/TechStack/JavaScript.png"
+    "icon": "/img/TechStack/JavaScript.png",
+    "description": "Adds interactivity and logic to websites."
   },
   {
     "name": "NextJs",
-    "icon": "/img/TechStack/NextJs.png"
+    "icon": "/img/TechStack/NextJs.png",
+    "description": "A React framework for fast, scalable web apps."
   },
   {
     "name": "React",
-    "icon": "/img/TechStack/React.png"
+    "icon": "/img/TechStack/React.png",
+    "description": "A JavaScript library for building UIs."
   },
   {
-    "name": "Greensock",
-    "icon": "/img/TechStack/Greensock.png"
+    "name": "GSAP",
+    "icon": "/img/TechStack/Greensock.png",
+    "description": "Powerful library for high-performance animations."
   },
   {
     "name": "Motion",
-    "icon": "/img/TechStack/FramerMotion.png"
+    "icon": "/img/TechStack/FramerMotion.png",
+    "description": "Declarative animations and gestures for React."
   },
   {
     "name": "Figma",
-    "icon": "/img/TechStack/Figma.png"
+    "icon": "/img/TechStack/Figma.png",
+    "description": "Collaborative interface design and prototyping tool."
   },
   {
     "name": "Adobe XD",
-    "icon": "/img/TechStack/adobexd.png"
+    "icon": "/img/TechStack/adobexd.png",
+    "description": "UX/UI design and prototyping tool by Adobe."
   },
   {
     "name": "Photoshop",
-    "icon": "/img/TechStack/Photoshop.png"
+    "icon": "/img/TechStack/Photoshop.png",
+    "description": "Industry-standard tool for image editing and design."
   }
 ]

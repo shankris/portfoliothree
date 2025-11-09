@@ -48,6 +48,7 @@ export default function MacDock() {
             mouseLeft={mouseLeft}
             label={app.name}
             icon={app.icon}
+            description={app.description}
           />
         ))}
       </motion.div>
@@ -70,7 +71,7 @@ export default function MacDock() {
   );
 }
 
-function AppIcon({ mouseLeft, label, icon }) {
+function AppIcon({ mouseLeft, label, icon, description }) {
   const ref = useRef(null);
 
   const distance = useTransform(() => {
@@ -117,6 +118,7 @@ function AppIcon({ mouseLeft, label, icon }) {
         />
       </div>
       <div className={styles.iconLabel}>{label}</div>
+      <div className={styles.iconDescription}>{description}</div>
     </motion.div>
   );
 }
