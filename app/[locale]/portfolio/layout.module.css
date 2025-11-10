@@ -1,0 +1,26 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--page-bg, #f9fafb);
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+  padding-top: 50px;
+  /* for your fixed header */
+  overflow-y: auto;
+  transition: margin-left 0.3s ease;
+}
+
+.menuButton {
+  position: fixed;
+  z-index: 60;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.25rem;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}

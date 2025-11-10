@@ -17,6 +17,15 @@ export default async function Home() {
         <div className='subHead'>
           <p>{t("content")}</p>
         </div>
+
+        <Image
+          src={"/img/Hero.png"}
+          alt='A description of the image'
+          width={1000}
+          height={750}
+          priority={true} // Use priority for images above the fold
+        />
+
         <MacDock />
       </div>
 

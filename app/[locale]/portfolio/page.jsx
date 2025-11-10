@@ -13,6 +13,8 @@ import ImageGrid from "@/components/motion/ImageGrid2/ImageGrid";
 
 import { InfoCard } from "@/components/InfoCard/InfoCard";
 import allCardData from "@/components/InfoCard/AllCardData.json";
+import DarkGridHero from "@/components/motion/DarkGridHero/DarkGridHero";
+import AnimatedGridBackground from "@/components/motion/DarkGridHero/AnimatedGridBackground";
 
 export default function PortfolioPage() {
   const t = useTranslations("PortfolioPage");
@@ -25,7 +27,16 @@ export default function PortfolioPage() {
       style={{ padding: "64px", backgroundColor: "#f9fafb", minHeight: "100vh" }}
     >
       <ImageGrid />
-      ;Page Title/Content Section
+      {/* <DarkGridHero /> */}
+
+      <section style={{ height: "100vh", position: "relative" }}>
+        <AnimatedGridBackground>
+          <div style={{ textAlign: "center", color: "white", paddingTop: "20vh" }}>
+            <h1 className='text-5xl font-bold'>Welcome to the Future</h1>
+          </div>
+        </AnimatedGridBackground>
+      </section>
+
       <h1 style={{ fontSize: "48px", fontWeight: "bold", marginBottom: "40px", textAlign: "center" }}>{t("title")}</h1>
       <p style={{ fontSize: "18px", marginBottom: "32px", textAlign: "center" }}>{t("content")}</p>
       {/* 🔑 Card Grid Container: This element applies the two-column grid layout */}

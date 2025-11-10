@@ -2,6 +2,7 @@
 
 import { animate, motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { useRef } from "react";
+import { useTranslations } from "next-intl"; // ✅ Import translations
 import styles from "./MacDock.module.css";
 import data from "./data.json";
 
@@ -15,6 +16,7 @@ const SPRING = {
 };
 
 export default function MacDock() {
+  const t = useTranslations("HomePage.techStack"); // ✅ Use translation namespace
   const mouseLeft = useMotionValue(-Infinity);
   const mouseRight = useMotionValue(-Infinity);
   const left = useTransform(mouseLeft, [0, 40], [0, -40]);
@@ -43,13 +45,15 @@ export default function MacDock() {
           className={styles.dockBackground}
           style={{ left: leftSpring, right: rightSpring }}
         />
+
         {data.map((app, i) => (
           <AppIcon
             key={i}
             mouseLeft={mouseLeft}
             label={app.name}
             icon={app.icon}
-            description={app.name} // just show name, no translations
+            // ✅ Use translated text for description if it exists, else fallback
+            description={t(app.description)}
           />
         ))}
       </motion.div>

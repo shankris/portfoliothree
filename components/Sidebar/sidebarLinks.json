@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "label": "Overview",
+    "href": "/portfolio/overview",
+    "icon": "Home"
+  },
+  {
+    "id": 2,
+    "label": "Slide-in",
+    "icon": "FolderKanban",
+    "children": [
+      { "id": "2-1", "label": "Slide-In Mini ver.", "href": "/portfolio/projects/web" },
+      { "id": "2-2", "label": "Slide-in Large ver.", "href": "/portfolio/projects/mobile" },
+      { "id": "2-3", "label": "Designs", "href": "/portfolio/projects/designs" }
+    ]
+  },
+  {
+    "id": 3,
+    "label": "Experience",
+    "icon": "Briefcase",
+    "children": [
+      { "id": "3-1", "label": "Companies", "href": "/portfolio/experience/companies" },
+      { "id": "3-2", "label": "Freelance", "href": "/portfolio/experience/freelance" }
+    ]
+  },
+  {
+    "id": 4,
+    "label": "Contact",
+    "href": "/portfolio/contact",
+    "icon": "Mail"
+  }
+]
