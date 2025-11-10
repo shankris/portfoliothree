@@ -18,20 +18,38 @@ export default function PortfolioLayout({ children }) {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
+  // sidebar animation duration — keep it in sync
+  const sidebarTransition = { type: "spring", stiffness: 80, damping: 20, duration: 0.4 };
+
   return (
     <div className={styles.layout}>
-      <Sidebar isOpen={isOpen} />
+      {/* Sidebar */}
+      <motion.div
+        initial={{ x: "-100%" }}
+        animate={{ x: isOpen ? 0 : "-100%" }}
+        transition={sidebarTransition}
+        className={styles.sidebarWrapper}
+      >
+        <Sidebar isOpen={isOpen} />
+      </motion.div>
 
-      {/* Animated Menu Button */}
+      {/* Animated menu button */}
       <motion.button
         className={styles.menuButton}
         onClick={toggleSidebar}
         aria-label='Toggle sidebar'
         animate={{
-          left: isOpen ? 146 : 15, // 👈 position change
+          left: isOpen ? 146 : 15,
           top: 60,
         }}
-        transition={{ type: "spring", stiffness: 120, damping: 15 }}
+        transition={{
+          type: "spring",
+          stiffness: 120,
+          damping: 15,
+          duration: 0.6, // 🕐 slow down the overall motion
+          // ✅ add opposite delays for open vs close
+          delay: isOpen ? 1.2 : 1.0,
+        }}
       >
         ☰
       </motion.button>
