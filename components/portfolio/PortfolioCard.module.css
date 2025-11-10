@@ -1,0 +1,35 @@
+.card {
+  background: var(--card-bg, #f9f9f9);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow, 0 2px 6px rgba(0, 0, 0, 0.05));
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg, 0 6px 16px rgba(0, 0, 0, 0.15));
+}
+
+.preview {
+  width: 100%;
+  height: 200px;
+  border: none;
+  background: var(--preview-bg, #f2f2f2);
+}
+
+.meta {
+  padding: 1rem;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: var(--text, #111111);
+}
+
+.description {
+  color: var(--gray-600, #555555);
+  font-size: 0.9rem;
+}

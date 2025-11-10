@@ -1,0 +1,20 @@
+.filterButton {
+  border: none;
+  background: var(--gray-100, #e6e6e6);
+  color: var(--gray-800, #333333);
+  padding: 0.6rem 1.2rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.filterButton:hover {
+  background: var(--accent-color, #0070f3);
+  color: #fff;
+}
+
+.active {
+  background: var(--accent-color, #0070f3);
+  color: #fff;
+}

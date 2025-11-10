@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Motion / Animation",
+    "slug": "motion",
+    "components": [
+      {
+        "title": "Slide In",
+        "path": "/components/ui/motion/SlideIn",
+        "description": "Smooth slide-in animation."
+      },
+      {
+        "title": "Mac Dock",
+        "path": "/components/ui/motion/MacDock",
+        "description": "Mac-style hover scaling dock."
+      }
+    ]
+  },
+  {
+    "category": "Buttons",
+    "slug": "buttons",
+    "components": [
+      {
+        "title": "Gradient Button",
+        "path": "/components/ui/buttons/GradientButton"
+      },
+      {
+        "title": "Icon Button",
+        "path": "/components/ui/buttons/IconButton"
+      }
+    ]
+  },
+  {
+    "category": "Cards",
+    "slug": "cards",
+    "components": [
+      {
+        "title": "Glass Card",
+        "path": "/components/ui/cards/GlassCard"
+      },
+      {
+        "title": "Tilt Card",
+        "path": "/components/ui/cards/TiltCard"
+      }
+    ]
+  }
+]
