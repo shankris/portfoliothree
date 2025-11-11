@@ -19,45 +19,47 @@ export default function SlideInPage() {
   };
 
   return (
-    <main className={styles.main}>
-      <h1>Team Directory</h1>
-      <p>Click on a name to view details:</p>
+    <div className='main'>
+      <div className='container'>
+        <h1>Sliding Panels</h1>
+        <p>Click on a user card to view details</p>
 
-      <div className={styles.flexGrid}>
-        {drawerData.map((item) => (
-          <Link
-            key={item.id}
-            href='#'
-            className={styles.link}
-            onClick={(e) => {
-              e.preventDefault();
-              handleOpen(item);
-            }}
-          >
-            <img
-              src={item.image}
-              alt={`${item.firstName} ${item.lastName}`}
-              className={styles.avatar}
-            />
-            <div className={styles.textContent}>
-              <div className={styles.name}>
-                {item.firstName} <span className={styles.lastName}>{item.lastName}</span>
+        <div className={styles.flexGrid}>
+          {drawerData.map((item) => (
+            <Link
+              key={item.id}
+              href='#'
+              className={styles.link}
+              onClick={(e) => {
+                e.preventDefault();
+                handleOpen(item);
+              }}
+            >
+              <img
+                src={item.image}
+                alt={`${item.firstName} ${item.lastName}`}
+                className={styles.avatar}
+              />
+              <div className={styles.textContent}>
+                <div className={styles.name}>
+                  {item.firstName} <span className={styles.lastName}>{item.lastName}</span>
+                </div>
+                <div className={styles.subtitle}>{item.subtitle}</div>
               </div>
-              <div className={styles.subtitle}>{item.subtitle}</div>
-            </div>
-          </Link>
-        ))}
-      </div>
+            </Link>
+          ))}
+        </div>
 
-      <AnimatePresence>
-        {isOpen && selectedItem && (
-          <Drawer
-            isOpen={isOpen}
-            data={selectedItem}
-            onClose={() => setIsOpen(false)}
-          />
-        )}
-      </AnimatePresence>
-    </main>
+        <AnimatePresence>
+          {isOpen && selectedItem && (
+            <Drawer
+              isOpen={isOpen}
+              data={selectedItem}
+              onClose={() => setIsOpen(false)}
+            />
+          )}
+        </AnimatePresence>
+      </div>
+    </div>
   );
 }
