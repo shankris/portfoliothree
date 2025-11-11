@@ -1,0 +1,79 @@
+.flexGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: start;
+  margin-top: 2rem;
+}
+
+.subText {
+  color: var(--gray-600, #666);
+  margin-bottom: 1.5rem;
+}
+
+.list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Each link is a flex card */
+.link {
+  display: flex;
+  align-items: center;
+  /* ✅ centers content vertically */
+  gap: 1rem;
+  padding: 4px;
+  border-radius: 3px;
+  background-color: rgba(245, 245, 245, .3);
+
+  color: #111;
+  font-weight: 500;
+  text-decoration: none;
+  border: 1px solid #e5e7eb;
+  transition: all 0.25s ease;
+  width: 210px
+}
+
+
+/* Avatar */
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Text block */
+.textContent {
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* justify-content: center; */
+  /* ✅ vertically center text */
+  line-height: 1.1;
+}
+
+/* Name and subtitle */
+.name {
+  font-size: 16px;
+  font-weight: 500;
+  color: inherit;
+  padding: 0;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--gray-600, #808080);
+}
+
+.lastName {
+  text-transform: uppercase;
+  color: #5e5e5e;
+  font-weight: 300;
+}

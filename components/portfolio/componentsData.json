@@ -4,13 +4,14 @@
     "slug": "motion",
     "components": [
       {
-        "title": "Slide In",
-        "path": "/components/ui/motion/SlideIn",
-        "description": "Smooth slide-in animation."
+        "title": "Slide In Drawer",
+        "image": "/images/slidein-drawer.png",
+        "path": "/components/motion/SlideIn/Drawer",
+        "description": "Slide-in drawer component using Framer Motion."
       },
       {
         "title": "Mac Dock",
-        "path": "/components/ui/motion/MacDock",
+        "image": "/images/macdock.png",
         "description": "Mac-style hover scaling dock."
       }
     ]
@@ -21,25 +22,13 @@
     "components": [
       {
         "title": "Gradient Button",
-        "path": "/components/ui/buttons/GradientButton"
+        "image": "/images/gradient-button.png",
+        "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Icon Button",
-        "path": "/components/ui/buttons/IconButton"
-      }
-    ]
-  },
-  {
-    "category": "Cards",
-    "slug": "cards",
-    "components": [
-      {
-        "title": "Glass Card",
-        "path": "/components/ui/cards/GlassCard"
-      },
-      {
-        "title": "Tilt Card",
-        "path": "/components/ui/cards/TiltCard"
+        "image": "/images/icon-button.png",
+        "description": "Mac-style hover scaling dock."
       }
     ]
   }

@@ -10,7 +10,7 @@
     "label": "Slide-in",
     "icon": "FolderKanban",
     "children": [
-      { "id": "2-1", "label": "Slide-In Mini ver.", "href": "/portfolio/projects/web" },
+      { "id": "2-1", "label": "Slide-In Mini ver.", "href": "/components/motion/SlideIn" },
       { "id": "2-2", "label": "Slide-in Large ver.", "href": "/portfolio/projects/mobile" },
       { "id": "2-3", "label": "Designs", "href": "/portfolio/projects/designs" }
     ]

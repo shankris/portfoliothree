@@ -1,3 +1,45 @@
+.wrapper {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.filterButton {
+  border: none;
+  background: var(--gray-100);
+  color: var(--gray-800);
+  padding: 0.6rem;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 400;
+  transition: all 0.25s ease;
+}
+
+.filterButton:hover {
+  background: var(--accent-color);
+  color: #fff;
+}
+
+.active {
+  background: var(--accent-color);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+
 .filterButton {
   border: none;
   background: var(--gray-100, #e6e6e6);
