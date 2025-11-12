@@ -4,9 +4,37 @@ import { motion } from "framer-motion";
 import { X, Linkedin, Github, Dribbble, MapPin, Briefcase } from "lucide-react";
 import styles from "./Drawer.module.css";
 
-export default function Drawer({ isOpen, data, onClose }) {
+export default function Drawer({ isOpen, data, onClose, onNavigate }) {
   useEffect(() => {
-    const handleKeyDown = (e) => e.key === "Escape" && onClose?.();
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") {
+        onClose?.();
+      }
+
+      // 🔽 Navigation keys (only when drawer is open)
+      if (!isOpen || !onNavigate) return;
+
+      switch (e.key) {
+        case "ArrowLeft":
+          e.preventDefault();
+          onNavigate("prev"); // go to previous record
+          break;
+        case "ArrowRight":
+          e.preventDefault();
+          onNavigate("next"); // go to next record
+          break;
+        case "ArrowUp":
+          e.preventDefault();
+          onNavigate("first"); // go to first record
+          break;
+        case "ArrowDown":
+          e.preventDefault();
+          onNavigate("last"); // go to last record
+          break;
+        default:
+          break;
+      }
+    };
 
     if (isOpen) {
       document.body.classList.add("drawerOpen");
@@ -17,7 +45,7 @@ export default function Drawer({ isOpen, data, onClose }) {
       document.body.classList.remove("drawerOpen");
       document.removeEventListener("keydown", handleKeyDown);
     };
-  }, [isOpen, onClose]);
+  }, [isOpen, onClose, onNavigate]);
 
   if (!isOpen || !data) return null;
 
@@ -50,7 +78,6 @@ export default function Drawer({ isOpen, data, onClose }) {
         </button>
 
         <div className={styles.content}>
-          {/* 🖼 Image */}
           {data.image && (
             <div className={styles.imageWrapper}>
               <img
@@ -61,13 +88,11 @@ export default function Drawer({ isOpen, data, onClose }) {
             </div>
           )}
 
-          {/* 🧑 Info */}
           <h2 className={styles.userName}>
             {data.firstName} <span className={styles.lastName}>{data.lastName}</span>
           </h2>
           <div className={styles.designation}>{data.subtitle}</div>
 
-          {/* 📍 Location & Experience */}
           <div className={styles.metaGroup}>
             {data.location && (
               <div className={styles.metaItem}>
@@ -87,10 +112,8 @@ export default function Drawer({ isOpen, data, onClose }) {
             )}
           </div>
 
-          {/* 📝 Description */}
           {data.content && <p className={styles.description}>{data.content}</p>}
 
-          {/* 🏷 Skills */}
           {data.skills && data.skills.length > 0 && (
             <ul className={styles.skillsList}>
               {data.skills.map((skill, i) => (
@@ -99,7 +122,6 @@ export default function Drawer({ isOpen, data, onClose }) {
             </ul>
           )}
 
-          {/* 🌐 Social Links */}
           {data.social && (
             <div className={styles.socialLinks}>
               {data.social.linkedin && (

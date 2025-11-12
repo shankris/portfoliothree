@@ -18,12 +18,37 @@ export default function SlideInPage() {
     setIsOpen(true);
   };
 
+  const handleNavigate = (direction) => {
+    if (!selectedItem) return;
+    const currentIndex = drawerData.findIndex((d) => d.id === selectedItem.id);
+
+    let newIndex = currentIndex;
+
+    switch (direction) {
+      case "prev":
+        newIndex = Math.max(0, currentIndex - 1);
+        break;
+      case "next":
+        newIndex = Math.min(drawerData.length - 1, currentIndex + 1);
+        break;
+      case "first":
+        newIndex = 0;
+        break;
+      case "last":
+        newIndex = drawerData.length - 1;
+        break;
+    }
+
+    setSelectedItem(drawerData[newIndex]);
+  };
+
   return (
     <div className='main'>
       <div className='container'>
         <h1>Sliding Panels</h1>
-        <p>Click on a user card to view details</p>
 
+        <p>When the drawer is open, use cursor keys ← ↑ → ↓ - to see next, previous, first and last records</p>
+        <p>Press 'escape' to close drawer</p>
         <div className={styles.flexGrid}>
           {drawerData.map((item) => (
             <Link
@@ -48,6 +73,8 @@ export default function SlideInPage() {
               </div>
             </Link>
           ))}
+
+          <p>Click on a user card to view details</p>
         </div>
 
         <AnimatePresence>
@@ -56,6 +83,7 @@ export default function SlideInPage() {
               isOpen={isOpen}
               data={selectedItem}
               onClose={() => setIsOpen(false)}
+              onNavigate={handleNavigate}
             />
           )}
         </AnimatePresence>
