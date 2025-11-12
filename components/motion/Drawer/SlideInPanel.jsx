@@ -1,57 +1,68 @@
-"use client";
-import { useEffect } from "react";
-import { motion } from "framer-motion";
-import { X } from "lucide-react";
+import { useEffect, useRef } from "react";
 import styles from "./SlideInPanel.module.css";
 
 export default function SlideInPanel({ isOpen, onClose, data }) {
+  const panelRef = useRef(null);
+
+  // Close on Escape key
   useEffect(() => {
-    const handleKeyDown = (e) => e.key === "Escape" && onClose?.();
-
-    if (isOpen) {
-      document.body.classList.add("panelOpen");
-      document.addEventListener("keydown", handleKeyDown);
-    }
-
-    return () => {
-      document.body.classList.remove("panelOpen");
-      document.removeEventListener("keydown", handleKeyDown);
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") onClose();
     };
+
+    if (isOpen) document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
   }, [isOpen, onClose]);
 
-  if (!isOpen || !data) return null;
+  // Close on outside click
+  useEffect(() => {
+    const handleClickOutside = (e) => {
+      if (panelRef.current && !panelRef.current.contains(e.target)) {
+        onClose();
+      }
+    };
 
-  const handleOverlayClick = (e) => e.target === e.currentTarget && onClose?.();
+    if (isOpen) document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, [isOpen, onClose]);
 
   return (
-    <motion.div
-      className={styles.overlay}
-      onClick={handleOverlayClick}
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      transition={{ duration: 0.3 }}
-    >
-      <motion.div
-        className={styles.panel}
-        initial={{ x: "100%" }}
-        animate={{ x: 0 }}
-        exit={{ x: "100%" }}
-        transition={{ type: "spring", stiffness: 300, damping: 30 }}
-      >
-        <button
-          className={styles.closeButton}
-          onClick={onClose}
-        >
-          <X size={22} />
-        </button>
-
-        <div className={styles.content}>
-          <h2>{data.title}</h2>
-          <h4>{data.subtitle}</h4>
-          <p>{data.content}</p>
+    <div className={`${styles.cdPanel} ${styles.cdPanelFromRight} ${isOpen ? styles.cdPanelIsVisible : ""}`}>
+      <div ref={panelRef}>
+        <div className={styles.cdPanelHeader}>
+          <h1>
+            {data?.firstName || "Title Goes Here"} {data?.lastName || "Title Goes Here"}
+          </h1>
+          <a
+            href='#'
+            className={styles.cdPanelClose}
+            onClick={(e) => {
+              e.preventDefault();
+              onClose();
+            }}
+          >
+            Close
+          </a>
         </div>
-      </motion.div>
-    </motion.div>
+
+        <div className={styles.cdPanelContainer}>
+          <div className={styles.cdPanelContent}>
+            {data ? (
+              <>
+                <p>
+                  <strong>{data.subtitle}</strong>
+                  {data.experience}
+                  {data.location}
+                  {data.experience}
+                </p>
+                <p>{data.content}</p>
+              </>
+            ) : (
+              <p>No content available.</p>
+            )}
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }

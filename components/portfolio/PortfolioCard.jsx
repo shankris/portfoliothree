@@ -1,7 +1,10 @@
+import Link from "next/link";
 import styles from "./PortfolioCard.module.css";
 
 export default function PortfolioCard({ comp }) {
-  return (
+  const hasLink = !!comp.path; // Only wrap if link is provided
+
+  const cardContent = (
     <article className={styles.card}>
       {comp.image ? (
         <img
@@ -19,5 +22,17 @@ export default function PortfolioCard({ comp }) {
         {comp.description && <p className={styles.description}>{comp.description}</p>}
       </div>
     </article>
+  );
+
+  // Wrap the card with Link only if path is provided
+  return hasLink ? (
+    <Link
+      href={comp.path}
+      className={styles.linkWrapper}
+    >
+      {cardContent}
+    </Link>
+  ) : (
+    cardContent
   );
 }

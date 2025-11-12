@@ -4,10 +4,10 @@
     "slug": "motion",
     "components": [
       {
-        "title": "Slide In Drawer",
+        "title": "Sliding Panels",
         "image": "/images/slidein-drawer.png",
-        "path": "/components/motion/SlideIn/Drawer",
-        "description": "Slide-in drawer component using Framer Motion."
+        "path": "/components/motion/SlideIn",
+        "description": "Two Drawer options as well as a bottom sheet"
       },
       {
         "title": "Mac Dock",

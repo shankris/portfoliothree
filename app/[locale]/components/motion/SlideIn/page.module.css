@@ -1,9 +1,14 @@
+h2.section {
+  font-size: 20px;
+  margin: 40px 0 10px 0;
+}
+
 .flexGrid {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
   justify-content: start;
-  margin-top: 2rem;
+  /* margin-top: 2rem; */
   width: 1000px;
   max-width: 96%;
 }
@@ -30,7 +35,7 @@
   gap: 10px;
   padding: 4px;
   border-radius: 3px;
-  background-color: rgba(245, 245, 245, .3);
+  background-color: #f6f6f6;
 
   color: #111;
   font-weight: 500;

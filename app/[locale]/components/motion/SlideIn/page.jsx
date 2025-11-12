@@ -3,19 +3,25 @@
 import { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import Drawer from "@components/motion/Drawer/Drawer";
+import SlideInPanel from "@components/motion/Drawer/SlideInPanel";
 import Link from "next/link";
 
 import drawerData from "@components/motion/Drawer/drawerData.json";
-
 import styles from "./page.module.css";
 
 export default function SlideInPage() {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false); // for Drawer
+  const [panelOpen, setPanelOpen] = useState(false); // for SlideInPanel
   const [selectedItem, setSelectedItem] = useState(null);
 
-  const handleOpen = (item) => {
+  const handleOpenDrawer = (item) => {
     setSelectedItem(item);
     setIsOpen(true);
+  };
+
+  const handleOpenPanel = (item) => {
+    setSelectedItem(item);
+    setPanelOpen(true);
   };
 
   const handleNavigate = (direction) => {
@@ -46,9 +52,11 @@ export default function SlideInPage() {
     <div className='main'>
       <div className='container'>
         <h1>Sliding Panels</h1>
+        <p>When the drawer or panel is open, use cursor keys ← ↑ → ↓ to navigate between records.</p>
+        <p>Press the 'Escape' key to close the drawer or panel.</p>
 
-        <p>When the drawer is open, use cursor keys ← ↑ → ↓ - to see next, previous, first and last records</p>
-        <p>Press 'escape' to close drawer</p>
+        {/* -------- Drawer Section -------- */}
+        <h2 className={styles.section}>Drawer One</h2>
         <div className={styles.flexGrid}>
           {drawerData.map((item) => (
             <Link
@@ -57,7 +65,48 @@ export default function SlideInPage() {
               className={styles.link}
               onClick={(e) => {
                 e.preventDefault();
-                handleOpen(item);
+                handleOpenDrawer(item);
+              }}
+            >
+              <img
+                src={item.image}
+                alt={`${item.firstName} ${item.lastName}`}
+                className={styles.avatar}
+              />
+              <div className={styles.textContent}>
+                <div className={styles.name}>
+                  {item.firstName} <span className={styles.lastName}>{item.lastName}</span>
+                </div>
+                <div className={styles.subtitle}>{item.subtitle}</div>
+              </div>
+            </Link>
+          ))}
+
+          <p>Click on a user card to view details</p>
+
+          <AnimatePresence>
+            {isOpen && selectedItem && (
+              <Drawer
+                isOpen={isOpen}
+                data={selectedItem}
+                onClose={() => setIsOpen(false)}
+                onNavigate={handleNavigate}
+              />
+            )}
+          </AnimatePresence>
+        </div>
+
+        {/* -------- SlideInPanel Section -------- */}
+        <h2 className={styles.section}>Animated Drawer (SlideInPanel)</h2>
+        <div className={styles.flexGrid}>
+          {drawerData.map((item) => (
+            <Link
+              key={item.id}
+              href='#'
+              className={styles.link}
+              onClick={(e) => {
+                e.preventDefault();
+                handleOpenPanel(item);
               }}
             >
               <img
@@ -77,16 +126,14 @@ export default function SlideInPage() {
           <p>Click on a user card to view details</p>
         </div>
 
-        <AnimatePresence>
-          {isOpen && selectedItem && (
-            <Drawer
-              isOpen={isOpen}
-              data={selectedItem}
-              onClose={() => setIsOpen(false)}
-              onNavigate={handleNavigate}
-            />
-          )}
-        </AnimatePresence>
+        <p>&nbsp;</p>
+
+        {/* SlideInPanel v2 */}
+        <SlideInPanel
+          isOpen={panelOpen}
+          onClose={() => setPanelOpen(false)}
+          data={selectedItem}
+        />
       </div>
     </div>
   );
