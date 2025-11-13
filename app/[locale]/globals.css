@@ -296,7 +296,7 @@ main.mainDiv {
 }
 
 .section:nth-child(odd) {
-  background-color: #f0f0f0;
+  background-color: var(--sectionAltCol);
 }
 
 .heading {

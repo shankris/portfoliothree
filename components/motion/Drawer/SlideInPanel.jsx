@@ -1,18 +1,34 @@
 import { useEffect, useRef } from "react";
 import styles from "./SlideInPanel.module.css";
 
-export default function SlideInPanel({ isOpen, onClose, data }) {
+export default function SlideInPanel({ isOpen, onClose, data, onPrev, onNext, onFirst, onLast }) {
   const panelRef = useRef(null);
 
   // Close on Escape key
   useEffect(() => {
     const handleKeyDown = (e) => {
-      if (e.key === "Escape") onClose();
+      switch (e.key) {
+        case "Escape":
+          onClose();
+          break;
+        case "ArrowLeft":
+          if (onPrev) onPrev();
+          break;
+        case "ArrowRight":
+          if (onNext) onNext();
+          break;
+        case "ArrowUp":
+          if (onFirst) onFirst();
+          break;
+        case "ArrowDown":
+          if (onLast) onLast();
+          break;
+      }
     };
 
     if (isOpen) document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
-  }, [isOpen, onClose]);
+  }, [isOpen, onClose, onPrev, onNext, onFirst, onLast]);
 
   // Close on outside click
   useEffect(() => {

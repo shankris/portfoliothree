@@ -57,6 +57,8 @@
    --headingPadding: 10px 0;
    --headingMargin: 10px;
 
+   --sectionAltCol: #f0f0f0;
+   --cardBg: #ebebeb;
 
 
    /* =====================
@@ -170,7 +172,8 @@ body.dark {
    --mobileNavTxt: #828282;
    --mobileNavBorder: #525252;
 
-
+   --sectionAltCol: #3f3f3f;
+   --cardBg: #616161;
 
    /* =====================  Table Variables  ===================== */
 

@@ -9,8 +9,6 @@ export default function PortfolioLayout({ children }) {
   const [isOpen, setIsOpen] = useState(true);
   const [isMobile, setIsMobile] = useState(false);
 
-  const toggleSidebar = () => setIsOpen((prev) => !prev);
-
   useEffect(() => {
     const handleResize = () => setIsMobile(window.innerWidth <= 768);
     handleResize();
@@ -32,27 +30,6 @@ export default function PortfolioLayout({ children }) {
       >
         <Sidebar isOpen={isOpen} />
       </motion.div>
-
-      {/* Animated menu button */}
-      <motion.button
-        className={styles.menuButton}
-        onClick={toggleSidebar}
-        aria-label='Toggle sidebar'
-        animate={{
-          left: isOpen ? 146 : 15,
-          top: 60,
-        }}
-        transition={{
-          type: "spring",
-          stiffness: 120,
-          damping: 15,
-          duration: 0.6, // 🕐 slow down the overall motion
-          // ✅ add opposite delays for open vs close
-          delay: isOpen ? 1.2 : 1.0,
-        }}
-      >
-        ☰
-      </motion.button>
 
       {/* Main content shifts when sidebar opens */}
       <motion.main

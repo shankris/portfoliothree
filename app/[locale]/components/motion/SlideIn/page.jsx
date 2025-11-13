@@ -136,6 +136,10 @@ export default function SlideInPage() {
           isOpen={panelOpen}
           onClose={() => setPanelOpen(false)}
           data={selectedItem}
+          onPrev={() => handleNavigate("prev")}
+          onNext={() => handleNavigate("next")}
+          onFirst={() => handleNavigate("first")}
+          onLast={() => handleNavigate("last")}
         />
 
         <h2 className={styles.section}>Bottom Sheet </h2>
@@ -174,6 +178,10 @@ export default function SlideInPage() {
                 data={selectedItem}
                 onClose={() => setSheetOpen(false)}
                 onOpen={() => setSheetOpen(true)}
+                onPrev={() => handleNavigate("prev")}
+                onNext={() => handleNavigate("next")}
+                onFirst={() => handleNavigate("first")}
+                onLast={() => handleNavigate("last")}
               />
             )}
           </AnimatePresence>

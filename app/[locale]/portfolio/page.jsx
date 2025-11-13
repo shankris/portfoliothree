@@ -3,9 +3,12 @@ import styles from "./page.module.css";
 
 export default function PortfolioPage() {
   return (
-    <main className={styles.page}>
-      <h1 className={styles.heading}>UI Component Showcase</h1>
-      <PortfolioGrid />
-    </main>
+    <div className='main'>
+      <div className='container'>
+        <h1 className='heading'>UI Component Showcase</h1>
+        <div className='subHead'>Sample project and components</div>
+        <PortfolioGrid />
+      </div>
+    </div>
   );
 }
