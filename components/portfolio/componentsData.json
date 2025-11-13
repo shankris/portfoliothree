@@ -4,13 +4,63 @@
     "slug": "motion",
     "components": [
       {
-        "title": "Sliding Panels",
+        "title": "Accordions",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Animation",
+        "image": "/images/macdock.png",
+        "description": "Animations created using Framer Motion and GSAP"
+      },
+      {
+        "title": "Calendars",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Cards",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Forms",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Graphs",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Menus",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Modal Windows",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Pop-overs",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Sign-in",
+        "image": "/images/macdock.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Slide-in Panels",
         "image": "/images/slidein-drawer.png",
         "path": "/components/motion/SlideIn",
         "description": "Two Drawer options as well as a bottom sheet"
       },
       {
-        "title": "Mac Dock",
+        "title": "Widgets",
         "image": "/images/macdock.png",
         "description": "Mac-style hover scaling dock."
       }
@@ -21,13 +71,18 @@
     "slug": "buttons",
     "components": [
       {
-        "title": "Gradient Button",
-        "image": "/images/gradient-button.png",
+        "title": "Notification",
+        "image": "/images/icon-button.png",
         "description": "Mac-style hover scaling dock."
       },
       {
-        "title": "Icon Button",
+        "title": "Progress Bar",
         "image": "/images/icon-button.png",
+        "description": "Mac-style hover scaling dock."
+      },
+      {
+        "title": "Tables",
+        "image": "/images/gradient-button.png",
         "description": "Mac-style hover scaling dock."
       }
     ]

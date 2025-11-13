@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import Drawer from "@components/motion/Drawer/Drawer";
 import SlideInPanel from "@components/motion/Drawer/SlideInPanel";
+import BottomSheet from "@components/motion/Drawer/BottomSheet";
 import Link from "next/link";
 
 import drawerData from "@components/motion/Drawer/drawerData.json";
@@ -13,6 +14,7 @@ export default function SlideInPage() {
   const [isOpen, setIsOpen] = useState(false); // for Drawer
   const [panelOpen, setPanelOpen] = useState(false); // for SlideInPanel
   const [selectedItem, setSelectedItem] = useState(null);
+  const [sheetOpen, setSheetOpen] = useState(false); // for BottomSheet
 
   const handleOpenDrawer = (item) => {
     setSelectedItem(item);
@@ -22,6 +24,12 @@ export default function SlideInPage() {
   const handleOpenPanel = (item) => {
     setSelectedItem(item);
     setPanelOpen(true);
+  };
+
+  // Bottom sheet handlers
+  const handleOpenSheet = (item) => {
+    setSelectedItem(item);
+    setSheetOpen(true);
   };
 
   const handleNavigate = (direction) => {
@@ -54,7 +62,6 @@ export default function SlideInPage() {
         <h1>Sliding Panels</h1>
         <p>When the drawer or panel is open, use cursor keys ← ↑ → ↓ to navigate between records.</p>
         <p>Press the 'Escape' key to close the drawer or panel.</p>
-
         {/* -------- Drawer Section -------- */}
         <h2 className={styles.section}>Drawer One</h2>
         <div className={styles.flexGrid}>
@@ -95,9 +102,9 @@ export default function SlideInPage() {
             )}
           </AnimatePresence>
         </div>
-
         {/* -------- SlideInPanel Section -------- */}
-        <h2 className={styles.section}>Animated Drawer (SlideInPanel)</h2>
+        <h2 className={styles.section}>Drawer with Animated Header </h2>
+        {/* (SlideInPanel) */}
         <div className={styles.flexGrid}>
           {drawerData.map((item) => (
             <Link
@@ -125,15 +132,52 @@ export default function SlideInPage() {
 
           <p>Click on a user card to view details</p>
         </div>
-
-        <p>&nbsp;</p>
-
-        {/* SlideInPanel v2 */}
         <SlideInPanel
           isOpen={panelOpen}
           onClose={() => setPanelOpen(false)}
           data={selectedItem}
         />
+
+        <h2 className={styles.section}>Bottom Sheet </h2>
+
+        <div className={styles.flexGrid}>
+          {drawerData.map((item) => (
+            <Link
+              key={item.id}
+              href='#'
+              className={styles.link}
+              onClick={(e) => {
+                e.preventDefault();
+                handleOpenSheet(item);
+              }}
+            >
+              <img
+                src={item.image}
+                alt={`${item.firstName} ${item.lastName}`}
+                className={styles.avatar}
+              />
+              <div className={styles.textContent}>
+                <div className={styles.name}>
+                  {item.firstName} <span className={styles.lastName}>{item.lastName}</span>
+                </div>
+                <div className={styles.subtitle}>{item.subtitle}</div>
+              </div>
+            </Link>
+          ))}
+
+          <p>Click on a user card to view details</p>
+
+          <AnimatePresence>
+            {sheetOpen && selectedItem && (
+              <BottomSheet
+                isOpen={sheetOpen}
+                data={selectedItem}
+                onClose={() => setSheetOpen(false)}
+                onOpen={() => setSheetOpen(true)}
+              />
+            )}
+          </AnimatePresence>
+        </div>
       </div>
     </div>
   );
