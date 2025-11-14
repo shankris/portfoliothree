@@ -23,13 +23,14 @@
 
 .closeButton {
   position: absolute;
-  top: 1rem;
-  right: 1rem;
-  background: none;
+  top: 30px;
+  right: 40px;
   border: none;
   cursor: pointer;
+  background-color: transparent;
   color: #444;
 }
+
 
 .imageWrapper {
   /* text-align: center; */

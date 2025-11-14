@@ -23,7 +23,7 @@
     },
     "uiDesign": {
       "title": "User-centered Design — the Game Changer",
-      "txt1": "Not just a pretty face — it’s a seamless, easy-to-use User Experience.",
+      "txt1": "Not just a pretty User Interface — it’s a seamless, easy-to-use User Experience.",
       "txt2": "A truly user-centered design balances aesthetics, accessibility, and performance, ensuring that every interface not only looks elegant but feels effortless to use.",
       "image": "pic"
     },
@@ -53,7 +53,8 @@
       "title": "ChatGPT - The Wingman",
       "txt1": "As a web developer and designer, I’ve embraced Artificial Intelligence as a core part of my creative process — accelerating development and elevating design quality.",
       "txt2": "AI has evolved from a fantasy concept of 'Skynet' (in the Terminator 2 movie), into an indispensable digital collaborator. It efficiently manages repetitive, time-consuming tasks, allowing me to focus on what truly matters: crafting intuitive experiences, solving complex problems, and designing with purpose.",
-      "txt3": "A great example of this synergy — this very website is available in multiple languages. With a few guided prompts to ChatGPT, the entire website comes alive in 23 languages, ready for a global audience — a testament to how far creativity and code can go when paired with AI."
+      "txt3": "But the true secret sauce I add to the mix is creative thought. AI is powerful, yet it is not yet there when it comes to UI Design. This is where my expertise matters most: the time savings from automation are channeled into focused, high-level creative refinement, ensuring every interface is intuitive, meaningful, and aligned with a clear, human-centric vision.",
+      "txt4": "A great example of this synergy — this very website is available in multiple languages. With a few guided prompts to ChatGPT, the entire website comes alive in 23 languages, ready for a global audience — a testament to how far creativity and code can go when paired with AI."
     }
   },
   "AboutPage": {

@@ -124,6 +124,7 @@ export default async function Home() {
               <p className='sectionTxt'>{t("wingman.txt1")}</p>
               <p className='sectionTxt'>{t("wingman.txt2")}</p>
               <p className='sectionTxt'>{t("wingman.txt3")}</p>
+              <p className='sectionTxt'>{t("wingman.txt4")}</p>
             </div>
           </div>
         </div>

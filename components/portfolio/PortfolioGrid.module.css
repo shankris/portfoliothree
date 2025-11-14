@@ -1,6 +1,7 @@
 .wrapper {
-  padding: 3rem 2rem;
-  max-width: 1200px;
+  /* padding: 3rem 2rem; */
+  width: 1200px;
+  max-width: 95%;
   margin: 0 auto;
 }
 
@@ -35,8 +36,8 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px 30px;
 }
 
 

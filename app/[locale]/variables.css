@@ -59,7 +59,8 @@
 
    --sectionAltCol: #f0f0f0;
    --cardBg: #ebebeb;
-
+   --sideBarBg: #fff;
+   --sideBarTxt: #000;
 
    /* =====================
      Table Variables
@@ -174,6 +175,9 @@ body.dark {
 
    --sectionAltCol: #3f3f3f;
    --cardBg: #616161;
+   --sidebarBg: #000;
+   --sideBarTxt: #fff;
+
 
    /* =====================  Table Variables  ===================== */
 

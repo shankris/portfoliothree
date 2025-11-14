@@ -56,7 +56,7 @@
       {
         "title": "Slide-in Panels",
         "image": "/images/slidein-drawer.png",
-        "path": "/components/motion/SlideIn",
+        "path": "/ui/SlideIn",
         "description": "Two Drawer options as well as a bottom sheet"
       },
       {

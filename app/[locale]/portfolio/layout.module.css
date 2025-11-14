@@ -1,27 +1,6 @@
 .layout {
   display: flex;
   min-height: 100vh;
-  background-color: var(--page-bg, #f9fafb);
-}
-
-.main {
-  flex: 1;
-  padding: 2rem;
-  padding-top: 50px;
-  overflow-y: auto;
-  transition: margin-left 0.3s ease;
-}
-
-.menuButton {
-  position: fixed;
-  z-index: 60;
-  background: #2563eb;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-size: 1.25rem;
-  padding: 0.4rem 0.75rem;
-  cursor: pointer;
 }
 
 .sidebarWrapper {
@@ -29,5 +8,14 @@
   top: 50px;
   left: 0;
   height: calc(100vh - 50px);
-  z-index: 50;
+  width: 200px;
+  /* ensure fixed width */
+  z-index: 10;
+}
+
+.main {
+  flex: 1;
+  margin-left: 200px;
+  /* prevents layout shift */
+  overflow-y: auto;
 }
