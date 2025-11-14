@@ -1,0 +1,55 @@
+.wrapper {
+  padding: 3rem 1rem;
+}
+
+.inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.heading {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Each question block */
+.questionWrapper {
+  border-bottom: 1px solid #d1d5db;
+}
+
+/* Button that opens/closes */
+.questionButton {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+/* Title text gradient replacement */
+.title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  background: linear-gradient(to right, #7c3aed, #4f46e5);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Chevron Icon */
+.icon {
+  font-size: 1.5rem;
+}
+
+/* Sliding content container */
+.answerWrapper {
+  overflow: hidden;
+  color: #4b5563;
+  transition: height 0.3s ease;
+}

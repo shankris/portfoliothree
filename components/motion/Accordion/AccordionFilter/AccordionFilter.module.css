@@ -1,0 +1,163 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  background: #0f172a;
+  padding: 48px 16px;
+  color: #f8fafc;
+}
+
+/* Heading */
+.headingWrapper {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+.headingTagline {
+  display: inline-block;
+  margin-bottom: 16px;
+  font-weight: 500;
+  background: linear-gradient(to right, #7c3aed, #4f46e5);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.headingTitle {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.headingGlow {
+  position: absolute;
+  top: -350px;
+  left: 50%;
+  width: 600px;
+  height: 500px;
+  transform: translateX(-50%);
+  border-radius: 9999px;
+  background: linear-gradient(to right, rgba(124, 58, 237, 0.2), rgba(79, 70, 229, 0.2));
+  filter: blur(80px);
+  z-index: 0;
+}
+
+/* Tabs */
+.tabsWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  z-index: 10;
+}
+
+.tabButton {
+  position: relative;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  font-size: 14px;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+
+.tabButtonActive {
+  border-color: #7c3aed;
+  color: #f8fafc;
+}
+
+.tabLabel {
+  position: relative;
+  z-index: 10;
+}
+
+.tabHighlight {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, #7c3aed, #4f46e5);
+  z-index: 0;
+}
+
+/* Questions */
+.questionsWrapper {
+  max-width: 750px;
+  margin: 48px auto 0;
+}
+
+.questionList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Question card */
+.questionCard {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 0 16px;
+  /* transition: background 0.3s ease; */
+  background: #0f172a;
+}
+
+.questionCardOpen {
+  background: #1e293b;
+  transition: background 0.3s ease;
+}
+
+.answerWrapper {
+  overflow: hidden;
+  /* color: #94a3b8; */
+  transition: opacity 0.25s ease;
+  /* safe transition */
+  opacity: 0;
+}
+
+.answerWrapperOpen {
+  opacity: 1;
+}
+
+
+.questionButton {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 0;
+  cursor: pointer;
+  background-color: transparent;
+  border: transparent;
+}
+
+.questionTitle {
+  font-size: 18px;
+  font-weight: 500;
+  color: #94a3b8;
+  transition: color 0.3s ease;
+}
+
+.openTitle {
+  color: #f8fafc;
+}
+
+.plusIcon {
+  width: 24px;
+  height: 24px;
+  color: #94a3b8;
+  transition: color 0.3s ease;
+}
+
+.iconOpen {
+  color: #f8fafc;
+}
+
+.answerWrapper {
+  overflow: hidden;
+  color: #94a3b8;
+}
+
+.answerText {
+  padding: 0 0 30px;
+}

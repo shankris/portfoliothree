@@ -1,0 +1,77 @@
+{
+  "tabs": ["Web dev", "Mobile dev", "UI/UX", "Copywriting"],
+  "questions": {
+    "Web dev": [
+      {
+        "question": "What is web development?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "How do I know if I need it?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "What does it cost?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "What about SEO?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      }
+    ],
+    "Mobile dev": [
+      {
+        "question": "What is mobile development?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Can you do both iOS and Android?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Can you help with app store optimization?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      }
+    ],
+    "UI/UX": [
+      {
+        "question": "What is UI/UX?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Can you audit my existing site?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "How do you perform research?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Does it make sense for my company?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      }
+    ],
+    "Copywriting": [
+      {
+        "question": "What is copywriting?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Can you write my blog?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "Can you also help with ad design?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "Lorem ipsum dolor sit amet consectetur adipisicing elit..."
+      }
+    ]
+  }
+}
