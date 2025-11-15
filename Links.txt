@@ -1,5 +1,5 @@
 Can you convert this code into next.js with module.css file.
-I am using nextjs version 15.3.4
+I am using nextjs version 15.3.4 with App routing
 Remove all inline styles
 Remove Tailwind css
 Retain Framer Motion + useMeasure if present.
