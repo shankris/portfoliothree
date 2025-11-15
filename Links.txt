@@ -1,0 +1,40 @@
+Can you convert this code into next.js with module.css file.
+I am using nextjs version 15.3.4
+Remove all inline styles
+Remove Tailwind css
+Retain Framer Motion + useMeasure if present.
+Use / replace icons used to lucide-react icons.
+Please use a json file for the data and call it data.json
+Use JavaScript and not Typescript
+
+Please keep only one component per file
+
+The components will be plced here
+E:\Dev\2025\portfoliothree\components\motion\Forms
+
+Page file will be placed here
+E:\Dev\2025\portfoliothree\app\[locale]\portfolio\Forms
+
+
+Tabs
+https://codesandbox.io/p/sandbox/framer-motion-layout-animations-snxgv
+
+Accordion
+https://codesandbox.io/p/sandbox/framer-motion-animate-height-hlnxx?file=%2Fsrc%2FApp.tsx
+https://codesandbox.io/p/sandbox/framer-motion-unwanted-scroll-uq6e9o?file=%2Fsrc%2Findex.tsx
+
+Modal
+https://codesandbox.io/p/sandbox/framer-motion-app-store-demo-su6mx?file=%2Fsrc%2FApp.js
+https://codesandbox.io/p/sandbox/app-store-ui-using-react-and-framer-motion-1xdl9?file=%2Fsrc%2Findex.tsx
+https://codesandbox.io/p/sandbox/framer-motion-library-po4lo?file=%2Fsrc%2Findex.tsx
+https://codesandbox.io/p/sandbox/framer-motion-sharedlayout-dk5pfh?file=%2Fsrc%2FApp.js
+
+
+Create a Responsive and Animated Navbar with Framer Motion
+https://www.youtube.com/watch?v=Plw9ycRd5Wc
+
+
+Notification Icon
+https://codesandbox.io/p/sandbox/framer-motion-messages-br8oh?from-embed
+
+

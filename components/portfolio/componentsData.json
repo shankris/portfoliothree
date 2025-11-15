@@ -12,46 +12,55 @@
       {
         "title": "Animation",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Animation",
         "description": "Animations created using Framer Motion and GSAP"
       },
       {
         "title": "Calendars",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Calendars",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Cards",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Cards",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Forms",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Forms",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Graphs",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Graphs",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Menus",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Menus",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Modal Windows",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Modal",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Pop-overs",
         "image": "/images/macdock.png",
+        "path": "/portfolio/PopOvers",
         "description": "Mac-style hover scaling dock."
       },
       {
         "title": "Sign-in",
         "image": "/images/macdock.png",
+        "path": "/portfolio/SignIn",
         "description": "Mac-style hover scaling dock."
       },
       {
@@ -63,6 +72,7 @@
       {
         "title": "Widgets",
         "image": "/images/macdock.png",
+        "path": "/portfolio/Widgets",
         "description": "Mac-style hover scaling dock."
       }
     ]

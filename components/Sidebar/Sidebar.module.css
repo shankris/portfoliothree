@@ -65,9 +65,20 @@
 .submenu {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-  margin-left: 1.5rem;
+  gap: 1px;
+  margin-left: 2px;
   overflow: hidden;
+}
+
+.submenu a {
+  border-radius: 4px;
+  padding: 2px 4px 2px 6px;
+  text-decoration: none;
+  transition: background ease-in 1s;
+}
+
+.submenu a:hover {
+  background-color: #ddd;
 }
 
 /* Submenu links */
@@ -108,5 +119,12 @@
     opacity: 0 !important;
     pointer-events: none !important;
     visibility: hidden !important;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
   }
 }

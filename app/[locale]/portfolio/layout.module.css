@@ -19,3 +19,11 @@
   /* prevents layout shift */
   overflow-y: auto;
 }
+
+
+@media (max-width: 768px) {
+  .main {
+    margin-left: 0px;
+  }
+
+}

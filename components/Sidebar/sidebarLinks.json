@@ -1,18 +1,29 @@
 [
   {
     "id": 1,
-    "label": "Components",
+    "label": "Sample Projects",
     "href": "/portfolio/overview",
     "icon": "Home"
   },
   {
     "id": 2,
-    "label": "Slide-in",
+    "label": "Components",
     "icon": "FolderKanban",
     "children": [
-      { "id": "2-1", "label": "Slide-In Mini ver.", "href": "/components/motion/SlideIn" },
-      { "id": "2-2", "label": "Slide-in Large ver.", "href": "/portfolio/projects/mobile" },
-      { "id": "2-3", "label": "Designs", "href": "/portfolio/projects/designs" }
+      { "id": "2-1", "label": "Accordion", "href": "/portfolio/" },
+      { "id": "2-2", "label": "Animation", "href": "/portfolio/" },
+      { "id": "2-3", "label": "Calendars", "href": "/portfolio/" },
+      { "id": "2-4", "label": "Cards", "href": "/portfolio/" },
+      { "id": "2-5", "label": "Forms", "href": "/portfolio/" },
+      { "id": "2-6", "label": "Graphs", "href": "/portfolio/" },
+      { "id": "2-7", "label": "Menus", "href": "/portfolio/" },
+      { "id": "2-8", "label": "Modal Window", "href": "/portfolio/" },
+      { "id": "2-9", "label": "Notification", "href": "/portfolio/Notification" },
+      { "id": "2-10", "label": "PopOvers", "href": "/portfolio/PopOvers" },
+      { "id": "2-11", "label": "Sign-in", "href": "/portfolio/SignIn" },
+      { "id": "2-12", "label": "Slide-in", "href": "/portfolio/SlideIn" },
+      { "id": "2-13", "label": "Tables", "href": "/portfolio/Tables" },
+      { "id": "2-14", "label": "Widgets", "href": "/portfolio/Widgets" }
     ]
   },
   {

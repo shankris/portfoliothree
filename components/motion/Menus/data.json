@@ -1,0 +1,15 @@
+{
+  "menuItems": [
+    { "id": 1, "text": "Home", "icon": "Home" },
+    { "id": 2, "text": "About", "icon": "User" },
+    { "id": 3, "text": "Portfolio", "icon": "Briefcase" },
+    { "id": 4, "text": "Blog", "icon": "Feather" },
+    { "id": 5, "text": "Contact", "icon": "Mail" }
+  ],
+  "baseTransition": {
+    "type": "spring",
+    "stiffness": 250,
+    "damping": 25,
+    "mass": 0.8
+  }
+}
