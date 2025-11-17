@@ -1,14 +1,16 @@
 Can you convert this code into next.js
 I am using nextjs version 15.3.4 with App routing
 Use JavaScript and not Typescript
-I need Css in a module.css file
+I need Css in a module.css file- do not change the CSS file - its only for your reference
 The data needs to be in a json file
 Remove all inline styles
 Remove all tailwind css
-Retain Framer Motion + If useMeasure is present - then retain that.
+Retain Framer Motion + If useMeasure is present - then retain that - add it if it isuseful for the animation
 Use / replace icons used to lucide-react icons.
-
-
+Lets call the files
+Tabs1.jsx
+Tabs1.module.css
+Tabs1.json
 
 
 

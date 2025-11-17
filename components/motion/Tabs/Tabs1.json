@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Home",
+    "icon": "Home",
+    "content": "Vivamus volutpat ipsum ac ipsum feugiat, vel molestie elit vestibulum. Donec luctus commodo dictum. Aenean in turpis erat. Vestibulum imperdiet nibh. Ipsum ac ipsum feugiat, vel molestie."
+  },
+  {
+    "name": "Security",
+    "icon": "Shield",
+    "content": "Vivamus volutpat ipsum ac ipsum feugiat, vel molestie elit vestibulum. Donec luctus commodo dictum. Aenean in turpis erat. Vestibulum imperdiet nibh. Ipsum ac ipsum feugiat, vel molestie."
+  },
+  {
+    "name": "Stacks",
+    "icon": "Layers",
+    "content": "Vivamus volutpat ipsum ac ipsum feugiat, vel molestie elit vestibulum. Donec luctus commodo dictum. Aenean in turpis erat. Vestibulum imperdiet nibh. Ipsum ac ipsum feugiat, vel molestie."
+  },
+  {
+    "name": "Settings",
+    "icon": "Settings",
+    "content": "Vivamus volutpat ipsum ac ipsum feugiat, vel molestie elit vestibulum. Donec luctus commodo dictum. Aenean in turpis erat. Vestibulum imperdiet nibh. Ipsum ac ipsum feugiat, vel molestie."
+  }
+]

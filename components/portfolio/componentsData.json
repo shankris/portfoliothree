@@ -70,6 +70,12 @@
         "description": "Mac-style hover scaling dock."
       },
       {
+        "title": "Tabs",
+        "image": "/images/slidein-drawer.png",
+        "path": "/portfolio/Tabs",
+        "description": "Different Tab versions"
+      },
+      {
         "title": "Slide-in Panels",
         "image": "/images/slidein-drawer.png",
         "path": "/portfolio/SlideIn",
