@@ -64,7 +64,7 @@
     "AboutMe": {
       "title": "Experiences from India's Tech Capital",
       "txt1": "I live in Bangalore, the IT Tech hub of India. Living here feels like being in the midst of a beehive of Tech activity. This high-stakes, fast-paced environment demands peak performance — deliverables are always due yesterday.",
-      "txt2": "However, the sheer enthusiasm and robust work ethic of Bangalore is infectious, and I’ve channeled that collective energy to hone my skills and now bring a wealth of experience in web design and development to tackle complex, real-world problems.",
+      "txt2": "However, the sheer enthusiasm and robust work ethic of Bangalore is infectious, and I’ve channeled that relentless drive to hone my skills and now bring a wealth of experience in web design and development to tackle complex, real-world problems.",
       "txt3": "My LinkedIn Profile",
       "txt4": "Connect with me on LinkedIn as I chart my course through the rough seas of web design and development."
     },
@@ -82,7 +82,7 @@
       "txt4": "Experience the power of exceptional UI design. Let's join forces and transform your digital presence and create experiences that leave a lasting impact. Together, we can make your digital dreams come true."
     },
     "htmlCss": {
-      "title": "Easy to Learn but Hard to Master",
+      "title": "HTML - CSS Easy to Learn But Hard to Master",
       "txt1": "HTML and CSS often get a bad rap from developers, especially those who primarily work with more complex programming languages or frameworks.",
       "txt2": "Perceived Simplicity: HTML and CSS are often seen as 'entry-level' languages due to their relatively simple syntax and concepts. Some developers may underestimate their importance or view them as less challenging compared to more advanced languages like JavaScript or Python.",
       "txt3": "However, despite these perceptions, HTML and CSS remain foundational skills for web development and are essential for creating visually appealing, accessible, and responsive web experiences. They provide the building blocks for creating user interfaces, structuring content, and styling web pages.",
@@ -124,7 +124,7 @@
   "Features": {
     "wireframes": {
       "title": "Wireframes / Prototypes",
-      "description": "High-Fidelity wireframes created using HTML, CSS, JavaScript, or React enable testing and refining of the layout and functionality before investing time and resources."
+      "description": "High-Fidelity wireframes created using HTML, CSS, JavaScript, React enable testing and refining of the layout and functionality before investing time and resources."
     },
     "ux": {
       "title": "User Experience Design",

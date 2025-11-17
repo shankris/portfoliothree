@@ -167,6 +167,7 @@ footer {
   color: var(--footerTxtColor);
   height: var(--footerHeight);
   transition: var(--transitionBg, background-color 0.8s ease-in);
+  z-index: 200;
 }
 
 .flexCenter {
@@ -393,15 +394,15 @@ a:focus-visible {
 @media screen and (max-width: 768px) {
 
   .heading {
-    font-size: 36px;
+    font-size: 34px;
   }
 
   .subhead {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   h2.heading {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .col1, .col2a, .col3 {

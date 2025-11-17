@@ -1,0 +1,21 @@
+{
+  "items": [
+    { "label": "Account", "icon": "User", "image": "joe.png" },
+    { "label": "Drive", "icon": "HardDrive" },
+    { "label": "Gmail", "icon": "Mail" },
+    { "label": "YouTube", "icon": "Youtube" },
+    { "label": "Gemini", "icon": "Cpu", "image": "gemini.png" },
+    { "label": "Maps", "icon": "MapPin" },
+    { "label": "Search", "icon": "Search" },
+    { "label": "Calendar", "icon": "Calendar" },
+    { "label": "Play", "icon": "Play" },
+    { "label": "News", "icon": "Newspaper" },
+    { "label": "Photos", "icon": "Image" },
+    { "label": "Meet", "icon": "Video" },
+    { "label": "Chat", "icon": "MessageSquare" },
+    { "label": "Translate", "icon": "Globe" },
+    { "label": "Contacts", "icon": "AddressBook" },
+    { "label": "Ad Centre", "icon": "Megaphone" },
+    { "label": "Shopping", "icon": "ShoppingCart" }
+  ]
+}
