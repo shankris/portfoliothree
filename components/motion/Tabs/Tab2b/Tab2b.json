@@ -1,0 +1,19 @@
+{
+  "tabs": [
+    {
+      "label": "home",
+      "title": "Home",
+      "content": "This is the tab content, you can put anything you like in here."
+    },
+    {
+      "label": "lock",
+      "title": "Account",
+      "content": "This is the tab content, you can put anything you like in here. This is the tab content, you can put anything you like in here. This is the tab content, you can put anything you like in here. This is the tab content, you can put anything you like in here."
+    },
+    {
+      "label": "settings",
+      "title": "Settings",
+      "content": "This is the tab content, you can put anything you like in here."
+    }
+  ]
+}

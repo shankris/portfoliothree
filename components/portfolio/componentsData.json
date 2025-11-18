@@ -76,9 +76,21 @@
         "description": "Different Tab versions"
       },
       {
+        "title": "Side Bar",
+        "image": "/images/slidein-drawer.png",
+        "path": "/portfolio/SideBar",
+        "description": "Two Drawer options as well as a bottom sheet"
+      },
+      {
         "title": "Slide-in Panels",
         "image": "/images/slidein-drawer.png",
         "path": "/portfolio/SlideIn",
+        "description": "Two Drawer options as well as a bottom sheet"
+      },
+      {
+        "title": "Sliders",
+        "image": "/images/slidein-drawer.png",
+        "path": "/portfolio/Slider",
         "description": "Two Drawer options as well as a bottom sheet"
       },
       {

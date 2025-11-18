@@ -7,10 +7,12 @@ Remove all inline styles
 Remove all tailwind css
 Retain Framer Motion + If useMeasure is present - then retain that - add it if it isuseful for the animation
 Use / replace icons used to lucide-react icons.
+
+
 Lets call the files
-Tabs1.jsx
-Tabs1.module.css
-Tabs1.json
+SideBar1.jsx
+SideBar1.module.css
+SideBar1Data.json
 
 
 

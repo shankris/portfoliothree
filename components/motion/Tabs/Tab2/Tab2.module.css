@@ -1,0 +1,86 @@
+:root {
+  --color-primary: #1100a8;
+  --tab-width: 300px;
+  --button-width: 64px;
+}
+
+.widget {
+  background: #ffffff;
+  width: var(--tab-width);
+  border-radius: 4px;
+  margin: 0 auto;
+}
+
+.widget>header {
+  position: relative;
+  display: flex;
+  border-bottom: 1px solid #e2e1ef;
+  background-color: #979797;
+  border-radius: 4px 4px 0 0;
+}
+
+.widget>header>button {
+  font-size: 15px;
+  width: var(--button-width);
+  cursor: pointer;
+  background: transparent;
+  color: #ffffff;
+  border: 0;
+  font-size: 24px;
+  transition: 0.3s;
+  padding: 10px;
+}
+
+.widget>header>button:not(.active) {
+  opacity: 0.7;
+}
+
+.widget>header>button:hover:not(.active) {
+  opacity: 1;
+}
+
+.widget>header>button.active {
+  color: var(--color-primary);
+}
+
+.content {
+  position: relative;
+  overflow: hidden;
+  height: 140px;
+}
+
+.contentInner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  width: calc(var(--tab-width) * 3);
+  transition: 0.3s;
+}
+
+.underline {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 4px;
+  background: var(--color-primary);
+  transition: 0.2s;
+}
+
+.h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.contentInner>div {
+  width: inherit;
+  padding: 20px;
+}
