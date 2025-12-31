@@ -20,18 +20,18 @@ export default function Widget() {
   const buttonWidth = 64;
   const tabWidth = 300;
 
-  // Only measure the active tab
+  // 🔥 measure only the active tab
   const [ref, { height }] = useMeasure();
 
   return (
     <article className={styles.widget}>
-      <header>
+      <header className={styles.header}>
         {tabs.map((tab, index) => {
           const IconComponent = ICONS[tab.label];
           return (
             <button
               key={tab.label}
-              className={activeIndex === index ? "active" : ""}
+              className={activeIndex === index ? styles.active : ""}
               onClick={() => setActiveIndex(index)}
             >
               <IconComponent size={24} />
@@ -42,25 +42,27 @@ export default function Widget() {
         <motion.div
           className={styles.underline}
           animate={{ x: activeIndex * buttonWidth }}
-          transition={{ type: "spring", stiffness: 300, damping: 30 }}
+          transition={{ type: "spring", stiffness: 300, damping: 28 }}
         />
       </header>
 
-      {/* Animate container height */}
+      {/* 🔥 height animates based ONLY on active tab */}
       <motion.div
         className={styles.content}
-        animate={{ height: height || 0 }}
-        transition={{ type: "spring", stiffness: 300, damping: 30 }}
+        initial={false} // 🔥 prevents 0 → height jump
+        animate={{ height }}
+        transition={{ type: "spring", stiffness: 300, damping: 28 }}
       >
         <motion.div
           className={styles.contentInner}
           animate={{ x: -activeIndex * tabWidth }}
-          transition={{ type: "spring", stiffness: 300, damping: 30 }}
+          transition={{ type: "spring", stiffness: 300, damping: 26 }}
         >
           {tabs.map((tab, index) => (
             <div
               key={tab.label}
-              ref={index === activeIndex ? ref : null} // measure only active tab
+              className={styles.tab}
+              ref={index === activeIndex ? ref : null} // ☑ measure only active tab
             >
               <div className={styles.h2}>{tab.title}</div>
               <div className={styles.p}>{tab.content}</div>

@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "label": "Sample Projects",
+    "label": "Mini Projects",
     "href": "/portfolio/overview",
     "icon": "Home",
     "children": [
@@ -10,7 +10,8 @@
       { "id": "2-3", "label": "Bookmarks", "href": "/portfolio/Bookmarks" },
       { "id": "2-4", "label": "Library", "href": "/portfolio/Library" },
       { "id": "2-5", "label": "Ecommerce", "href": "/portfolio/Ecom" },
-      { "id": "2-6", "label": "200 Movies", "href": "/portfolio/200Movies" }
+      { "id": "2-6", "label": "Long Forms", "href": "/portfolio/LongForm" },
+      { "id": "2-7", "label": "200 Movies", "href": "/portfolio/200Movies" }
     ]
   },
   {

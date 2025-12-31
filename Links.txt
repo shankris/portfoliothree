@@ -1,3 +1,19 @@
+The cookies should fill the frame
+Need a full HD image at 1920px * 1080 at 16:9 ratio.
+Make it look attractive - its to be displayed on the website
+Give me a high camera angle of 70 degrees.
+make the table white
+need to see the texture of the cake
+place the cookies on white parchment paper
+use a light colored table to place it on
+let there be some pattern on the whtie table - so that it looks natural
+overall the cake should stand out in the picture - everything else needs to be light in color
+
+
+place it on parchment paper on a light colored table
+
+
+
 Can you convert this code into next.js
 I am using nextjs version 15.3.4 with App routing
 Use JavaScript and not Typescript
@@ -13,6 +29,29 @@ Lets call the files
 SideBar1.jsx
 SideBar1.module.css
 SideBar1Data.json
+
+Frontendjoe
+https://www.instagram.com/p/CsB3EZHNROM/?img_index=2
+
+Accordion
+https://www.instagram.com/p/CsPD56jND-S/?img_index=2
+https://www.instagram.com/p/Ct47qvMtCVq/?img_index=2
+https://www.instagram.com/p/C4EeDOsNoG5/?img_index=2
+
+
+Menu
+https://www.instagram.com/p/C0fL939tQO-/?img_index=2
+
+Cards - flip
+https://www.instagram.com/p/C5GmEADtV2e/?img_index=2
+
+Sidebar
+https://www.instagram.com/p/DMi5m5bgtae/?img_index=2
+
+
+
+
+
 
 
 
@@ -45,5 +84,43 @@ https://www.youtube.com/watch?v=Plw9ycRd5Wc
 
 Notification Icon
 https://codesandbox.io/p/sandbox/framer-motion-messages-br8oh?from-embed
+
+
+https://www.youtube.com/watch?v=KLZFOhNZQL4&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=2
+https://www.youtube.com/watch?v=gPYb_BQ4zvk&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=5
+https://www.youtube.com/watch?v=Gi2V9Daxrcg&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=12
+https://www.youtube.com/watch?v=MuOMCK3u4tM&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=29
+
+
+
+https://www.youtube.com/watch?v=cvvFbwVlVrM&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=43
+https://www.youtube.com/watch?v=cLn3y7Lm1tc&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=45
+https://www.youtube.com/watch?v=p23bN-kGGMA&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=1
+https://www.youtube.com/watch?v=WyRkeIM0MgM&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=6
+https://www.youtube.com/watch?v=7TcfWFh4ATA&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=7
+https://www.youtube.com/watch?v=1ekgmF6D2Z8&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=10
+https://www.youtube.com/watch?v=Gi2V9Daxrcg&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=11
+https://www.youtube.com/watch?v=qssQ5DID0J8&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=25
+https://www.youtube.com/watch?v=MuOMCK3u4tM&list=PL8bX3D8aBEpnS3nVvSHiPqxX_HvBYCTcL&index=28
+
+Text
+https://www.youtube.com/watch?v=rn-fnimPGjc&list=PL8bX3D8aBEpkDZQY_2tpzN5mgIL4GzBUY&index=5
+https://www.youtube.com/watch?v=f3lp4lITGNg&list=PL8bX3D8aBEpkDZQY_2tpzN5mgIL4GzBUY&index=6
+https://www.youtube.com/watch?v=yCYbH0K5Dh0&list=PL8bX3D8aBEpkDZQY_2tpzN5mgIL4GzBUY&index=7
+https://www.youtube.com/watch?v=4A0dP8yMwD8&list=PL8bX3D8aBEpkDZQY_2tpzN5mgIL4GzBUY&index=8
+https://www.youtube.com/watch?v=E6xWVltGjgU&list=PL8bX3D8aBEpkDZQY_2tpzN5mgIL4GzBUY&index=12
+
+
+https://www.youtube.com/watch?v=m6IA28EZ1qo&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=3
+https://www.youtube.com/watch?v=olj1WWJEfA0&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=6
+https://www.youtube.com/watch?v=jhYFlWeyUvA&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=13
+https://www.youtube.com/watch?v=Uln-MDqneeI&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=15
+https://www.youtube.com/watch?v=B_GrYiZBp2I&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=18
+https://www.youtube.com/watch?v=H2ODBBLfStE&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=26
+https://www.youtube.com/watch?v=F8YITQVOvuM&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=29
+https://www.youtube.com/watch?v=shcCw3UtGjM&list=PL8bX3D8aBEpkD5opCcetjXAJPCggJUfF5&index=31
+
+
+
 
 

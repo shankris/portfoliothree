@@ -276,7 +276,7 @@ main.mainDiv {
 }
 
 .main {
-  padding: calc(var(--headerHeight) + 40px) 0 0 0
+  padding: calc(var(--headerHeight) + 10px) 0 0 0
 }
 
 .hero {
@@ -389,6 +389,13 @@ a:focus-visible {
   /* LinkedIn blue border when tabbed */
   outline-offset: 3px;
   text-decoration: none;
+}
+
+
+.formGroup {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
 }
 
 @media screen and (max-width: 768px) {

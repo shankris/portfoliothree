@@ -1,0 +1,56 @@
+{
+  "title": "Basic Form",
+  "fields": [
+    {
+      "id": "firstName",
+      "label": "First Name",
+      "type": "text",
+      "placeholder": "Enter your first name",
+      "required": true
+    },
+    {
+      "id": "lastName",
+      "label": "Last Name",
+      "type": "text",
+      "placeholder": "Enter your last name",
+      "required": true
+    },
+    {
+      "id": "gender",
+      "label": "Gender",
+      "type": "radio",
+      "required": true,
+      "options": [
+        { "label": "Male", "value": "male" },
+        { "label": "Female", "value": "female" }
+      ]
+    },
+    {
+      "id": "hobbies",
+      "label": "Hobbies",
+      "type": "checkbox",
+      "options": [
+        { "label": "Sports", "value": "sports" },
+        { "label": "Music", "value": "music" },
+        { "label": "Reading", "value": "reading" }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About You",
+      "type": "textarea",
+      "placeholder": "Tell us about yourself"
+    },
+    {
+      "id": "country",
+      "label": "Country",
+      "type": "select",
+      "required": true,
+      "options": [
+        { "label": "India", "value": "in" },
+        { "label": "USA", "value": "us" },
+        { "label": "UK", "value": "uk" }
+      ]
+    }
+  ]
+}
