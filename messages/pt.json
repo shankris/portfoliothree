@@ -3,6 +3,7 @@
   "HomePage": {
     "title": "Dê Vida às Suas Aplicações!",
     "content": "Transforme suas aplicações em experiências intuitivas e envolventes com Componentes Modulares, Responsivos e Acessíveis",
+    "techStack": {},
     "interfaces": {
       "title": "Onde Nascem Grandes Interfaces",
       "txt1": "Descubra a maneira inteligente de projetar e construir aplicações"

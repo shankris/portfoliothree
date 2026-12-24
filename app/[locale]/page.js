@@ -2,7 +2,6 @@ import { getTranslations } from "next-intl/server";
 import styles from "./page.module.css";
 
 import MacDock from "@/components/motion/MacDoc/MacDock";
-
 import FeaturesColumn from "@/components/FeaturesColumn/FeaturesColumn";
 import Image from "next/image";
 
@@ -18,14 +17,6 @@ export default async function Home() {
           <p>{t("content")}</p>
         </div>
 
-        <Image
-          src={"/img/Hero.png"}
-          alt='A description of the image'
-          width={1000}
-          height={750}
-          priority={true} // Use priority for images above the fold
-        />
-
         <MacDock />
       </div>
 
@@ -39,7 +30,6 @@ export default async function Home() {
               <FeaturesColumn col={1} />
             </div>
             <div className={styles.col2a}>&nbsp;</div>
-
             <div className={styles.col3}>
               <FeaturesColumn col={2} />
             </div>

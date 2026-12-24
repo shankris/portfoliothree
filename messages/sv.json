@@ -3,6 +3,7 @@
   "HomePage": {
     "title": "Ge Dina Applikationer Liv!",
     "content": "Förvandla dina applikationer till intuitiva, engagerande upplevelser med Modulära, Responsiva och Tillgängliga Komponenter",
+    "techStack": {},
     "interfaces": {
       "title": "Där Stora Gränssnitt Föds",
       "txt1": "Upptäck det smarta sättet att designa och bygga applikationer"

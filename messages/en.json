@@ -3,6 +3,7 @@
   "HomePage": {
     "title": "Bring Your Applications to Life!",
     "content": "Transform your applications into intuitive, engaging experiences with Modular, Responsive, and Accessible Components",
+    "techStack": {},
 
     "techStack": {
       "html": "The foundation of web pages and their structure.",

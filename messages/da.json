@@ -3,6 +3,19 @@
   "HomePage": {
     "title": "Giv dine applikationer liv!",
     "content": "Forvandl dine applikationer til intuitive, engagerende oplevelser med modulære, responsive og tilgængelige komponenter",
+    "techStack": {
+      "html": "Grundlaget for websider og deres struktur.",
+      "css": "Bruges til styling og layout af websider.",
+      "javascript": "Tilføjer interaktivitet og dynamisk adfærd til hjemmesider.",
+      "nextjs": "Et React-framework til at bygge hurtige, skalerbare webapplikationer.",
+      "react": "Et JavaScript-bibliotek til at bygge komponentbaserede brugergrænseflader.",
+      "gsap": "Kraftfuldt bibliotek til at skabe flydende, højtydende animationer.",
+      "motion": "Deklarative animationer og bevægelser til React, fra Framer.",
+      "figma": "Samarbejdsværktøj til grænsefladedesign og prototyping.",
+      "adobexd": "UX/UI-design- og prototypingværktøj fra Adobe.",
+      "photoshop": "Branchestandardværktøj til billedredigering og digitalt design."
+    },
+
     "interfaces": {
       "title": "Hvor fantastiske grænseflader fødes",
       "txt1": "Oplev den smarte måde at designe og bygge applikationer på"

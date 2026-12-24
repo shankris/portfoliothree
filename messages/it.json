@@ -3,6 +3,19 @@
   "HomePage": {
     "title": "Dai Vita alle Tue Applicazioni!",
     "content": "Trasforma le tue applicazioni in esperienze intuitive e coinvolgenti con Componenti Modulari, Reattivi e Accessibili",
+    "techStack": {
+      "html": "Le fondamenta delle pagine web e della loro struttura.",
+      "css": "Utilizzato per lo stile e il layout delle pagine web.",
+      "javascript": "Aggiunge interattività e comportamento dinamico ai siti web.",
+      "nextjs": "Un framework React per creare applicazioni web veloci e scalabili.",
+      "react": "Una libreria JavaScript per creare interfacce utente basate su componenti.",
+      "gsap": "Potente libreria per creare animazioni fluide e ad alte prestazioni.",
+      "motion": "Animazioni dichiarative e gesture per React, di Framer.",
+      "figma": "Strumento collaborativo per la progettazione di interfacce e la prototipazione.",
+      "adobexd": "Strumento di design UX/UI e prototipazione di Adobe.",
+      "photoshop": "Strumento standard del settore per l'editing di immagini e il design digitale."
+    },
+
     "interfaces": {
       "title": "Dove Nascono le Grandi Interfacce",
       "txt1": "Scopri il modo intelligente di progettare e costruire applicazioni"

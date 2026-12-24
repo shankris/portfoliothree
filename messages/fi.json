@@ -3,6 +3,18 @@
   "HomePage": {
     "title": "Herätä Sovelluksesi Elämään!",
     "content": "Muuta sovelluksesi intuitiivisiksi, mukaansatempaaviksi kokemuksiksi Modulaaristen, Responsiivisten ja Saavutettavien Komponenttien avulla",
+    "techStack": {
+      "html": "Verkkosivujen ja niiden rakenteen perusta.",
+      "css": "Käytetään verkkosivujen tyylittelyyn ja asetteluun.",
+      "javascript": "Lisää interaktiivisuutta ja dynaamista toiminnallisuutta verkkosivustoille.",
+      "nextjs": "React-kehys nopeiden ja skaalautuvien verkkosovellusten rakentamiseen.",
+      "react": "JavaScript-kirjasto komponenttipohjaisten käyttöliittymien rakentamiseen.",
+      "gsap": "Tehokas kirjasto sulavien ja suorituskykyisten animaatioiden luomiseen.",
+      "motion": "Deklaratiiviset animaatiot ja eleet Reactille, Framerilta.",
+      "figma": "Yhteistyöhön perustuva käyttöliittymäsuunnittelu- ja prototypointityökalu.",
+      "adobexd": "Adoben UX/UI-suunnittelu- ja prototypointityökalu.",
+      "photoshop": "Alan standardityökalu kuvankäsittelyyn ja digitaaliseen suunnitteluun."
+    },
     "interfaces": {
       "title": "Missä Mahtavat Käyttöliittymät Syntyvät",
       "txt1": "Löydä älykäs tapa suunnitella ja rakentaa sovelluksia"

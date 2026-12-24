@@ -3,6 +3,7 @@
   "HomePage": {
     "title": "Ożyw Swoje Aplikacje!",
     "content": "Przekształć swoje aplikacje w intuicyjne, angażujące doświadczenia za pomocą Modułowych, Responsywnych i Dostępnych Komponentów",
+    "techStack": {},
     "interfaces": {
       "title": "Gdzie Rodzą Się Świetne Interfejsy",
       "txt1": "Odkryj sprytny sposób projektowania i budowania aplikacji"
