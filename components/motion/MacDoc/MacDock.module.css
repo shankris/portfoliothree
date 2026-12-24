@@ -7,7 +7,7 @@
   gap: 0;
   height: 4rem;
   padding: 0 0.5rem 0.75rem;
-  margin: 130px auto;
+  margin: 60px auto 10px;
 }
 
 .dockBackground {
@@ -132,4 +132,27 @@
     font-size: 0.8rem;
     color: #333;
   }
+}
+
+.techStackDivider {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  max-width: 600px;
+  margin: 140px auto 0px;
+  gap: 1rem;
+  /* Creates the clean break where the line isn't visible */
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.techStackDivider::before,
+.techStackDivider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #d1d5db;
 }

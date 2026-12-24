@@ -3,7 +3,6 @@
   "HomePage": {
     "title": "Bring Your Applications to Life!",
     "content": "Transform your applications into intuitive, engaging experiences with Modular, Responsive, and Accessible Components",
-    "techStack": {},
 
     "techStack": {
       "html": "The foundation of web pages and their structure.",
@@ -101,7 +100,7 @@
     "txt2": "Whether you need a complete UI overhaul, assistance with specific elements, or ongoing support, I'm here to help.",
     "contact": "Get in touch with me through email.",
     "uxCase": {
-      "title": "The UX case against 'Contact Forms'",
+      "title": "UX behind 'Contact Forms'",
       "txt1": "Submitting a contact form is a controlled action, whereas writing an email is free-form — something most users naturally prefer.",
       "txt2": "Users can easily mistype information (such as their email address), which could result in a lost lead. However, when using their own email client, the sender’s address is automatically included — eliminating this risk.",
       "txt3": "An email is saved to the Sent folder, giving the user context when reading the reply.",

@@ -12,6 +12,13 @@ export default async function Home() {
   return (
     <div className='main'>
       <div className='hero'>
+        <span
+          className={styles.heroBackdropWord}
+          aria-hidden='true'
+        >
+          Game-Changer
+        </span>
+
         <h1 className='heading'>{t("title")}</h1>
         <div className='subHead'>
           <p>{t("content")}</p>

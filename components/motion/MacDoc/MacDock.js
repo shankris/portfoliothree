@@ -27,6 +27,11 @@ export default function MacDock() {
   return (
     <>
       {/* ---- Desktop Dock ---- */}
+
+      <div className={styles.techStackDivider}>
+        <span>Tech Stack</span>
+      </div>
+
       <motion.div
         onMouseMove={(e) => {
           const { left, right } = e.currentTarget.getBoundingClientRect();
