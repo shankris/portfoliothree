@@ -19,12 +19,17 @@ export default async function Home() {
           Game-Changer
         </span>
 
-        <h1 className='heading'>{t("title")}</h1>
-        <div className='subHead'>
-          <p>{t("content")}</p>
+        <div className='heroContent'>
+          <h1 className='heading'>{t("title")}</h1>
+
+          <div className='subHead'>
+            <p>{t("content")}</p>
+          </div>
         </div>
 
-        <MacDock />
+        <div className='dockContainer'>
+          <MacDock />
+        </div>
       </div>
 
       <section className='features'>

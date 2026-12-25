@@ -1,50 +1,74 @@
-"use client"; // if using Next.js 13+ app directory
-import React, { useState, useEffect } from "react";
-import { Moon, Sun } from "lucide-react";
+"use client";
+
+import { useEffect, useState } from "react";
+import { Sun, Moon } from "lucide-react";
 import styles from "./ThemeToggle.module.css";
 
-const ThemeToggle = () => {
-  const [darkMode, setDarkMode] = useState(false);
+export default function ThemeToggle() {
+  const [theme, setTheme] = useState("light");
 
-  // Initialize theme based on body class or localStorage
   useEffect(() => {
     const savedTheme = localStorage.getItem("theme");
-    const body = document.body;
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
-    if (savedTheme) {
-      setDarkMode(savedTheme === "dark");
-      if (savedTheme === "dark") body.classList.add("dark");
-      else body.classList.remove("dark");
-    } else {
-      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-      setDarkMode(prefersDark);
-      if (prefersDark) body.classList.add("dark");
-      else body.classList.remove("dark");
-    }
+    const initialTheme = savedTheme || (prefersDark ? "dark" : "light");
+
+    setTheme(initialTheme);
+    document.documentElement.dataset.theme = initialTheme;
+    document.body.classList.toggle("dark", initialTheme === "dark");
   }, []);
 
-  const toggleTheme = () => {
-    const body = document.body;
-    const newTheme = darkMode ? "light" : "dark";
+  const toggleTheme = (event) => {
+    const newTheme = theme === "dark" ? "light" : "dark";
 
-    setDarkMode(!darkMode);
+    const button = event.currentTarget;
+    const rect = button.getBoundingClientRect();
 
-    if (newTheme === "dark") body.classList.add("dark");
-    else body.classList.remove("dark");
+    const x = rect.left + rect.width / 2;
+    const y = rect.top + rect.height / 2;
+
+    document.documentElement.style.setProperty("--vt-x", `${x}px`);
+    document.documentElement.style.setProperty("--vt-y", `${y}px`);
+
+    const updateTheme = () => {
+      document.documentElement.dataset.theme = newTheme;
+      document.body.classList.toggle("dark", newTheme === "dark");
+    };
+
+    if (document.startViewTransition && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const transition = document.startViewTransition(updateTheme);
+
+      transition.finished.then(() => {
+        document.documentElement.style.removeProperty("--vt-x");
+        document.documentElement.style.removeProperty("--vt-y");
+      });
+    } else {
+      updateTheme();
+    }
 
     localStorage.setItem("theme", newTheme);
+    setTheme(newTheme);
   };
 
   return (
     <button
+      type='button'
       onClick={toggleTheme}
-      className={styles.themeToggle}
-      aria-label='Toggle dark or light mode'
-      aria-pressed={darkMode}
+      className={styles.toggleBtn}
+      aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+      aria-pressed={theme === "dark"}
     >
-      {darkMode ? <Sun aria-hidden='true' /> : <Moon aria-hidden='true' />}
+      <Sun
+        size={20}
+        className={theme === "light" ? styles.active : styles.inactive}
+        aria-hidden='true'
+      />
+
+      <Moon
+        size={20}
+        className={theme === "dark" ? styles.active : styles.inactive}
+        aria-hidden='true'
+      />
     </button>
   );
-};
-
-export default ThemeToggle;
+}

@@ -1,24 +1,35 @@
-.themeToggle {
+.toggleBtn {
   background: none;
   border: none;
   cursor: pointer;
-  color: inherit;
+  padding: 0.4rem;
+  border-radius: 0.25rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0.4rem;
-  border-radius: 50%;
-  font-size: 1.5rem;
-  transition: background 0.2s ease;
+  gap: 0.25rem;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
-.themeToggle:hover,
-.themeToggle:focus-visible {
-  background: rgba(0, 0, 0, 0.05);
-  outline: none;
+.toggleBtn:hover {
+  background-color: var(--rowAltBg, rgba(128, 128, 128, 0.12));
+  transform: scale(1.1);
 }
 
-.themeToggle:focus-visible {
-  outline: 2px solid var(--accent-color, #0070f3);
-  outline-offset: 2px;
+.toggleBtn:focus-visible {
+  outline: 2px solid var(--accentColor, #0070f3);
+  outline-offset: 3px;
+}
+
+.active {
+  display: inline;
+  color: var(--accentColor);
+}
+
+.inactive {
+  display: none;
+}
+
+.toggleBtn svg {
+  transition: color 0.3s ease;
 }
