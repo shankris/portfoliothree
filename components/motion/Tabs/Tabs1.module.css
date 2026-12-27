@@ -1,4 +1,4 @@
-:root {
+:global(:root) {
   --widget-2-color-primary: #195adc;
   --widget-2-sidebar-width: 130px;
   --widget-2-menu-height: 200px;

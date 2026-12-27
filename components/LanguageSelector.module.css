@@ -1,9 +1,11 @@
-/* Container for the language selector */
+/* ---------------- Language Selector ---------------- */
+
 .languageSelector {
   position: relative;
   display: inline-block;
 }
 
+/* Selected language in the header */
 .languageSelected {
   font-size: 11px;
   color: var(--LanguageSelectortextcolor, #8a8a8a);
@@ -23,11 +25,12 @@
   color: var(--text-color);
 }
 
-/* Language dropdown */
+/* ---------------- Original Language Dropdown ---------------- */
+
 .languageDropdown {
   position: absolute;
   top: 56px;
-  right: 0px;
+  right: 0;
   background: var(--languageDropDownBg, #cecece);
   border-radius: 2px;
   box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
@@ -35,6 +38,10 @@
   min-width: 165px;
   z-index: 10;
   overflow: hidden;
+}
+
+.languageDropdown img {
+  width: 24px;
 }
 
 /* Individual language option */
@@ -52,24 +59,20 @@
   background: var(--menu-hover-bg);
 }
 
-/* Flag images */
+/* Dropdown flags */
 .flag {
   width: 20px;
   height: auto;
   object-fit: cover;
   border-radius: 2px;
   transition: filter 0.3s ease;
-  /* 👈 Smooth grayscale transition */
   filter: grayscale(100%) brightness(0);
-  /* 👈 Make it black & white by default */
 }
 
-/* 👇 Remove grayscale when hovering over the entire language item */
 .languageItem:hover .flag {
   filter: none;
 }
 
-/* 👇 Optional – make text color stronger when hovered */
 .languageItem:hover {
   background-color: var(--languageDropDownBgHover);
   color: var(--text-color-hover, #000);
@@ -79,7 +82,7 @@
   width: 20px;
   height: 15px;
   object-fit: cover;
-  margin: 0px auto 2px;
+  margin: 0 auto 2px;
   display: block;
 }
 
@@ -88,7 +91,7 @@
   height: 20px;
   object-fit: cover;
   border-radius: 2px;
-  margin-right: 0px;
+  margin-right: 0;
 }
 
 .languageItem {
@@ -101,4 +104,291 @@
   border-radius: 2px;
   font-size: 13px;
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.moreLanguages {
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 13px;
+  border-top: 1px solid var(--borderColor, #999);
+}
+
+/* ---------------- More Languages Modal ---------------- */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(5px);
+  cursor: pointer;
+}
+
+.modalContent {
+  position: relative;
+  width: min(700px, 100%);
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 36px;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #222222;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* Dark mode */
+:global(body.dark) .modalContent {
+  background: #1e1e1e;
+  color: #f5f5f5;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.modalClose {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: #f0f0f0;
+  color: #333333;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+:global(body.dark) .modalClose {
+  background: #333333;
+  color: #ffffff;
+}
+
+.modalClose:hover {
+  background: #e0e0e0;
+}
+
+:global(body.dark) .modalClose:hover {
+  background: #444444;
+}
+
+/* ---------------- Compact Modal Header ---------------- */
+
+/* ---------------- Compact Modal Header ---------------- */
+
+.modalHeader {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 12px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.modalIcon {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin: 0;
+
+  border-radius: 8px;
+  background: var(--accentColor, #4f46e5);
+  color: #ffffff;
+}
+
+.modalHeader h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 300;
+  text-align: left;
+  padding: 0;
+}
+
+.modalHeader p {
+  margin: 2px 0 0;
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--mutedColor, #6b7280);
+  text-align: left;
+}
+
+.modalButton {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px 20px;
+
+  border: 1px solid var(--languageModalBtnBorder);
+  border-radius: 6px;
+
+  background: var(--languageModalBtnBg);
+  color: var(--languageModalBtnText);
+
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.modalButton:hover {
+  background: var(--languageModalBtnHover);
+}
+
+/* ---------------- Language Columns ---------------- */
+
+.languageRegions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.languageRegion {
+  min-width: 0;
+}
+
+.europeRegion {
+  grid-column: span 2;
+}
+
+.languageRegion h3 {
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--borderColor, #e5e7eb);
+  font-size: 14px;
+  font-weight: 600;
+  color: inherit;
+}
+
+.europeLanguages {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 5px;
+}
+
+.regionLanguages {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Individual modal language */
+.regionLanguage {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  padding: 8px 9px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.regionLanguage:hover {
+  background: var(--rowAltBg, #f3f4f6);
+}
+
+/* Selected modal language - separate from dropdown */
+.regionLanguageSelected {
+  background: var(--languageModalSelectedBg);
+  color: var(--languageModalSelectedText);
+  font-weight: 600;
+  border-radius: 4px;
+}
+
+.regionLanguageSelected:hover {
+  background: var(--languageModalSelectedHover);
+}
+
+.languageName {
+  flex: 1;
+  text-align: left;
+}
+
+.languageCheck {
+  display: flex;
+  align-items: center;
+  color: var(--accentColor, #4f46e5);
+  flex-shrink: 0;
+}
+
+/* ---------------- Flags ---------------- */
+
+.languageFlag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 17px;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.languageFlag img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid #cccccc;
+}
+
+.flagPlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--mutedColor, #888888);
+  background: var(--rowAltBg, #f3f4f6);
+  border: 1px solid var(--borderColor, #e5e7eb);
+  border-radius: 2px;
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 850px) {
+  .languageRegions {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .europeRegion {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 500px) {
+  .modalContent {
+    padding: 32px 20px 24px;
+  }
+
+  .languageRegions {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .europeRegion {
+    grid-column: span 1;
+  }
+
+  .europeLanguages {
+    grid-template-columns: 1fr;
+  }
 }

@@ -1,4 +1,4 @@
-:root {
+:global(:root) {
   --color-primary: #1100a8;
   --tab-width: 300px;
   --button-width: 64px;

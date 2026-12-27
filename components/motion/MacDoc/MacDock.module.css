@@ -33,7 +33,7 @@
 
 .appIcon {
   aspect-ratio: 1 / 1;
-  width: 60px;
+  width: 50px;
   transform-origin: bottom;
   position: relative;
   transition: filter 0.3s ease;
@@ -143,21 +143,24 @@
   align-items: center;
   width: 80%;
   max-width: 600px;
-  margin: 0 auto 20px;
+  margin: 140px auto 20px;
   gap: 1rem;
-  /* Creates the clean break where the line isn't visible */
-  color: #6b7280;
+
+  color: var(--mutedColor, #6b7280);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-top: 140px;
+
+  transition: color 0.3s ease;
 }
+
 
 .techStackDivider::before,
 .techStackDivider::after {
   content: "";
   flex: 1;
   height: 1px;
-  background-color: #d1d5db;
+  background-color: var(--techStackBar, #d1d5db);
+  transition: background-color 0.3s ease;
 }

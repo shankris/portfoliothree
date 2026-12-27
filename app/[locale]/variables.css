@@ -2,7 +2,7 @@
    VARIABLES (Light Theme)
    ========================= */
 
-:root {
+:global(:root) {
    --accentColor: #d8d8d8;
    --containerWidth: 1400px;
    --containerMaxWidth: 96%;
@@ -65,7 +65,22 @@
    /* Hero backdrop word ("Game-Changer") */
    --backdrop-from: #d1d5db;
    --backdrop-to: #ffffff;
+
+   --techStackBar: #d9d9d9;
+
    --backdrop-opacity: 0.4;
+
+
+   /* Language Modal */
+   --languageModalSelectedBg: #eeeeee;
+   --languageModalSelectedHover: #e5e5e5;
+   --languageModalSelectedText: var(--accentColor);
+
+   /* Language Modal Button */
+   --languageModalBtnBg: #e9e9e9;
+   --languageModalBtnText: #444444;
+   --languageModalBtnHover: #dedede;
+   --languageModalBtnBorder: #d5d5d5;
 
    /* =====================
      Table Variables
@@ -188,7 +203,21 @@ body.dark {
    --backdrop-from: #343a45;
    --backdrop-to: #1b1c1d;
 
+   --techStackBar: #373737;
+
    --backdrop-opacity: 0.45;
+
+   /* Language Modal */
+   --languageModalSelectedBg: #383838;
+   --languageModalSelectedHover: #444444;
+   --languageModalSelectedText: var(--accentColor);
+
+   /* Language Modal Button */
+   --languageModalBtnBg: #383a3d;
+   --languageModalBtnText: #d0d0d0;
+   --languageModalBtnHover: #45474a;
+   --languageModalBtnBorder: #505255;
+
 
    /* =====================  Table Variables  ===================== */
 
